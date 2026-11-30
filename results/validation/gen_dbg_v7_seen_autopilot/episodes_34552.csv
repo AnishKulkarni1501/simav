@@ -1,0 +1,29 @@
+0,9200000,seen,autopilot,random,194,3,2,74,reached_B,91.5,4,0,0,,0,,0,0,0,0
+1,9200001,seen,autopilot,random,366,1,-2,-20,timeout,162.0,142,0,1,struck:hit_pedestrian@115,0,,2,0,0,0
+2,9200002,seen,autopilot,atob,345,3,-59,-118,reached_B,150.3,3,0,0,,0,,3,0,1,0
+3,9200003,seen,autopilot,random,200,2,-118,80,reached_B,49.9,4,0,0,,0,,1,0,0,0
+4,9200004,seen,autopilot,random,267,3,-148,122,reached_B,88.3,3,0,0,,0,,1,0,0,0
+5,9200005,seen,autopilot,atob,449,0,-156,-118,reached_B,110.2,5,0,0,,0,,1,0,0,0
+6,9200006,seen,autopilot,random,86,1,122,86,reached_B,19.8,4,0,0,,0,,1,0,0,0
+7,9200007,seen,autopilot,atob,150,2,24,2,reached_B,33.6,4,0,0,,0,,1,0,0,0
+8,9200008,seen,autopilot,random,257,1,-2,96,reached_B,117.6,3,0,0,,0,,1,0,0,0
+9,9200009,seen,autopilot,atob,378,2,-198,118,reached_B,142.7,4,0,0,,0,,0,0,0,0
+10,9200010,seen,autopilot,atob,318,1,-138,118,reached_B,95.8,4,0,0,,0,,0,0,0,0
+11,9200011,seen,autopilot,random,197,1,-36,118,reached_B,45.0,3,0,0,,0,,1,0,0,0
+12,9200012,seen,autopilot,random,305,0,-2,-66,reached_B,121.7,3,0,0,,0,,0,0,0,0
+13,9200013,seen,autopilot,random,304,3,64,-122,reached_B,70.7,4,0,0,,0,,1,0,0,0
+14,9200014,seen,autopilot,atob,251,2,-2,-78,timeout,123.7,165,0,0,,0,,0,0,0,0
+15,9200015,seen,autopilot,random,369,3,122,16,timeout,162.9,55,0,0,,0,TwoWheeler (Outer ring anticlockwise #7),1,0,0,0
+16,9200016,seen,autopilot,random,212,0,122,92,reached_B,43.4,4,0,0,,0,,0,0,0,0
+17,9200017,seen,autopilot,atob,351,3,-65,-118,timeout,157.0,47,0,0,,0,,2,0,0,0
+18,9200018,seen,autopilot,random,267,2,34,118,reached_B,70.9,3,0,0,,0,,1,0,0,0
+19,9200019,seen,autopilot,atob,473,1,-180,-118,reached_B,126.6,5,0,0,,0,,1,0,0,0
+20,9200020,seen,autopilot,random,176,1,2,56,timeout,98.7,20,0,0,,0,,0,0,0,0
+21,9200021,seen,autopilot,atob,199,2,-2,100,reached_B,53.3,3,0,0,,0,,2,0,0,0
+22,9200022,seen,autopilot,atob,318,0,-122,-25,timeout,145.9,60,0,0,,0,,1,0,0,0
+23,9200023,seen,autopilot,random,96,0,2,96,timeout,72.0,16,0,0,,51,,0,0,0,0
+24,9200024,seen,autopilot,random,195,2,-122,-76,timeout,105.2,19,0,0,,16,TwoWheeler (South-west block #2),1,0,0,0
+25,9200025,seen,autopilot,random,189,1,-2,44,reached_B,59.0,3,0,0,,0,,0,0,0,0
+26,9200026,seen,autopilot,atob,312,1,-122,-19,reached_B,107.5,4,0,0,,0,,0,0,0,0
+27,9200027,seen,autopilot,random,323,3,-204,122,reached_B,73.5,3,0,0,,0,,2,0,0,0
+28,9200028,seen,autopilot,random,181,1,-2,52,reached_B,78.5,3,0,0,,0,,1,0,0,0

@@ -1,0 +1,30 @@
+0,9100000,seen,system,atob,216,3,-36,118,timeout,111.9,74,0,0,,0,,0,1,0,2
+1,9100001,seen,system,random,94,1,2,94,reached_B,21.0,4,0,0,,0,,1,1,0,0
+2,9100002,seen,system,atob,206,3,-2,40,timeout,108.6,88,0,0,,0,,2,3,0,2
+3,9100003,seen,system,random,102,0,122,-18,reached_B,19.5,4,0,0,,0,,0,1,0,0
+4,9100004,seen,system,random,197,1,118,36,reached_B,58.2,3,0,0,,0,,0,2,0,0
+5,9100005,seen,system,atob,154,2,20,2,reached_B,47.4,4,0,0,,0,,1,1,0,0
+6,9100006,seen,system,random,186,0,122,66,reached_B,36.2,4,0,0,,0,,0,0,0,0
+7,9100007,seen,system,atob,150,0,24,2,reached_B,42.8,4,0,0,,0,,0,1,0,0
+8,9100008,seen,system,random,302,2,-182,122,reached_B,73.3,4,0,0,,0,,1,2,0,0
+9,9100009,seen,system,atob,350,2,-170,118,timeout,156.6,308,0,0,,44,AutoRickshaw (Outer ring clockwise #5),0,5,0,3
+10,9100010,seen,system,atob,150,2,24,2,timeout,89.9,36,0,0,,27,RL random Broken-down car (blocking lane),1,2,0,0
+11,9100011,seen,system,random,190,0,-70,-118,timeout,103.3,160,0,0,,0,Broken-down car (blocking lane),0,0,0,0
+12,9100012,seen,system,atob,202,2,-2,36,timeout,107.3,102,0,0,,46,Car (North-east block #2),1,1,0,0
+13,9100013,seen,system,random,216,3,-216,122,reached_B,79.6,4,0,0,,0,,2,3,0,0
+14,9100014,seen,system,atob,374,1,-194,118,timeout,164.6,62,0,0,,0,,0,2,0,3
+15,9100015,seen,system,random,98,2,-22,118,reached_B,59.9,4,0,0,,0,,1,1,0,0
+16,9100016,seen,system,random,214,1,-26,118,reached_B,57.8,4,0,0,,0,,1,2,0,0
+17,9100017,seen,system,atob,224,0,-44,118,timeout,114.6,72,0,1,struck:hit_vehicle_other@62,0,,0,3,0,2
+18,9100018,seen,system,random,205,2,92,-2,timeout,108.4,77,0,0,,0,,0,3,0,2
+19,9100019,seen,system,atob,225,3,-2,74,reached_B,112.0,3,1,0,hit_placed_obstacle@54,0,,2,2,0,0
+20,9100020,seen,system,random,102,1,2,-18,reached_B,25.6,4,0,0,,0,,1,1,0,0
+21,9100021,seen,system,random,285,3,-122,74,reached_B,90.0,3,0,0,,0,,1,2,0,0
+22,9100022,seen,system,atob,442,3,-238,99,timeout,187.3,224,0,0,,0,AutoRickshaw (West half #3),2,5,0,4
+23,9100023,seen,system,random,317,2,118,-84,reached_B,138.0,3,0,0,,0,,1,4,0,0
+24,9100024,seen,system,atob,262,2,-82,118,timeout,127.3,178,0,0,,30,Car (East half #4),0,6,0,1
+25,9100025,seen,system,random,175,2,-58,118,reached_B,65.0,3,0,0,,0,,2,4,0,0
+26,9100026,seen,system,random,281,2,-122,-48,reached_B,85.8,3,0,0,,0,,2,4,0,0
+27,9100027,seen,system,random,197,3,84,-2,reached_B,57.8,3,0,0,,0,,2,2,0,0
+28,9100028,seen,system,random,205,2,-122,-86,timeout,108.5,63,0,0,,2,Stray cow,0,3,0,0
+29,9100029,seen,system,atob,322,1,-142,118,reached_B,91.8,4,0,0,,0,,0,2,0,0

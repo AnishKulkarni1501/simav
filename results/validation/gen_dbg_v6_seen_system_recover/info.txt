@@ -1,0 +1,1 @@
+run gen_dbg_v6 step 6800003 set seen mode system seed 9000000 players 4 per_player 75

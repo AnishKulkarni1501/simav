@@ -1,0 +1,103 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[margin=0.53in]{geometry}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{multicol}
+\usepackage{ragged2e}
+\usepackage[none]{hyphenat}
+\usepackage{qrcode}
+
+\renewcommand{\baselinestretch}{1.1}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\begin{document}
+\centering
+\begin{tabular}{|l@{\hspace{1em}}|>{\raggedright\arraybackslash}p{12cm}|}
+
+\hline
+\multicolumn{2}{|p{18cm}|}{
+\centering \textbf{Simulating ML-based Autonomous Vehicles Environment for India}
+\vspace{0.15cm}
+} \\
+\hline
+\multicolumn{2}{|p{16cm}|}{
+\textbf{Domain:} Autonomous Driving, Simulation, Reinforcement Learning, Computer Vision, Large Language Models
+\vspace{0.1cm}
+} \\
+\hline
+\multicolumn{2}{|p{18cm}|}{
+\textbf{Abstract:}\newline
+\justifying
+Indian city roads mix cars, buses, autorickshaws and two-wheelers with pedestrians, cattle and
+parked vehicles under weak lane discipline, conditions that driving software built for structured
+traffic rarely meets. This project builds a Unity simulator of such conditions and uses it to
+compare three kinds of driver on one seeded benchmark. The India Driving Dataset was converted to
+YOLO format to fine-tune detectors, and a FastAPI service runs YOLOv8-L on the rendered frames
+with 83.9\% precision and 67.8\% recall on 914 labelled simulator frames. The simulator generates a
+town from code with 56 behaviour-driven traffic agents, pedestrians, animals, parked and
+broken-down vehicles, signalled and unsignalled junctions, and a narrow residential street held
+out from training. Three decision makers share one execution and safety layer: a rule-based
+autopilot with an overtaking planner, a large language model (LLM) that chooses tactical
+manoeuvres, and a proximal policy optimisation (PPO) policy warm-started by behaviour cloning.
+Every driver runs the same 300 training-street and 200 held-out scenarios, compared pairwise
+with McNemar's test. The PPO policy alone completes about as many routes as the autopilot but
+collides far more often, and a scripted recovery raises its held-out completion to 79.5\%.
+Handing parked-car situations to the overtaking rule behind a safety shield removes most of these
+collisions, and the resulting hierarchical system matches the autopilot's completion (64.0\% and
+54.5\%), a result confirmed on a fresh set of seeds. The LLM planner rarely collides but completes
+only 30--35\% of routes because it is too slow.
+} \\
+\hline
+\multicolumn{2}{|p{16cm}|}{
+\begin{minipage}[t]{\linewidth}
+\textbf{Architecture / Flow Diagram:}
+
+\vspace{6pt}
+\end{minipage}
+} \\
+\multicolumn{2}{|c|}{
+  \begin{minipage}{18cm}
+    \centering
+    \includegraphics[width=16.5cm]{174_1.png}
+    \vspace{10pt}
+  \end{minipage}
+} \\
+
+\hline
+\begin{tabular}[t]{@{}l@{}}
+\textbf{Supervisor:} \\[0.8ex]
+Prof. Swathi Priya N \\[-0.1em]
+\small Assistant Professor
+\end{tabular}
+&
+\begin{tabular}[t]{@{}l@{}}
+\textbf{Team No.:} 174 \\[0.8ex]
+\setlength{\tabcolsep}{2pt}%
+\begin{tabular}[t]{@{}>{\raggedright\arraybackslash}p{2.85cm} >{\raggedright\arraybackslash}p{2.85cm} >{\raggedright\arraybackslash}p{2.85cm} >{\raggedright\arraybackslash}p{2.85cm}@{}}
+\small\textbf{Anish Kulkarni} & \small\textbf{Anirudh Muraleedharan} & \small\textbf{Mohit Reddy Seekala} & \small\textbf{Anbarasu A.} \\
+\small PES2UG23CS074 & \small PES2UG23CS071 & \small PES2UG23AM062 & \small PES2UG23CS067 \\
+\end{tabular}
+\end{tabular} \\
+\hline
+
+\multicolumn{2}{|p{16cm}|}{
+\textbf{Publication:}
+} \\
+\multicolumn{2}{|p{18cm}|}{
+  \begin{tabular}{@{}p{13.5cm} p{3.5cm}@{}}
+    \textbf{Status:} Not published yet.\newline
+    The paper has not yet been published or accepted for publication. The publication details,
+    DOI and QR code will be added if the work is accepted or published.
+    &
+  \end{tabular}
+
+} \\
+
+\hline
+\end{tabular}
+
+\end{document}

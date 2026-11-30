@@ -1,0 +1,30 @@
+0,9000000,seen,autopilot,random,102,1,122,102,reached_B,28.9,4,0,0,,0,,0,0,0,0
+1,9000001,seen,autopilot,random,211,0,-2,-92,reached_B,51.3,3,0,0,,0,,1,0,0,0
+2,9000002,seen,autopilot,atob,487,1,-194,-118,reached_B,110.1,5,0,0,,0,,1,0,0,0
+3,9000003,seen,autopilot,random,259,0,-140,122,reached_B,50.6,3,0,0,,0,,0,0,0,0
+4,9000004,seen,autopilot,random,287,3,-122,72,reached_B,99.3,3,0,0,,0,,0,0,0,0
+5,9000005,seen,autopilot,atob,350,0,-170,118,timeout,156.6,54,0,0,,0,,0,0,0,0
+6,9000006,seen,autopilot,random,323,2,36,122,reached_B,66.3,3,0,0,,0,,0,0,0,0
+7,9000007,seen,autopilot,atob,452,3,-238,89,reached_B,140.4,4,0,0,,0,,2,0,0,0
+8,9000008,seen,autopilot,random,259,2,-20,2,reached_B,74.3,3,0,0,,0,,2,0,0,0
+9,9000009,seen,autopilot,atob,194,0,-20,2,reached_B,64.4,4,0,0,,0,,1,0,0,0
+10,9000010,seen,autopilot,atob,361,3,-75,-118,timeout,160.3,159,0,0,,53,RL random Parked two-wheeler,2,0,0,0
+11,9000011,seen,autopilot,random,206,2,-86,122,reached_B,68.0,4,0,0,,0,,1,0,0,0
+12,9000012,seen,autopilot,random,343,0,103,118,reached_B,130.2,3,0,0,,0,,0,0,0,0
+13,9000013,seen,autopilot,random,330,3,97,-2,timeout,150.0,182,1,0,hit_vehicle_other@71,0,Stopped bus,2,0,0,0
+14,9000014,seen,autopilot,atob,439,0,-146,-118,reached_B,115.3,5,0,0,,0,,1,0,0,0
+15,9000015,seen,autopilot,random,198,3,118,-78,reached_B,42.0,4,0,0,,0,,1,0,0,0
+16,9000016,seen,autopilot,random,201,2,-2,32,timeout,107.1,63,0,0,,0,,1,0,0,0
+17,9000017,seen,autopilot,atob,150,1,24,2,reached_B,34.1,4,0,0,,0,,0,0,0,0
+18,9000018,seen,autopilot,random,277,1,-38,122,reached_B,85.8,3,0,0,,0,,0,0,0,0
+19,9000019,seen,autopilot,atob,158,2,16,2,reached_B,44.6,4,0,0,,0,,0,0,0,0
+20,9000020,seen,autopilot,random,337,1,-104,-118,reached_B,102.9,5,0,0,,0,,2,0,0,0
+21,9000021,seen,autopilot,atob,435,3,-142,-118,reached_B,99.6,5,0,0,,0,,2,0,0,0
+22,9000022,seen,autopilot,atob,150,0,24,2,reached_B,50.1,4,0,0,,0,,0,0,0,0
+23,9000023,seen,autopilot,random,373,0,20,-2,reached_B,159.0,5,0,0,,0,,0,0,0,0
+24,9000024,seen,autopilot,random,317,0,84,118,reached_B,83.2,3,0,0,,0,,0,0,0,0
+25,9000025,seen,autopilot,random,189,2,-190,122,reached_B,49.4,3,0,0,,0,,2,0,0,0
+26,9000026,seen,autopilot,atob,364,0,-122,-71,timeout,161.2,50,0,0,,45,Ambulance (East half #1),1,0,0,0
+27,9000027,seen,autopilot,random,272,2,32,118,reached_B,67.6,4,0,0,,0,,1,0,0,0
+28,9000028,seen,autopilot,random,257,1,-122,-24,reached_B,123.0,5,0,0,,0,,0,0,0,0
+29,9000029,seen,autopilot,random,496,3,118,-30,reached_B,164.8,4,0,0,,0,,4,0,0,0

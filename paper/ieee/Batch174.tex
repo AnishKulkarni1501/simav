@@ -1,0 +1,560 @@
+% Capstone Project 174 -- IEEE conference paper.
+% Build (Overleaf or TeXstudio): pdflatex Batch174 ; pdflatex Batch174
+% Figures in figures/ are drawn at printed size (11 pt text); regenerate with figures/make_diagrams.py
+% and figures/make_charts.py.
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{url}
+
+\begin{document}
+
+\title{Simulating ML-based Autonomous Vehicle Environments for India:\\
+Reinforcement Learning, Rule-based and LLM Drivers in Unstructured Traffic}
+
+\author{
+\IEEEauthorblockN{Anish Kulkarni}
+\IEEEauthorblockA{PES2UG23CS074\\PES University, Bengaluru, India}
+\and
+\IEEEauthorblockN{Anirudh Muraleedharan}
+\IEEEauthorblockA{PES2UG23CS071\\PES University, Bengaluru, India}
+\and
+\IEEEauthorblockN{Mohit Reddy Seekala}
+\IEEEauthorblockA{PES2UG23AM062\\PES University, Bengaluru, India}
+\and
+\IEEEauthorblockN{Anbarasu A.}
+\IEEEauthorblockA{PES2UG23CS067\\PES University, Bengaluru, India}
+\and
+\IEEEauthorblockN{Prof. Swathi Priya N}
+\IEEEauthorblockA{Project Guide\\PES University, Bengaluru, India}
+}
+
+\maketitle
+
+\begin{abstract}
+Indian city roads mix cars, buses, autorickshaws and two-wheelers with pedestrians, cattle and
+parked vehicles under weak lane discipline, so software built for structured traffic
+often fails. We present a Unity simulator of such conditions and use it to compare three
+drivers on one seeded benchmark. The simulator builds a town from code, with 56 behaviour-driven
+traffic agents, pedestrians, animals, parked vehicles, signalled and unsignalled junctions, and a
+narrow residential street held out from training. A YOLOv8-L service detects road users in the
+rendered frames with 83.9\% precision and 67.8\% recall on 914 labelled frames. The drivers are
+a rule-based autopilot with an overtaking planner, a large language model (LLM) that chooses
+tactical manoeuvres, and a proximal policy optimisation (PPO) policy warm-started by behaviour
+cloning, whose sideways-offset and speed commands the autopilot's controllers execute. Each
+driver runs the same 300 seeded scenarios on training streets and 200 on the held-out street
+(40 for the LLM), compared pairwise with McNemar's test. Alone, the PPO policy
+reaches 60.5\% of held-out goals but collides 2.35 times per km; a scripted wedge recovery
+raises completion to 79.5\%. Handing parked-car
+situations to the overtaking rule and a safety shield cuts collisions to 0.11 per km at 54.5\%
+completion, matching the autopilot; a fresh-seed replication confirms equal completion but not
+fewer collisions. The LLM planner rarely collides but completes only 30\% of held-out routes.
+Fixing the rule's pass planner and adding a narrow-street
+give-way raised the full system from 53.7\% to 64.0\% on the training streets.
+\end{abstract}
+
+\begin{IEEEkeywords}
+autonomous driving, simulation, reinforcement learning, PPO, Indian traffic, object detection,
+large language models
+\end{IEEEkeywords}
+
+% =========================================================================================
+\section{Introduction}
+
+Most automated-driving software, and the simulators used to build it, assume structured traffic:
+vehicles keep to their lanes, junctions follow signals, and pedestrians cross at marked
+crossings~\cite{dosovitskiy2017carla}. Indian city roads break these assumptions at the same
+time~\cite{varma2019idd}. Cars, buses, autorickshaws and motorcycles share the carriageway,
+two-wheelers filter between lanes, buses and autorickshaws stop wherever a passenger waits,
+vehicles park half in the lane, signals may be dark, and pedestrians and cattle walk in the road.
+A driver that only follows its lane stops for good behind the first parked car.
+
+Testing such behaviour on real roads is unsafe and cannot be repeated. This project therefore
+builds a simulator of Indian urban traffic and uses it to compare three ways of making driving
+decisions: hand-written rules, a large language model (LLM) planner, and a reinforcement learning
+(RL) policy trained with proximal policy optimisation (PPO)~\cite{schulman2017ppo}. The
+contributions are:
+\begin{itemize}
+\item a code-generated Unity town with mixed traffic, pedestrians, animals, hazards and a
+held-out narrow street, plus a seeded scenario generator that gives every driver the same
+episodes;
+\item a perception service with a COCO-trained YOLOv8-L detector~\cite{jocher2023yolov8},
+scored against simulator ground truth on 914 frames;
+\item a hierarchical driver in which PPO, an LLM or rules choose the tactical action and a
+deterministic controller executes it under a safety layer;
+\item a paired evaluation of all drivers on 500 seeded scenarios, including the effect of a
+scripted wedge recovery, of fixes to the overtaking rule, and of a give-way behaviour for
+oncoming traffic on narrow streets.
+\end{itemize}
+
+% =========================================================================================
+\section{Related Work}
+
+\textit{Simulators.} CARLA~\cite{dosovitskiy2017carla} and AirSim~\cite{shah2018airsim} give
+photo-realistic urban driving with lane-disciplined traffic, and SUMO~\cite{lopez2018sumo}
+simulates traffic flow at the network level. None of them models the heterogeneous, weakly
+lane-bound traffic of Indian cities out of the box. The India Driving Dataset
+(IDD)~\cite{varma2019idd} documents this traffic for perception but is not a closed-loop
+environment.
+
+\textit{Perception.} Single-stage detectors from YOLO~\cite{redmon2016yolo} to
+YOLOv8~\cite{jocher2023yolov8} are the usual choice for real-time road-user detection. We use a
+COCO-pretrained YOLOv8-L in the loop and also fine-tuned YOLOv5m on IDD.
+
+\textit{Learning to drive.} Deep RL for driving is surveyed by Kiran et al.~\cite{kiran2022drl}.
+PPO~\cite{schulman2017ppo} with generalised advantage estimation~\cite{schulman2016gae} is a
+common choice for continuous control, and warm-starting RL from demonstrations speeds up
+learning~\cite{rajeswaran2018dapg}. Shielding~\cite{alshiekh2018shield} keeps a learning agent
+inside safe actions. Recent work uses LLMs as driving decision makers~\cite{fu2024drive,
+sha2023languagempc}; we use one as a tactical planner over a structured scene summary.
+
+% =========================================================================================
+\section{System Architecture}
+
+Fig.~\ref{fig:arch} shows the four layers. The simulation produces road users; perception turns
+them into a scene description (simulator ground truth for the drivers, YOLO detections on
+camera frames for the perception study); one decision module per drive mode chooses what to do;
+and the execution layer steers, controls speed and enforces safety.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/architecture.pdf}
+\caption{System architecture. Exactly one decision module drives at a time; all of them share
+the execution and safety layer.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Simulated town}
+The town is generated by an editor script: a 3$\times$3 grid of junctions with four-lane roads,
+a market street, a construction zone and a narrow residential street (lane width 3.9\,m, cars
+parked on both sides). India drives on the left. 56 traffic agents (cars, buses, trucks,
+autorickshaws, motorcycles) follow paths with car-following, lane changes, overtaking through the
+oncoming lane, filtering by two-wheelers, sudden stops and pull-overs. Pedestrians, jaywalkers
+and cows cross the road; junctions run working, broken or absent signals. A scenario director
+triggers cut-ins, sudden braking and people stepping out from behind buses
+(Table~\ref{tab:scen}).
+
+\begin{table}[t]
+\caption{Scenario types in the town}
+\label{tab:scen}
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+ID & Scenario \\
+\midrule
+S1 & Straight road, light traffic \\
+S2 & Curved roads and junction turns \\
+S3 & Dense mixed traffic (cars, autos, bikes, buses) \\
+S4 & Motorcycle cut-in \\
+S5 & Sudden braking by an auto or bus ahead \\
+S6 & Pedestrian crossing, person behind a stopped bus \\
+S7 & Restricted space: market, construction, narrow street \\
+S8 & Obstacles: broken-down car, potholes, breakers, cows \\
+S9 & Junctions with working, broken or no signals \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Perception}
+A FastAPI service runs YOLOv8-L in half precision on the simulator's camera frames
+(about 170\,ms per frame on a laptop RTX 3050). A YOLOv5m model fine-tuned on IDD (six road-user
+classes, 640\,px, 50 epochs) reached mAP@0.5 of 0.422 on the IDD validation split. The driving
+experiments use simulator ground truth for the scene description, so that the decision modules
+are compared on equal information.
+
+\subsection{Rule-based autopilot}
+Routes are planned with A*~\cite{hart1968astar} on the road graph, simplified with the
+Ramer--Douglas--Peucker algorithm~\cite{douglas1973rdp}, and given lane-aware circular arcs at
+junctions. Pure pursuit~\cite{coulter1992purepursuit} with a 6--14\,m look-ahead steers the car
+and the Intelligent Driver Model (IDM)~\cite{treiber2000idm} sets the acceleration. An
+overtaking planner chooses a sideways offset round parked or slow vehicles: it tries the
+smallest shift that clears the obstacle, a squeeze between two parked vehicles, a return to its
+own lane, and as a last resort a full lane over the centre line, each checked for room and for
+oncoming traffic. Junction logic handles signals, priority and occupancy.
+
+\subsection{LLM tactical planner}
+On events (a new leader, standing still, a junction, a periodic heartbeat) the car sends a short
+scene summary to the service, and a free-tier LLM (Gemini Flash-Lite, with Groq
+\texttt{gpt-oss-20b} as fallback) returns one of follow, overtake, wait, creep or yield and a
+speed. The autopilot executes the manoeuvre; a pass starts only when the LLM authorises it.
+
+\subsection{PPO policy}
+The policy observes 43 values every 0.1\,s: speed, heading and lane error, route curvature,
+seven distance rays, the leader's gap, speed and placement, gaps and free space in the
+neighbouring lanes, road edges and junction state. It outputs two actions: a sideways offset
+(up to 1.1 lane widths) and a speed command, where a command below $-0.6$ means reverse. Pure
+pursuit and the speed controller execute them (Fig.~\ref{fig:loop}). The network is a
+two-layer MLP (256 units) actor--critic. Training uses PPO with clip 0.2, $\gamma=0.99$,
+$\lambda=0.95$, rollouts of 8192 decisions (4096 in the final stage) from four parallel players,
+four epochs of 512-sample minibatches, and a behaviour-cloning term (mean squared error to the
+autopilot's actions) whose weight decays from 1.0 to a floor of 0.05 (0.2 in the final stage). The reward pays for progress along the route and for reaching the goal
+($+5$), and penalises lane error, heading error, kerb proximity, speeding over a safe speed
+derived from the stopping distance, jerky actions, leaving the road ($-2$), collisions ($-3$)
+and waiting behind a parked car until time runs out ($-3$). Episodes use random routes between
+junctions with one to three obstacles copied from the town (parked car, broken-down car, parked
+two-wheeler) placed kerbside, half in the lane or blocking it. The narrow residential street is
+never used in training. The final policy was trained for 6.8\,M decisions.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/control_loop.pdf}
+\caption{Control loop of the RL system. The policy proposes; the overtaking rule takes over near
+parked vehicles or when the car stalls; the controllers and the safety layer execute.}
+\label{fig:loop}
+\end{figure}
+
+\subsection{Safety layer, recovery and give-way}
+In the full system the overtaking rule takes over from the policy when something parked is
+within 25\,m, when the car has waited 6\,s behind a vehicle, nose to nose with a vehicle, or when
+the shield has held the car for 3\,s. The shield brakes when the gap ahead falls below 1.2\,m and
+keeps the car on the asphalt. A scripted wedge recovery backs the car about 4.5\,m off whatever
+it has driven into (after 2.5\,s still), straight back when the target is the car's own lane,
+with at most 1.2\,m of sideways movement. Traffic agents give way on narrow streets: an agent
+that has waited 5\,s behind a parked car while the ego car waits facing it reverses up to 10\,m,
+tucks in to its kerb and holds until the ego car has passed; agents queued behind it follow.
+
+% =========================================================================================
+\section{Experimental Setup}
+
+\textit{Benchmark.} Each validation episode is generated from a seed: a random route between
+two junctions (120--450\,m) or the fixed A-to-B route, a start point, and up to three obstacles.
+The scenario ignores moving traffic, so the same seed gives the same scenario for every driver.
+The \emph{seen} set has 300 episodes on the training streets; the \emph{held-out} set has 200
+episodes whose routes pass through the residential street. Collisions are counted and the
+episode continues; it ends on reaching the goal, leaving the road or running out of time
+(40\,s plus 1\,s per 3\,m of route). Four players run in parallel at 20$\times$ real time.
+
+\textit{Drivers.} \emph{Autopilot}: the rules alone. \emph{LLM}: the tactical planner (real
+time, 40-episode subsets because of free-tier limits). \emph{Policy}: PPO alone, shield and rule
+off. \emph{Policy + recovery}: with the wedge recovery. \emph{System}: PPO with the overtaking
+rule and shield. \emph{System + recovery}: everything on.
+
+\textit{Metrics.} Reached: share of episodes that reach the goal. Clean: reached with no
+collision. Collisions per km driven, not counting contacts in which a moving road user struck
+the stationary car. Drivers are compared on the same seeds with McNemar's exact
+test~\cite{mcnemar1947}.
+
+% =========================================================================================
+\section{Results}
+
+\subsection{Perception}
+Table~\ref{tab:det} scores YOLOv8-L against simulator ground truth on 914 frames from 25 drives
+(boxes at least 14\,px tall and 40\% visible, IoU 0.5, autorickshaws matched to car or truck).
+At the server's thresholds precision is 83.9\% and recall 67.8\%. Cars are found 92.8\% of the
+time but pedestrians only 37.3\%, and recall falls from 78.4\% within 20\,m to 38.0\% beyond
+40\,m. Most false positives are traffic lights detected on signal poles.
+
+\begin{table}[t]
+\caption{YOLOv8-L on 914 simulator frames (2208 objects)}
+\label{tab:det}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Confidence & Precision & Recall & Exact class \\
+\midrule
+0.35 & 86.1\% & 65.8\% & 51.4\% \\
+Server$^\dagger$ & 83.9\% & 67.8\% & 52.8\% \\
+0.50 & 91.2\% & 55.3\% & 52.2\% \\
+\bottomrule
+\multicolumn{4}{@{}l@{}}{\footnotesize $^\dagger$0.35; person 0.20; motorcycle 0.25.}
+\end{tabular}
+
+\vspace{4pt}
+\begin{tabular}{@{}lc|lc@{}}
+\toprule
+Class & Recall & Distance & Recall \\
+\midrule
+Car & 92.8\% & 0--20 m & 78.4\% \\
+Autorickshaw & 74.1\% & 20--40 m & 58.8\% \\
+Motorcycle & 79.5\% & 40+ m & 38.0\% \\
+Person & 37.3\% & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Driving}
+Table~\ref{tab:drive} gives the results of every driver on the same seeds.
+
+\begin{table}[t]
+\caption{Driving results on the seeded benchmark}
+\label{tab:drive}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+& \multicolumn{3}{c}{Seen (300)} & \multicolumn{3}{c}{Held-out (200)} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Driver & Reach & Clean & Coll/km & Reach & Clean & Coll/km \\
+\midrule
+Autopilot          & 62.7 & 59.3 & 0.95 & 55.0 & 55.0 & 0.20 \\
+LLM planner$^*$    & 35.0 & 35.0 & 0.46 & 30.0 & 30.0 & 0.00 \\
+Policy             & 56.7 & 48.7 & 2.72 & 60.5 & 48.0 & 2.35 \\
+Policy + recovery  & 71.7 & 54.7 & 3.15 & 79.5 & 44.0 & 2.71 \\
+System             & 59.0 & 56.0 & 1.07 & 56.5 & 56.5 & 0.14 \\
+System + recovery  & 64.0 & 61.0 & 0.77 & 54.5 & 54.5 & 0.11 \\
+\bottomrule
+\multicolumn{7}{@{}l@{}}{\footnotesize Reach and Clean in \%. $^*$40-episode subsets.}
+\end{tabular}
+\end{table}
+
+\textit{Policy alone.} The PPO policy reaches the goal about as often as the autopilot
+(56.7\% vs 62.7\% seen, $p=0.08$; 60.5\% vs 55.0\% held-out, $p=0.24$). Its completion on the
+held-out street (60.5\%) is as high as on the training streets (56.7\%), so it carries over to
+the street it never trained on; it also drives faster (15.2 vs 12.4\,km/h seen). It is far
+less careful: it collides 2.72 times per km on the seen set and 2.35 on the held-out set, against
+0.95 and 0.20 for the autopilot, and its clean share on the seen set is 10.6 points lower
+($p=0.0014$). On the narrow street most contacts are with kerbside scenery and the parked
+obstacles themselves, because the policy squeezes past with too little clearance. A third of its
+episodes (35\% held-out, 34\% seen) end standing still, usually nose-in against something it has
+touched.
+
+\textit{Recovery.} The wedge recovery mostly turns long waits after a contact into progress: on
+the held-out street it raises completion from 60.5\% to 79.5\% ($p<0.001$) and cuts episodes that
+end standing still from 35\% to 6\%; on the seen set completion rises from 56.7\% to 71.7\%
+($p<0.001$). The share of clean episodes does not improve significantly (48.0\% to 44.0\%
+held-out, $p=0.40$; 48.7\% to 54.7\% seen, $p=0.08$), and collisions per km rise to 2.71 and 3.15, because
+the policy still makes contact first and then tries again.
+
+\textit{Rule and shield.} Handing parked-car situations to the overtaking rule and adding the
+shield (\emph{System}) mainly removes collisions: they fall from 2.72 to 1.07 per km on the seen
+set and from 2.35 to 0.14 on the held-out set, and the clean share rises from 48.7\% to 56.0\%
+on the seen set ($p=0.03$) and from 48.0\% to 56.5\% on the held-out street, a borderline
+difference ($p=0.053$). Completion does not change significantly. The
+rule took over 687 times in 300 seen episodes and 221 times in 200 held-out episodes. With the
+wedge recovery as well, the system reaches the goal in 64.0\% of seen episodes ($p=0.09$ against
+the system without it) at 0.77 collisions per km, and in 54.5\% of held-out episodes at 0.11 per
+km. Neither version differs significantly from the autopilot in completion ($p\ge0.23$ for
+all four pairings). Per km, the full system collides less than the autopilot on both sets
+(0.77 vs 0.95 seen, 0.11 vs 0.20 held-out), though this does not hold on fresh seeds
+(Section~\ref{sec:rep}). Kerbside scenery and pedestrians cause most of the
+remaining collisions on the seen set (25 and 24 of 62 for the system), and people walked into the
+stationary car another 32 times.
+
+\textit{LLM planner.} On the 40 paired seeds of each set the LLM planner reaches the goal in
+35.0\% of seen episodes against 60.0\% for the autopilot on the same seeds ($p=0.006$), and in
+30.0\% of held-out episodes against 55.0\% ($p=0.002$). It is the most cautious driver: three
+contacts in 6.5\,km on the seen set and none in 6.1\,km on the held-out set. It fails by being
+slow. It averages 8--9\,km/h on completed routes, and 35\% (seen) and 42.5\% (held-out) of its
+episodes run out of time while still moving, typically waiting or creeping behind a parked car
+instead of authorising a pass. Of its 950 planner requests, 301 (32\%) failed because both free
+tiers were rate-limited, and the car then kept its last manoeuvre. These figures are therefore a
+lower bound for the planner with an unthrottled model.
+
+\textit{Fixing the overtaking rule.} A diagnostic log of every unfinished episode showed that the
+rule waited forever in three situations: on two-lane roads its only candidate was a full lane
+towards the kerb, where the obstacle itself was; on the narrow street a second parked car or an
+oncoming vehicle closed the gap; and its own back-up manoeuvre swung the car to the far kerb.
+Trying the smallest clearing shift, re-planning a pass that stalls for 4\,s, reversing straight
+when returning to the lane, and the give-way of oncoming agents raised the full system (with
+recovery) from 53.7\% to 64.0\% on the seen set ($p=0.0004$) and from 46.5\% to 54.5\% on the
+held-out set, a borderline difference that is not significant at the 0.05 level ($p=0.052$),
+with collisions unchanged. The give-way on its own was not significant (54.0\% to 54.5\%
+held-out, $p=1.0$; 59.3\% to 64.0\% seen, $p=0.12$).
+
+\subsection{Replication on Fresh Seeds}
+\label{sec:rep}
+To check that these results are not tied to one draw of scenarios, every driver except the LLM
+was run again on a new seed range (300 seen and 200 held-out scenarios), with the same trained
+policy and the same built simulator (Table~\ref{tab:rep}). Traffic is not seeded in either run.
+
+\begin{table}[t]
+\caption{Replication on fresh seeds (original $\rightarrow$ new)}
+\label{tab:rep}
+\centering
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Seen (300)} & \multicolumn{2}{c}{Held-out (200)} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Driver & Reach & Coll/km & Reach & Coll/km \\
+\midrule
+Autopilot         & 62.7$\rightarrow$58.3 & 0.95$\rightarrow$0.95 & 55.0$\rightarrow$59.5 & 0.20$\rightarrow$0.10 \\
+Policy            & 56.7$\rightarrow$62.3 & 2.72$\rightarrow$3.09 & 60.5$\rightarrow$62.0 & 2.35$\rightarrow$1.54 \\
+Policy + rec.     & 71.7$\rightarrow$74.0 & 3.15$\rightarrow$3.00 & 79.5$\rightarrow$79.0 & 2.71$\rightarrow$1.96 \\
+System            & 59.0$\rightarrow$60.7 & 1.07$\rightarrow$0.74 & 56.5$\rightarrow$60.5 & 0.14$\rightarrow$0.21 \\
+System + rec.     & 64.0$\rightarrow$57.7 & 0.77$\rightarrow$1.24 & 54.5$\rightarrow$59.5 & 0.11$\rightarrow$0.08 \\
+\bottomrule
+\multicolumn{5}{@{}l@{}}{\footnotesize Reach in \%. Clean shares follow Reach within 0--8 points.}
+\end{tabular}
+\end{table}
+
+Three findings replicate. The policy alone completes about as often as the autopilot (62.3\% vs
+58.3\% seen, $p=0.26$; 62.0\% vs 59.5\% held-out, $p=0.64$) but collides far more. The wedge
+recovery raises the policy's completion again (62.3\% to 74.0\% seen, $p=0.0003$; 62.0\% to
+79.0\% held-out, $p=0.0001$). The rule and shield again remove most of the policy's collisions
+(3.09 to 0.74 per km seen, 1.54 to 0.21 held-out) without changing completion, and neither
+system variant differs from the autopilot in completion ($p\ge0.48$ for all four pairings).
+
+Two findings do not replicate. The full system with recovery reached 57.7\% of the new seen
+scenarios, not 64.0\%, and collided 1.24 times per km against 0.95 for the autopilot ($p=0.14$,
+exact Poisson test) and 0.74 for the system without recovery ($p=0.006$). The lower per-km
+collision rate of the full system against the autopilot is therefore not a stable result: on
+the new seeds the system without recovery is lower on the seen set (0.74 vs 0.95, $p=0.23$) and
+on the held-out set the counts (3--8 collisions) are too small to separate the drivers. The
+64.0\% figure of Table~\ref{tab:drive} was a favourable draw; the replication supports equal
+completion and a collision rate similar to the autopilot's, not a lower one.
+
+% =========================================================================================
+\section{Discussion}
+
+\textit{Learning against rules.} The PPO policy alone completes about as many routes as the
+autopilot and keeps that rate on a street it never saw, but it collides an order of magnitude
+more often per km. The hierarchical system keeps most of the policy's driving and lets the rule
+handle the hardest case, passing parked vehicles. It then matches the autopilot's completion,
+collides far less than the policy, and about as often as the autopilot; the lower rate seen on
+the first seed range did not replicate. On this benchmark, learning has
+not yet produced more completions than well-tuned rules. Its value lies in being one of several
+interchangeable decision modules over a shared, safe execution layer.
+
+\textit{Deadlocks, not crashes.} Most unfinished episodes of every driver end standing still or
+crawling, not in a crash. The largest single gain in the full system came from diagnosing these
+episodes on fixed seeds: fixing the overtaking rule and letting oncoming agents give way on the
+narrow street. A standoff in a narrow street involves both parties, so a benchmark for Indian
+traffic needs road users that cooperate as well as drivers that react.
+
+\textit{What to measure.} The wedge recovery raises completion by 15--19 points without
+improving the clean share, because it turns a stuck car into one that hits something and
+carries on. Completion alone would rank it best. Completion with no collision, and collisions
+per km, should be reported alongside it. Differences of a few points between configurations
+also moved by up to 6 points between seed ranges, so results should be replicated on fresh
+seeds before they are compared.
+
+\textit{LLM planning.} The LLM is the safest driver but too hesitant for routes with a time
+limit, and with free tiers a third of its requests fail. The tactical-level interface is
+sound, since the same controllers execute its decisions, but it needs a faster, locally hosted
+model and a prompt that authorises passing more readily.
+
+\textit{Limitations.} The drivers see simulator ground truth rather than detections; pedestrian
+recall of 37\% shows that closing this loop is the main step towards realism. The traffic agents
+are scripted, so their reactions are more predictable than real drivers. LLM results cover only
+40 episodes per set and was limited by free-tier rate limits. Pedestrians and kerbside scenery
+cause most collisions on the busy training streets, and on the held-out street many failed
+episodes still run out of time while
+crawling round obstacles. Every result is from simulation, and transfer to real roads is
+untested.
+
+% =========================================================================================
+\section{Conclusion}
+
+We built a simulator of Indian urban traffic, with a seeded benchmark that holds one street out
+of training, and used it to compare rule-based, LLM and PPO drivers on identical scenarios.
+A COCO-trained YOLOv8-L finds 92.8\% of cars in the rendered frames but only 37.3\% of
+pedestrians. The PPO policy alone completes 60.5\% of held-out routes at 2.35 collisions per km.
+The hierarchical system combines it with the overtaking rule, a shield and a wedge recovery, and
+completes 64.0\% of seen and 54.5\% of held-out routes at 0.77 and 0.11 collisions per km. This
+matches the rule-based autopilot's completion; on a fresh seed range it again matched the
+autopilot's completion (57.7\% and 59.5\%) at a similar collision rate, so equal completion
+replicates but fewer collisions does not. The LLM planner rarely
+collides but completes only 30--35\% of routes, mostly because it is too slow. Diagnosing failures
+on fixed seeds, and adding a give-way for oncoming traffic, raised the full system's completion
+from 53.7\% to 64.0\% on the training streets ($p=0.0004$) and, less certainly, from 46.5\% to
+54.5\% on the held-out street ($p=0.052$). Future work will drive from detections instead of ground truth,
+fine-tune the detector on Indian road users and simulator frames, train the policy with the rule
+and shield in the loop, and run the planner on a local model.
+
+\begin{thebibliography}{99}
+
+\bibitem{dosovitskiy2017carla}
+A. Dosovitskiy, G. Ros, F. Codevilla, A. L\'opez, and V. Koltun, ``CARLA: An open urban driving
+simulator'', In Proceedings of the 1st Annual Conference on Robot Learning, CoRL'17, PMLR 78,
+pages 1--16, Mountain View, CA, USA, 2017.
+
+\bibitem{varma2019idd}
+G. Varma, A. Subramanian, A. Namboodiri, M. Chandraker, and C. V. Jawahar, ``IDD: A dataset for
+exploring problems of autonomous navigation in unconstrained environments'', In Proceedings of
+the IEEE Winter Conference on Applications of Computer Vision, WACV'19, pages 1743--1751,
+Waikoloa, HI, USA, 2019, doi: 10.1109/WACV.2019.00190.
+
+\bibitem{schulman2017ppo}
+J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, ``Proximal policy optimization
+algorithms'', arXiv preprint arXiv:1707.06347, 2017, doi: 10.48550/arXiv.1707.06347.
+
+\bibitem{schulman2016gae}
+J. Schulman, P. Moritz, S. Levine, M. Jordan, and P. Abbeel, ``High-dimensional continuous
+control using generalized advantage estimation'', In Proceedings of the 4th International
+Conference on Learning Representations, ICLR'16, San Juan, Puerto Rico, 2016,
+doi: 10.48550/arXiv.1506.02438.
+
+\bibitem{jocher2023yolov8}
+G. Jocher, A. Chaurasia, and J. Qiu, ``Ultralytics YOLOv8'', software, 2023. [Online].
+Available: \url{https://github.com/ultralytics/ultralytics}
+
+\bibitem{redmon2016yolo}
+J. Redmon, S. Divvala, R. Girshick, and A. Farhadi, ``You only look once: Unified, real-time
+object detection'', In Proceedings of the IEEE Conference on Computer Vision and Pattern
+Recognition, CVPR'16, pages 779--788, Las Vegas, NV, USA, 2016, doi: 10.1109/CVPR.2016.91.
+
+\bibitem{shah2018airsim}
+S. Shah, D. Dey, C. Lovett, and A. Kapoor, ``AirSim: High-fidelity visual and physical
+simulation for autonomous vehicles'', In Field and Service Robotics, Springer Proceedings in
+Advanced Robotics, vol. 5, pages 621--635, Cham, Switzerland, 2018,
+doi: 10.1007/978-3-319-67361-5\_40.
+
+\bibitem{lopez2018sumo}
+P. A. Lopez, M. Behrisch, L. Bieker-Walz, J. Erdmann, Y.-P. Fl\"otter\"od, R. Hilbrich,
+L. L\"ucken, J. Rummel, P. Wagner, and E. Wie{\ss}ner, ``Microscopic traffic simulation using
+SUMO'', In Proceedings of the 21st International Conference on Intelligent Transportation
+Systems, ITSC'18, pages 2575--2582, Maui, HI, USA, 2018, doi: 10.1109/ITSC.2018.8569938.
+
+\bibitem{kiran2022drl}
+B. R. Kiran, I. Sobh, V. Talpaert, P. Mannion, A. A. Al Sallab, S. Yogamani, and P. P\'erez,
+``Deep reinforcement learning for autonomous driving: A survey'', IEEE Transactions on
+Intelligent Transportation Systems, vol. 23, no. 6, pages 4909--4926, 2022,
+doi: 10.1109/TITS.2021.3054625.
+
+\bibitem{rajeswaran2018dapg}
+A. Rajeswaran, V. Kumar, A. Gupta, G. Vezzani, J. Schulman, E. Todorov, and S. Levine,
+``Learning complex dexterous manipulation with deep reinforcement learning and
+demonstrations'', In Proceedings of Robotics: Science and Systems, RSS'18, Pittsburgh, PA, USA,
+2018, doi: 10.15607/RSS.2018.XIV.049.
+
+\bibitem{alshiekh2018shield}
+M. Alshiekh, R. Bloem, R. Ehlers, B. K\"onighofer, S. Niekum, and U. Topcu, ``Safe reinforcement
+learning via shielding'', In Proceedings of the 32nd AAAI Conference on Artificial
+Intelligence, AAAI'18, pages 2669--2678, New Orleans, LA, USA, 2018,
+doi: 10.1609/aaai.v32i1.11797.
+
+\bibitem{fu2024drive}
+D. Fu, X. Li, L. Wen, M. Dou, P. Cai, B. Shi, and Y. Qiao, ``Drive like a human: Rethinking
+autonomous driving with large language models'', In Proceedings of the IEEE/CVF Winter
+Conference on Applications of Computer Vision Workshops, WACVW'24, pages 910--919, Waikoloa,
+HI, USA, 2024, doi: 10.1109/WACVW60836.2024.00102.
+
+\bibitem{sha2023languagempc}
+H. Sha, Y. Mu, Y. Jiang, L. Chen, C. Xu, P. Luo, S. E. Li, M. Tomizuka, W. Zhan, and M. Ding,
+``LanguageMPC: Large language models as decision makers for autonomous driving'', arXiv
+preprint arXiv:2310.03026, 2023, doi: 10.48550/arXiv.2310.03026.
+
+\bibitem{hart1968astar}
+P. E. Hart, N. J. Nilsson, and B. Raphael, ``A formal basis for the heuristic determination of
+minimum cost paths'', IEEE Transactions on Systems Science and Cybernetics, vol. 4, no. 2,
+pages 100--107, 1968, doi: 10.1109/TSSC.1968.300136.
+
+\bibitem{douglas1973rdp}
+D. H. Douglas and T. K. Peucker, ``Algorithms for the reduction of the number of points required
+to represent a digitized line or its caricature'', Cartographica, vol. 10, no. 2, pages
+112--122, 1973, doi: 10.3138/FM57-6770-U75U-7727.
+
+\bibitem{coulter1992purepursuit}
+R. C. Coulter, ``Implementation of the pure pursuit path tracking algorithm'', Technical Report
+CMU-RI-TR-92-01, Robotics Institute, Carnegie Mellon University, Pittsburgh, PA, USA, 1992.
+
+\bibitem{treiber2000idm}
+M. Treiber, A. Hennecke, and D. Helbing, ``Congested traffic states in empirical observations
+and microscopic simulations'', Physical Review E, vol. 62, no. 2, pages 1805--1824, 2000,
+doi: 10.1103/PhysRevE.62.1805.
+
+\bibitem{mcnemar1947}
+Q. McNemar, ``Note on the sampling error of the difference between correlated proportions or
+percentages'', Psychometrika, vol. 12, no. 2, pages 153--157, 1947, doi: 10.1007/BF02295996.
+
+\end{thebibliography}
+
+\end{document}

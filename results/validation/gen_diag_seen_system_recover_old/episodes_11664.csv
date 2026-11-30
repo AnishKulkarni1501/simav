@@ -1,0 +1,9 @@
+0,7300000,seen,system,random,311,1,118,-78,reached_B,72.4,3,0,0,,0,,0,1,0,0
+1,7300001,seen,system,atob,150,2,24,2,reached_B,32.7,4,0,0,,0,,1,1,0,0
+2,7300002,seen,system,random,194,3,-74,122,reached_B,55.5,4,0,0,,0,,1,0,0,0
+3,7300003,seen,system,atob,495,3,-202,-118,reached_B,130.3,5,0,0,,0,,3,4,0,0
+4,7300004,seen,system,random,213,3,26,2,timeout,111.2,113,0,0,,64,Truck (Outer ring clockwise #1),0,1,0,0
+5,7300005,seen,system,atob,150,2,24,2,timeout,89.9,52,0,0,,0,Car (East half #4),1,5,0,0
+6,7300006,seen,system,atob,382,2,-122,-89,timeout,167.2,332,0,0,,130,TwoWheeler (West half #5),0,1,0,0
+7,7300007,seen,system,random,302,3,62,118,reached_B,72.2,4,0,0,,0,,1,1,0,0
+8,7300008,seen,system,atob,473,2,-180,-118,timeout,197.6,85,0,0,,117,AutoRickshaw (Middle westbound #5),2,3,0,0

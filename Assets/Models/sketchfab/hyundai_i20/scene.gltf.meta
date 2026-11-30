@@ -1,0 +1,58 @@
+fileFormatVersion: 2
+guid: eeaf899876b29d04c95db150c85b58f3
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Models\sketchfab\hyundai_i20\scene.bin
+    assetPath: Assets\Models\sketchfab\hyundai_i20\scene.bin
+  - type: 1
+    originalUri: Assets\Models\sketchfab\hyundai_i20\textures\00576200__env_4_spec_diffuse.jpeg
+    assetPath: Assets\Models\sketchfab\hyundai_i20\textures\00576200__env_4_spec_diffuse.jpeg
+  - type: 1
+    originalUri: Assets\Models\sketchfab\hyundai_i20\textures\New_Material_diffuse.jpeg
+    assetPath: Assets\Models\sketchfab\hyundai_i20\textures\New_Material_diffuse.jpeg
+  - type: 1
+    originalUri: Assets\Models\sketchfab\hyundai_i20\textures\Platform_diffuse.jpeg
+    assetPath: Assets\Models\sketchfab\hyundai_i20\textures\Platform_diffuse.jpeg
+  - type: 1
+    originalUri: Assets\Models\sketchfab\hyundai_i20\textures\Platform_specularGlossiness.png
+    assetPath: Assets\Models\sketchfab\hyundai_i20\textures\Platform_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\Models\sketchfab\hyundai_i20\textures\details_diffuse.jpeg
+    assetPath: Assets\Models\sketchfab\hyundai_i20\textures\details_diffuse.jpeg
+  - type: 1
+    originalUri: Assets\Models\sketchfab\hyundai_i20\textures\diffuse__env_4_spec_diffuse.jpeg
+    assetPath: Assets\Models\sketchfab\hyundai_i20\textures\diffuse__env_4_spec_diffuse.jpeg
+  - type: 1
+    originalUri: Assets\Models\sketchfab\hyundai_i20\textures\illum__env_4_spec_trans_diffuse.jpeg
+    assetPath: Assets\Models\sketchfab\hyundai_i20\textures\illum__env_4_spec_trans_diffuse.jpeg
+  - type: 1
+    originalUri: Assets\Models\sketchfab\hyundai_i20\textures\platforma_cray_diffuse.png
+    assetPath: Assets\Models\sketchfab\hyundai_i20\textures\platforma_cray_diffuse.png
+  - type: 1
+    originalUri: Assets\Models\sketchfab\hyundai_i20\textures\platforma_cray_specularGlossiness.png
+    assetPath: Assets\Models\sketchfab\hyundai_i20\textures\platforma_cray_specularGlossiness.png
+  reportItems: []

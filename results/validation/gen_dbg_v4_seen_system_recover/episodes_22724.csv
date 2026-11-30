@@ -1,0 +1,75 @@
+0,9300000,seen,system,atob,282,0,-102,118,timeout,133.9,162,0,0,,0,,0,2,0,1
+1,9300001,seen,system,random,213,1,26,2,reached_B,41.0,3,0,0,,0,,0,0,0,0
+2,9300002,seen,system,atob,360,1,-122,-67,timeout,159.9,110,0,0,,3,Car (North-east block #2),1,6,0,0
+3,9300003,seen,system,random,273,1,-122,86,reached_B,72.9,3,0,0,,0,,0,1,0,0
+4,9300004,seen,system,atob,154,1,20,2,reached_B,33.8,4,0,0,,0,,1,1,0,0
+5,9300005,seen,system,atob,150,2,24,2,reached_B,33.3,4,0,0,,0,,1,1,0,0
+6,9300006,seen,system,random,392,1,118,-46,timeout,170.6,30,0,0,,70,TwoWheeler (Outer ring anticlockwise #7),1,3,0,0
+7,9300007,seen,system,random,372,3,-2,-26,timeout,164.0,168,0,0,,8,,2,3,0,0
+8,9300008,seen,system,random,205,2,-2,-92,reached_B,103.9,3,0,0,,0,,2,3,0,0
+9,9300009,seen,system,atob,154,0,20,2,reached_B,44.0,4,0,0,,0,,0,1,0,0
+10,9300010,seen,system,random,285,0,122,52,reached_B,82.3,5,0,0,,0,,0,2,0,0
+11,9300011,seen,system,random,211,0,28,122,reached_B,48.0,3,0,0,,0,,0,0,0,0
+12,9300012,seen,system,random,215,0,24,2,reached_B,44.3,3,0,0,,0,,0,0,0,0
+13,9300013,seen,system,random,261,1,118,92,timeout,127.1,139,0,0,,95,,1,1,0,0
+14,9300014,seen,system,atob,463,3,-170,-118,reached_B,114.1,5,0,0,,0,,3,2,0,0
+15,9300015,seen,system,random,188,0,2,68,reached_B,62.8,4,0,0,,0,,0,1,0,0
+16,9300016,seen,system,random,212,3,-212,122,reached_B,39.4,4,0,0,,0,,1,1,0,0
+17,9300017,seen,system,atob,221,3,-2,78,reached_B,47.0,3,0,0,,0,,1,1,0,0
+18,9300018,seen,system,random,280,1,40,-122,reached_B,55.5,4,0,0,,0,,1,1,0,0
+19,9300019,seen,system,atob,436,2,-238,105,reached_B,168.7,4,0,0,,0,,3,3,0,2
+20,9300020,seen,system,random,257,2,-122,-18,timeout,125.8,105,0,0,,15,,1,5,0,0
+21,9300021,seen,system,atob,236,0,-56,118,reached_B,72.2,4,0,0,,0,,0,0,0,0
+22,9300022,seen,system,atob,150,2,24,2,reached_B,36.4,4,0,0,,0,,1,1,0,0
+23,9300023,seen,system,random,285,1,-166,122,reached_B,72.8,3,0,0,,0,,1,3,0,0
+24,9300024,seen,system,random,280,3,-160,-118,reached_B,70.3,4,0,0,,0,,1,1,0,0
+25,9300025,seen,system,random,270,2,30,118,timeout,130.0,154,0,0,,100,Car (Outer ring anticlockwise #1),1,2,0,0
+26,9300026,seen,system,atob,220,1,-40,118,reached_B,101.1,4,0,0,,0,,1,1,0,0
+27,9300027,seen,system,random,255,3,-2,-22,timeout,125.1,27,0,0,,10,Car (Outer ring anticlockwise #1),2,2,0,0
+28,9300028,seen,system,random,86,1,2,-34,reached_B,29.5,4,0,0,,0,,0,0,0,0
+29,9300029,seen,system,atob,446,2,-238,95,reached_B,176.1,4,0,0,,0,,1,0,0,3
+30,9300030,seen,system,random,187,1,-2,46,timeout,102.4,31,0,0,,51,Car (Middle eastbound #2),1,2,0,0
+31,9300031,seen,system,atob,242,2,-62,118,timeout,120.6,164,0,0,,74,Car (East half #4),0,5,0,0
+32,9300032,seen,system,random,188,1,118,-68,reached_B,34.0,4,0,0,,0,,0,1,0,0
+33,9300033,seen,system,atob,459,2,-166,-118,timeout,193.0,279,1,0,hit_town_obstacle@31,104,AutoRickshaw (Middle westbound #5),1,3,0,0
+34,9300034,seen,system,atob,388,3,-122,-95,timeout,169.2,232,0,0,,9,Shopper (crossing),2,9,0,1
+35,9300035,seen,system,random,208,3,-88,-118,timeout,109.3,166,0,0,,56,,0,0,0,0
+36,9300036,seen,system,random,165,0,-122,68,reached_B,34.5,3,0,0,,0,,0,1,0,0
+37,9300037,seen,system,random,165,3,118,68,reached_B,45.8,3,0,0,,0,,1,2,0,0
+38,9300038,seen,system,atob,150,1,24,2,reached_B,64.5,4,0,0,,0,,0,3,0,0
+39,9300039,seen,system,random,207,1,-2,-88,timeout,109.2,11,0,0,,0,,1,3,0,0
+40,9300040,seen,system,random,394,0,-162,122,timeout,171.3,146,0,1,struck:hit_pedestrian@114,0,,2,3,0,0
+41,9300041,seen,system,atob,150,0,24,2,reached_B,30.8,4,0,0,,0,,0,0,0,0
+42,9300042,seen,system,random,204,2,-2,-84,timeout,108.0,56,0,0,,0,,0,1,0,0
+43,9300043,seen,system,atob,394,2,-214,118,timeout,171.3,68,0,0,,9,Ambulance (East half #1),0,2,0,0
+44,9300044,seen,system,random,308,1,-188,-118,timeout,142.7,86,0,0,,30,,1,2,0,0
+45,9300045,seen,system,atob,542,1,-238,-1,timeout,220.6,542,0,0,,206,,0,0,0,0
+46,9300046,seen,system,atob,194,2,-2,28,timeout,104.6,166,0,0,,53,Car (North-east block #2),0,0,0,0
+47,9300047,seen,system,random,271,2,-122,88,reached_B,86.2,3,0,0,,0,,0,2,0,0
+48,9300048,seen,system,random,216,1,-24,-122,reached_B,77.1,4,0,0,,0,,1,3,0,0
+49,9300049,seen,system,random,303,2,-50,118,timeout,141.1,273,0,0,,122,Bus (Outer ring anticlockwise #5),0,1,0,0
+50,9300050,seen,system,atob,213,3,-2,86,timeout,111.1,39,0,0,,0,,2,3,0,0
+51,9300051,seen,system,random,308,0,68,-122,reached_B,61.8,4,0,0,,0,,0,0,0,0
+52,9300052,seen,system,random,199,2,86,-2,reached_B,67.1,3,0,0,,0,,1,3,0,0
+53,9300053,seen,system,random,424,3,-72,122,timeout,181.3,14,0,0,,0,,2,2,0,1
+54,9300054,seen,system,random,201,2,-2,38,reached_B,58.0,3,0,0,,0,,2,1,0,0
+55,9300055,seen,system,atob,422,1,-136,-118,timeout,180.6,106,0,0,,0,,2,14,0,0
+56,9300056,seen,system,random,199,0,-2,-80,reached_B,46.6,3,0,0,,0,,1,1,0,0
+57,9300057,seen,system,atob,240,2,-60,118,reached_B,74.6,4,0,0,,0,,1,2,0,0
+58,9300058,seen,system,atob,435,3,-142,-118,reached_B,118.9,5,0,0,,0,,2,4,1,0
+59,9300059,seen,system,random,210,3,90,-2,timeout,110.0,40,0,0,,0,,2,3,0,1
+60,9300060,seen,system,atob,309,2,-23,-118,reached_B,82.4,3,0,0,,0,,1,1,0,0
+61,9300061,seen,system,random,171,2,-52,122,reached_B,42.5,3,0,0,,0,,0,0,0,0
+62,9300062,seen,system,atob,231,3,-2,-58,timeout,117.0,61,0,0,,0,Bus (Outer ring anticlockwise #5),2,3,0,0
+63,9300063,seen,system,atob,441,1,-148,-118,reached_B,97.7,5,0,0,,0,,2,2,0,0
+64,9300064,seen,system,random,337,1,97,118,timeout,152.4,163,0,0,,93,Car (Outer ring anticlockwise #6),0,4,0,0
+65,9300065,seen,system,random,303,3,70,118,timeout,141.1,139,0,0,,86,Car (Outer ring anticlockwise #1),0,10,0,0
+66,9300066,seen,system,random,188,2,122,68,reached_B,43.6,4,0,0,,0,,2,1,0,0
+67,9300067,seen,system,atob,513,1,-220,-118,reached_B,130.2,5,0,0,,0,,1,2,0,0
+68,9300068,seen,system,random,171,2,-2,-58,timeout,97.1,67,0,0,,1,Stray cow,1,5,0,0
+69,9300069,seen,system,random,251,3,-102,-2,reached_B,61.2,5,0,0,,0,,2,2,0,0
+70,9300070,seen,system,atob,158,1,16,2,reached_B,49.0,4,0,0,,0,,1,1,0,0
+71,9300071,seen,system,random,394,3,-42,122,timeout,171.3,242,0,0,,80,,1,1,0,0
+72,9300072,seen,system,atob,380,2,-200,118,reached_B,125.9,4,0,0,,0,,1,2,0,0
+73,9300073,seen,system,random,191,2,-42,118,reached_B,48.7,3,0,0,,0,,2,2,0,0
+74,9300074,seen,system,atob,452,1,-238,89,reached_B,114.2,4,0,0,,0,,1,1,0,0

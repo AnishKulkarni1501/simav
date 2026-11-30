@@ -1,0 +1,7 @@
+8000008 | timeout | still 0 | gap Infinity | lane 0.4 | final: RL policy (training) | offset +0.5 m, 22 km/h || first over 3.5 m out:  || 65s RL policy (training) | offset # m, # km/h
+8000016 | timeout | still 81 | gap 0.4 | lane 1.5 | final: RL policy (training) | offset +2.9 m, 0 km/h || first over 3.5 m out:  || 104s RL policy (training) | offset # m, # km/h
+8000019 | timeout | still 0 | gap 8.9 | lane 0.7 | final: RL policy (training) | offset +1.0 m, 6 km/h || first over 3.5 m out:  || 75s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+8000039 | timeout | still 0 | gap 11.6 | lane 1.0 | final: RL recovery: backing off to get round || first over 3.5 m out:  || 89s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+8000042 | timeout | still 4 | gap 6.0 | lane 0.7 | final: RL policy (training) | offset +0.0 m, 0 km/h || first over 3.5 m out:  || 65s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+8000043 | timeout | still 0 | gap 15.1 | lane 1.0 | final: RL policy (training) | offset +1.1 m, 15 km/h || first over 3.5 m out:  || 87s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+8000049 | timeout | still 3 | gap 2.7 | lane -0.4 | final: RL policy (training) | offset -0.1 m, 1 km/h || first over 3.5 m out:  || 88s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round

@@ -1,0 +1,10 @@
+0,7100000,heldout,llm,random,311,2,-164,118,timeout,143.6,177,0,0,,45,AutoRickshaw (Residential #1),1,0,0,0
+1,7100001,heldout,llm,random,214,1,-238,94,timeout,111.3,22,0,0,,0,,1,0,0,0
+2,7100002,heldout,llm,random,287,3,-188,118,timeout,135.6,223,0,0,,0,RL random Parked car,0,0,0,0
+3,7100003,heldout,llm,random,265,1,-242,-24,reached_B,125.8,3,0,0,,0,,3,0,0,0
+4,7100004,heldout,llm,random,283,3,-192,118,timeout,134.3,215,0,0,,107,RL random Broken-down car (blocking lane),0,0,0,0
+5,7100005,heldout,llm,random,186,0,-238,66,timeout,102.0,6,0,0,,0,,1,0,0,0
+6,7100006,heldout,llm,random,279,3,-196,118,reached_B,124.4,3,0,0,,0,,2,0,0,0
+7,7100007,heldout,llm,random,277,1,-198,118,reached_B,101.5,3,0,0,,0,,1,0,0,0
+8,7100008,heldout,llm,random,291,3,-184,118,timeout,137.0,221,0,0,,0,RL random Parked two-wheeler,0,0,0,0
+9,7100009,heldout,llm,random,285,3,-190,118,timeout,135.0,189,0,0,,58,,1,0,0,0

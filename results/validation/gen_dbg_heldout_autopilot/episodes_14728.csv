@@ -1,0 +1,50 @@
+0,7200000,heldout,autopilot,random,188,3,-238,68,timeout,102.7,80,0,0,,0,RL random Broken-down car (blocking lane),0,0,0,0
+1,7200001,heldout,autopilot,random,299,1,-176,118,reached_B,89.0,3,0,0,,0,,2,0,0,0
+2,7200002,heldout,autopilot,random,249,2,-226,118,reached_B,89.9,3,0,0,,0,,1,0,0,0
+3,7200003,heldout,autopilot,random,317,1,-158,118,reached_B,81.6,3,0,0,,0,,2,0,0,0
+4,7200004,heldout,autopilot,random,188,2,-238,68,timeout,102.7,134,0,0,,0,Parked car,0,0,0,0
+5,7200005,heldout,autopilot,random,305,2,-170,118,timeout,141.6,145,0,0,,17,,1,0,0,0
+6,7200006,heldout,autopilot,random,265,1,-210,118,timeout,128.3,59,0,0,,0,Parked car,0,0,0,0
+7,7200007,heldout,autopilot,random,263,2,-212,118,timeout,127.6,231,0,0,,47,RL random Parked car,0,0,0,0
+8,7200008,heldout,autopilot,random,188,2,-238,68,reached_B,50.2,4,0,0,,0,,2,0,0,0
+9,7200009,heldout,autopilot,random,186,0,-238,66,reached_B,49.8,4,0,0,,0,,1,0,0,0
+10,7200010,heldout,autopilot,random,188,3,-238,68,timeout,102.7,68,0,0,,62,RL random Broken-down car (blocking lane),1,0,0,0
+11,7200011,heldout,autopilot,random,305,3,-170,118,reached_B,101.5,3,0,0,,0,,2,0,0,0
+12,7200012,heldout,autopilot,random,210,0,-238,90,reached_B,57.8,4,0,0,,0,,1,0,0,0
+13,7200013,heldout,autopilot,random,214,2,-238,94,reached_B,58.1,4,0,0,,0,,2,0,0,0
+14,7200014,heldout,autopilot,random,210,1,-238,90,timeout,110.0,178,0,0,,1,,0,0,0,0
+15,7200015,heldout,autopilot,random,214,1,-238,94,reached_B,103.7,4,0,0,,0,,1,0,0,0
+16,7200016,heldout,autopilot,random,313,2,-162,118,timeout,144.3,147,0,0,,98,RL random Parked two-wheeler,1,0,0,0
+17,7200017,heldout,autopilot,random,212,3,-238,92,reached_B,73.1,4,0,0,,0,,1,0,0,0
+18,7200018,heldout,autopilot,random,311,2,-164,118,timeout,143.6,165,0,0,,1,RL random Broken-down car (blocking lane),0,0,0,0
+19,7200019,heldout,autopilot,random,186,3,-238,66,timeout,102.0,68,0,0,,46,RL random Broken-down car (blocking lane),0,0,0,0
+20,7200020,heldout,autopilot,random,208,0,-238,88,reached_B,104.0,4,0,0,,0,,1,0,0,0
+21,7200021,heldout,autopilot,random,265,3,-242,-24,reached_B,69.2,3,0,0,,0,,3,0,0,0
+22,7200022,heldout,autopilot,random,214,2,-238,94,reached_B,56.0,4,0,0,,0,,2,0,0,0
+23,7200023,heldout,autopilot,random,283,2,-242,-42,timeout,134.4,93,0,0,,61,,1,0,0,0
+24,7200024,heldout,autopilot,random,212,1,-238,92,timeout,110.7,36,0,0,,44,Parked car,0,0,0,0
+25,7200025,heldout,autopilot,random,212,1,-238,92,timeout,110.7,36,0,0,,30,Parked car,0,0,0,0
+26,7200026,heldout,autopilot,random,265,2,-242,-24,reached_B,67.2,3,0,0,,0,,3,0,0,0
+27,7200027,heldout,autopilot,random,214,0,-238,94,reached_B,67.0,4,0,0,,0,,2,0,0,0
+28,7200028,heldout,autopilot,random,273,2,-202,118,timeout,131.0,233,0,0,,48,RL random Parked car,0,0,0,0
+29,7200029,heldout,autopilot,random,319,3,-156,118,timeout,146.3,147,0,0,,42,RL random Parked two-wheeler,1,0,0,0
+30,7200030,heldout,autopilot,random,319,3,-156,118,timeout,146.3,181,0,0,,0,Parked car,0,0,0,0
+31,7200031,heldout,autopilot,random,208,0,-238,88,reached_B,74.2,4,0,0,,0,,1,0,0,0
+32,7200032,heldout,autopilot,random,287,3,-188,118,timeout,135.6,145,0,0,,12,Car (Residential #2),0,0,0,0
+33,7200033,heldout,autopilot,random,208,0,-238,88,reached_B,76.9,4,0,0,,0,,1,0,0,0
+34,7200034,heldout,autopilot,random,210,3,-238,90,reached_B,77.0,4,0,0,,0,,1,0,0,0
+35,7200035,heldout,autopilot,random,265,1,-242,-24,reached_B,64.5,3,0,0,,0,,2,0,0,0
+36,7200036,heldout,autopilot,random,249,0,-226,118,reached_B,68.1,3,0,0,,0,,1,0,0,0
+37,7200037,heldout,autopilot,random,303,2,-172,118,timeout,141.0,105,0,0,,83,RL random Parked car,1,0,0,0
+38,7200038,heldout,autopilot,random,186,0,-238,66,reached_B,70.0,4,0,0,,0,,1,0,0,0
+39,7200039,heldout,autopilot,random,269,0,-206,118,reached_B,90.6,3,0,0,,0,,1,0,0,0
+40,7200040,heldout,autopilot,random,210,3,-238,90,reached_B,86.0,4,0,0,,0,,1,0,0,0
+41,7200041,heldout,autopilot,random,247,3,-228,118,timeout,122.3,35,1,0,hit_town_obstacle@118,0,Parked car,1,0,0,0
+42,7200042,heldout,autopilot,random,188,3,-238,68,timeout,102.7,154,0,0,,87,RL random Broken-down car (blocking lane),0,0,0,0
+43,7200043,heldout,autopilot,random,212,1,-238,92,timeout,110.7,122,0,0,,75,,0,0,0,0
+44,7200044,heldout,autopilot,random,283,2,-242,-42,timeout,134.4,235,0,0,,53,Parked car,0,0,0,0
+45,7200045,heldout,autopilot,random,253,2,-222,118,timeout,124.3,73,0,0,,0,,0,0,0,0
+46,7200046,heldout,autopilot,random,283,1,-242,-42,reached_B,71.1,3,0,0,,0,,2,0,0,0
+47,7200047,heldout,autopilot,random,214,2,-238,94,timeout,111.3,150,0,0,,87,RL random Parked car,0,0,0,0
+48,7200048,heldout,autopilot,random,291,1,-184,118,reached_B,95.9,3,0,0,,0,,1,0,0,0
+49,7200049,heldout,autopilot,random,186,1,-238,66,timeout,102.0,80,0,0,,0,RL random Broken-down car (blocking lane),1,0,0,0

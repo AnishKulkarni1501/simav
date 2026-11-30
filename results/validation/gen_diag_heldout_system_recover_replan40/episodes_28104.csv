@@ -1,0 +1,10 @@
+0,7300000,heldout,system,random,283,3,-242,-42,reached_B,103.7,3,0,0,,0,,4,4,0,0
+1,7300001,heldout,system,random,214,3,-238,94,timeout,111.3,196,0,0,,3,RL random Parked car,0,1,0,3
+2,7300002,heldout,system,random,216,2,-238,96,timeout,112.0,138,0,0,,0,Parked car,0,1,0,3
+3,7300003,heldout,system,random,277,1,-198,118,timeout,132.3,155,0,0,,0,,0,1,0,1
+4,7300004,heldout,system,random,210,0,-238,90,timeout,110.0,88,0,3,struck:hit_vehicle_other@76;struck:hit_vehicle_other@83;struck:hit_vehicle_other@86,1,Parked car,0,0,0,0
+5,7300005,heldout,system,random,188,3,-238,68,reached_B,63.1,4,0,0,,0,,1,0,0,0
+6,7300006,heldout,system,random,303,1,-172,118,reached_B,86.6,3,0,0,,0,,2,2,0,0
+7,7300007,heldout,system,random,277,3,-198,118,timeout,132.3,227,0,0,,13,RL random Parked two-wheeler,0,1,0,4
+8,7300008,heldout,system,random,186,2,-238,66,reached_B,57.3,4,0,0,,0,,2,0,0,0
+9,7300009,heldout,system,random,293,2,-182,118,reached_B,83.0,3,0,0,,0,,3,1,0,0

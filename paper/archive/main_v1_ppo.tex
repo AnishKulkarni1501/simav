@@ -1,0 +1,484 @@
+% Draft paper for the Capstone 174 project (arXiv-style preprint).
+% Build: pdflatex main && bibtex main && pdflatex main && pdflatex main  (or upload the folder to Overleaf/arXiv)
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{subcaption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{cleveref}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+\title{Driving in Undesirable Environments: A Unity Simulation of Indian Roads\\
+for Perception, LLM and Reinforcement-Learning Drivers}
+
+% TODO: replace with the real author list, affiliations and e-mails before submission.
+\author{
+  Anish Kulkarni \and \todo{co-authors} \\
+  \todo{Department, Institution} \\
+  \texttt{\todo{email}}
+}
+
+\date{Draft --- \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Most autonomous-driving simulators model orderly, lane-disciplined traffic, yet much of the
+world's driving happens on roads where autorickshaws stop anywhere, two-wheelers filter
+between lanes and overtake on the kerb side, cows stand in the carriageway, signals are broken
+and market stalls spill into the lane. We present an open Unity simulation of such an
+environment, modelled on Indian urban roads, together with three driving agents that share one
+perception and planning stack: a rule-based autopilot, a large-language-model (LLM) driver that
+issues commands from a compact scene description, and a reinforcement-learning (RL) policy
+trained with a from-scratch implementation of Proximal Policy Optimization (PPO). The town is
+generated procedurally and contains 56 behaviour-driven traffic agents, pedestrians and animals,
+and a scenario director that stages events such as sudden stops, cut-ins, ambulances, a
+wrong-way scooter and a pedestrian stepping out from behind a bus. A YOLOv8 detector with
+temporal confirmation, validated against the simulator's own ground truth, reaches 80.5\%
+precision and 62.8\% recall on 106 labelled frames. The rule-based autopilot completes the
+1.3\,km evaluation route through every scenario in 565\,s with one collision. For RL we find
+that the action space matters more than the observation set: a policy that steers and
+pedals directly learns to stay on the road but cannot learn to get round a broken-down vehicle,
+whereas a \emph{tactical} policy that outputs a lateral offset and a speed command, executed by
+pure-pursuit and speed controllers, passes obstacles in 52 of every 100 training episodes and
+covers about half of the evaluation route in closed loop, versus under 4\% for the
+direct-control policies. We describe the simulator, the agents and the training pipeline, and
+discuss the remaining gap to the rule-based driver.
+\end{abstract}
+
+% ===========================================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Simulation is the standard way to develop and test driving software before it meets real
+traffic~\cite{dosovitskiy2017carla,shah2018airsim,juliani2018unity}. Public simulators and
+benchmarks, however, encode the assumptions of the places they were built in: vehicles keep to
+lanes, junctions are signalled or governed by clear priority rules, and the rare
+vulnerable road user crosses at a marked crossing. Indian urban roads break most of these
+assumptions at once~\cite{varma2019idd}. Traffic is heterogeneous (cars, buses, trucks,
+autorickshaws, scooters, motorcycles), lane markings are worn or ignored, two-wheelers pass on
+either side, buses and autorickshaws stop wherever a passenger waves, signals may be dark, and
+animals and street vendors share the carriageway. A driving agent that has only seen orderly
+traffic has nothing to fall back on in these conditions.
+
+This project builds a simulator for these \emph{undesirable environments} and uses it to compare
+three ways of driving through them. Our contributions are:
+\begin{enumerate}
+  \item \textbf{A procedurally generated Indian-road test town} in Unity (\cref{sec:sim}) with
+        behaviour-driven mixed traffic, pedestrians and animals, informal right-of-way at
+        uncontrolled and broken-signal junctions, and a catalogue of staged hazards along a
+        1.3\,km evaluation route.
+  \item \textbf{A perception service} (\cref{sec:perception}) that runs YOLOv8 with class-specific
+        thresholds and temporal confirmation, and an automatic ground-truth exporter that lets
+        us measure detector precision and recall in the simulator without hand labelling.
+  \item \textbf{Three drivers on a shared stack} (\cref{sec:drivers}): a rule-based autopilot, an
+        LLM driver behind safety guards, and an RL policy.
+  \item \textbf{A study of RL action spaces for obstacle negotiation} (\cref{sec:rl,sec:results}):
+        with a custom PPO trainer, behaviour-cloning warm start and parallel simulation, we
+        show that a tactical (offset, speed) action space makes getting round blocked lanes
+        learnable where direct steering and acceleration do not.
+\end{enumerate}
+
+% ===========================================================================================
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Driving simulators.}
+CARLA~\cite{dosovitskiy2017carla} and AirSim~\cite{shah2018airsim} provide high-fidelity
+urban driving built on game engines, and Unity ML-Agents~\cite{juliani2018unity} connects Unity
+scenes to learning algorithms. Their default traffic follows lane discipline and signal rules;
+our work adds heterogeneous, rule-bending traffic typical of Indian cities.
+
+\paragraph{Indian driving data.}
+The India Driving Dataset (IDD)~\cite{varma2019idd} documents the visual diversity of Indian
+roads for segmentation and detection. Real data, however, cannot be replayed in closed loop;
+a simulator is needed to evaluate a driver's \emph{decisions}.
+
+\paragraph{Learning to drive.}
+Imitation learning~\cite{pomerleau1989alvinn,bojarski2016end} and reinforcement
+learning~\cite{kiran2021deep} have both been used for end-to-end driving. PPO~\cite{schulman2017ppo}
+with generalised advantage estimation~\cite{schulman2016gae} is a common choice for continuous
+control. Several works decompose driving into a high-level decision and a low-level controller
+to make RL tractable~\cite{kiran2021deep}; our tactical action space follows this idea, with pure
+pursuit~\cite{coulter1992purepursuit} as the low-level lateral controller.
+
+\paragraph{LLMs as drivers.}
+Recent work explores language models as planners or commentators for driving, reasoning over
+textual scene descriptions~\cite{fu2024drive,sha2023languagempc}. We use an LLM as a
+low-frequency command source inside strict local safety guards.
+
+\paragraph{Traffic models.}
+Our traffic vehicles use the Intelligent Driver Model (IDM)~\cite{treiber2000idm} for
+car-following, extended with sideways manoeuvres and informal junction negotiation.
+
+% ===========================================================================================
+\section{Simulation Environment}
+\label{sec:sim}
+
+\begin{figure}[t]
+  \centering
+  \begin{subfigure}[b]{0.56\linewidth}
+    \includegraphics[width=\linewidth]{figures/ego_route.png}
+    \caption{Ego car on a 4-lane road.}
+    \label{fig:ego}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.40\linewidth}
+    \includegraphics[width=\linewidth]{figures/junction_top.png}
+    \caption{Centre junction, top view.}
+    \label{fig:junction}
+  \end{subfigure}
+  \caption{The test town with debug overlays. Cyan: the ego car's planned lane-level route
+  (keep-left); yellow: the lane loops baked onto the road network for traffic agents.}
+  \label{fig:town}
+\end{figure}
+
+\subsection{Town generation}
+The test town is generated by an editor script from the MB Road System package. It is a
+$3\times3$ grid of four-way intersections joined by four-lane roads, with blocks of
+buildings, raised sidewalks with kerbs, stop lines, and narrow two-lane residential streets
+joining the western edge (\cref{fig:town}). The generator measures the real road cross-section
+by ray casting and rebuilds junction geometry to match it, so every point of the network can be
+queried for lane width, road half-width and whether it lies inside an intersection. Traffic
+drives left (Indian convention). Regenerating the scene from code keeps experiments
+reproducible and lets the scenario set be versioned with the code.
+
+\subsection{Road users}
+A shared registry (\texttt{TrafficWorld}) holds every road user---vehicles including the ego
+car, pedestrians, animals and static obstacles---together with road hazards, speed zones and
+junctions. All agents query it for car-following, yielding and avoidance through two
+primitives: a \emph{corridor leader search} that returns the nearest actor whose footprint
+overlaps a corridor ahead (with pedestrians, animals and cutting-in vehicles predicted up to
+1.5\,s ahead), and a \emph{corridor-clear} test used before moving sideways.
+
+\paragraph{Traffic vehicles.}
+56 traffic agents (cars, taxis, vans, autorickshaws, motorcycles, scooters, buses, trucks,
+ambulances) drive lane paths baked onto the road network, so they never leave the road. On
+top of IDM car-following they (i) stop for red, take turns informally at uncontrolled and
+broken-signal junctions with per-driver assertiveness and reaction delays; (ii) move sideways
+within the road to pass blocked or slow lanes, use the oncoming lane on narrow streets when
+clear, swerve round potholes, and---for two-wheelers---filter between lanes and overtake on the
+kerb side; and (iii) perform triggered behaviours: sudden stops, pulling over anywhere, cut-ins,
+yielding, and emergency runs with flashing lights.
+
+\paragraph{Junctions.}
+Each intersection admits one approach direction at a time. Signalled junctions additionally
+require green; broken signals and uncontrolled junctions are negotiated informally (earlier
+arrivals first, assertive drivers push in sooner, and anyone who has waited long enough goes
+once the box is clear).
+
+\paragraph{Pedestrians and animals.}
+Walkers wander market areas (including the road), cross carelessly or after waiting for a gap,
+patrol sidewalks, stand idle as vendors or road workers, or \emph{ambush}: stay hidden in front
+of a stopped bus until the ego car approaches, then step out across its path. Cows may stop in
+the middle of the road.
+
+\subsection{Scenarios}
+The ego car's evaluation route (1300\,m through eight goals) tours every scenario:
+\begin{itemize}
+  \item dense mixed traffic; a working signal, a broken signal and uncontrolled junctions;
+  \item a wrong-way scooter, a broken-down car blocking a lane, potholes, speed breakers and
+        worn lane markings;
+  \item a market road (stalls spilling into the lane, vendors, crowds, cows), a construction zone
+        (closed lane, barriers, cones, workers, a machine), and a narrow residential street
+        with cars parked on both sides, a car reversing out of a driveway and stray dogs;
+  \item jaywalkers, a pedestrian hidden in front of a stopped bus, cows standing in the road.
+\end{itemize}
+A \emph{scenario director} additionally stages events around the ego car using whatever traffic
+is actually there---an autorickshaw ahead stopping suddenly, a vehicle in the next lane cutting
+in, a two-wheeler overtaking on the left, a bus stopping, an ambulance approaching from
+behind---choosing at random among events whose preconditions hold.
+
+\subsection{Headless evaluation}
+Batch-mode drive checks run the ego car along the route for up to 720\,s of simulated time and
+log position, speed, on-road status, lane error, collisions (with the other party's internal
+state) and the driver's status every 2\,s. A traffic soak test runs the town with the ego car
+parked to check traffic health (deadlocks, overlaps).
+
+% ===========================================================================================
+\section{Perception}
+\label{sec:perception}
+
+The ego car streams its cabin-camera frames to a FastAPI service that runs
+YOLOv8-L~\cite{jocher2023yolov8} (COCO-pretrained~\cite{lin2014coco}) at 640\,px in FP16 on a
+laptop RTX~3050 (6\,GB). Raw detections are post-processed to (i) keep only road-relevant
+classes, (ii) drop boxes on the ego car's own bonnet (bottom 22\% of the frame), (iii) apply a
+global confidence threshold of 0.35 with lower thresholds for small vulnerable road users
+(person 0.20, motorcycle and bicycle 0.25), and (iv) track boxes with an IoU tracker that reports
+an object only after two consecutive frames (or immediately above 0.6 confidence), removing
+single-frame flicker.
+
+\paragraph{Ground truth from the simulator.}
+An editor tool renders the detection camera's view and writes, for every vehicle, person and
+animal in the registry, its tight screen-space silhouette box, class, distance and a
+\emph{visibility} score---the fraction of sample points on the object that a ray from the camera
+reaches first. Objects with visibility $<0.4$ or height $<14$\,px are ignored. Detections match
+ground truth at IoU $\ge 0.5$.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.75\linewidth]{figures/detection_eval.jpg}
+  \caption{A validation frame: detector output against simulator ground truth on a market road.}
+  \label{fig:det}
+\end{figure}
+
+% ===========================================================================================
+\section{Drivers}
+\label{sec:drivers}
+
+All drivers share a lane-level route planner: the road system's path finder connects the goals,
+the centreline is resampled, corners are rounded, and the path is offset into the keep-left
+lane. A forward-only progress index gives look-ahead points, lateral error and curvature
+ahead. One of four modes---manual, heuristic, LLM or RL---drives at a time, and the keyboard
+can override any of them.
+
+\subsection{Rule-based autopilot}
+The heuristic driver follows the route with pure-pursuit steering~\cite{coulter1992purepursuit},
+using a look-ahead that shrinks in turns (pure pursuit cuts corners by roughly
+$L^2\kappa/2$ for look-ahead $L$ and curvature $\kappa$) and at walking pace while edging round
+something. It slows for corners, speed zones and hazards, keeps an IDM-style gap to the leader,
+obeys junction control, yields to ambulances, and plans lateral offsets to pass parked or
+broken-down vehicles and slow traffic when the corridor beside it is clear, backing up and
+swinging out when it has stopped too close.
+
+\subsection{LLM driver}
+Unity sends a compact JSON snapshot of the ego state (speed, route, leader and gaps, obstacles,
+signals, recent detections; optionally the camera image) to the service, which asks an
+LLM for a structured command (keys and a target speed). The default is \texttt{gpt-oss-20b}
+served by Groq with low reasoning effort, polled at most every 2.5\,s to respect the free-tier
+rate limit; local models (Ollama) and other hosted APIs can be swapped in. Server-side guards
+remove forward throttle when blocked ahead and allow reversing only when the rear is clear.
+In Unity, the route follower assists steering, speed is capped at 18\,km/h forward and
+6\,km/h in reverse, local obstacle braking overrides the command, and the car brakes when a
+command is older than its maximum age (the polling period plus 2.5\,s) or the request fails.
+
+\subsection{Reinforcement-learning driver}
+\label{sec:rl}
+
+\paragraph{Observations (43).}
+Motion (3); route (9: lateral error, heading error, bearings to look-ahead points, next turn,
+distance left); road (2); perceived situation (10: speed limit, leader presence, gap, closing
+speed and kind---vehicle, person/animal, static---junction stop, emergency vehicle); 7 obstacle
+rays; road edges (3: room to the kerb and to the centre line, road half-width 15\,m ahead---the
+rays pass over 20\,cm kerbs, so the road boundary must be given explicitly); neighbouring lanes
+(6: gap, closing speed and ``clear alongside'' for each side, with the kerb side marked
+unusable when there is no lane); leader placement (2: lateral offset and half-width); and the
+current lateral-offset command (1). The agent performs its own leader search so that its
+inputs are identical whether the policy or the autopilot (recording demonstrations) is driving.
+
+\paragraph{Actions (2).}
+We compare two action spaces.
+\emph{Direct}: steering and acceleration in $[-1,1]$; negative acceleration brakes, and a firm
+negative input when nearly stopped reverses.
+\emph{Tactical}: a lateral offset $a_1\in[-1,1]$ times $1.1$ lane widths from the lane centre,
+and a speed command $a_2$ ($0..1$ maps to $0..$cruise speed, $-0.6..0$ stops and holds, below
+$-0.6$ creeps backwards while steering the nose towards the commanded offset). Pure pursuit
+tracks the offset path and a proportional speed controller (never above the route's corner
+limit) produces throttle and brake.
+
+\paragraph{Reward.}
+Per physics step, with rate terms scaled by $k=\Delta t/0.1\,\mathrm{s}$:
+progress along the route ($0.05$ per metre); a small time penalty; lane keeping
+($-0.004\,e - (0.03+0.03\,\tau)\max(0,e-0.6)$ for lateral error $e$ in metres and normalised
+turn sharpness $\tau$), \emph{suspended while getting round a parked or broken-down vehicle};
+heading error; kerb proximity and crossing the centre line (the latter not while passing);
+exceeding a safe speed $v_{\text{safe}}=\min(v_{\text{lim}}, \sqrt{2 a d} + v_{\text{lead}}/2)$;
+comfort (action changes); $+1.5$ for getting past a parked vehicle; $-3$ for a collision or for
+waiting 12\,s behind a parked vehicle (both end the episode); $-2$ for leaving the road;
+$-1$ for stalling 20\,s with the way clear; $+5$ for reaching the destination. Training
+episodes start at random clear points along the route.
+
+\paragraph{Trainer.}
+We implemented PPO~\cite{schulman2017ppo} in PyTorch rather than using the ML-Agents trainer,
+communicating with Unity through the low-level \texttt{mlagents\_envs} API. The policy is a
+Gaussian with state-independent standard deviation; actor and critic are $2\times256$ MLPs with
+running observation normalisation. We use GAE ($\gamma=0.99$, $\lambda=0.95$), clip $\epsilon=0.2$,
+a clipped value loss (coefficient 0.5), entropy bonus 0.005, 4 epochs of minibatch 512 per
+update, Adam with learning rate $3\times10^{-4}$ annealed to $1.5\times10^{-5}$, and
+bootstrapping from $V(s_T)$ on time-limit truncation. Four Unity players run in parallel
+processes at 20$\times$ time scale, their decisions batched into one forward pass
+($\approx$175 decisions/s, versus 44--62 with a single player).
+
+\paragraph{Behaviour-cloning warm start.}
+The autopilot's actions, expressed in the current action space, are recorded as ML-Agents
+demonstrations. The policy mean is first fitted to them by regression (60 epochs; MSE
+$0.027\to0.0017$ for the tactical policy), then a BC term $\beta_k\,\mathbb{E}\|\mu_\theta(s)-a^*\|^2$
+is added to the PPO loss with $\beta_k$ decaying from 1 to a floor of 0.05 over 40 updates,
+preserving rarely seen expert skills such as overtaking. We found that including the previous
+action as an observation made the cloned policy copy its last action, so it was removed.
+
+% ===========================================================================================
+\section{Results}
+\label{sec:results}
+
+\subsection{Detection}
+
+\begin{table}[t]
+  \centering
+  \caption{Detector validation on 106 simulated frames (250 visible objects) at the server
+  thresholds. ``Exact class'' is the share of matched detections with the correct COCO class.}
+  \label{tab:det}
+  \begin{tabular}{lrrr}
+    \toprule
+    Class / range & Recall & Matched & Exact class \\
+    \midrule
+    car           & 91.0\% & 61/67   & 24/61 \\
+    bus           & 100\%  & 6/6     & 4/6 \\
+    autorickshaw  & 82.6\% & 19/23   & 0/19 \\
+    motorcycle    & 73.3\% & 11/15   & 11/11 \\
+    cow           & 54.5\% & 6/11    & 5/6 \\
+    person        & 41.7\% & 53/127  & 53/53 \\
+    \midrule
+    0--20\,m      & 68.9\% & 84/122  & \\
+    20--40\,m     & 57.4\% & 66/115  & \\
+    40+\,m        & 53.8\% & 7/13    & \\
+    \midrule
+    \textbf{All}  & \textbf{62.8\%} & 157/250 & 62.4\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\Cref{tab:det} shows overall precision 80.5\% (157 TP, 38 FP) and recall 62.8\%. Vehicles are
+found reliably, but class labels are often wrong for India-specific vehicles: autorickshaws are
+localised 83\% of the time yet never labelled as such, since COCO has no autorickshaw class.
+Pedestrians are the weakest class (41.7\%), mostly distant and partially occluded walkers in
+market crowds, which motivated the lower person threshold (raising recall from 35.4\% at a
+uniform 0.35). Most false positives are traffic lights (17 of 38); the ground truth labels
+only vehicles, people and animals, so some of these may be correct detections of signal heads. Raising the threshold to 0.5 trades recall
+(49.6\%) for precision (89.2\%).
+
+\subsection{Reinforcement learning}
+
+\begin{table}[t]
+  \centering
+  \caption{How training episodes ended over the last 500k decisions of each run (\% of
+  episodes; ``passes'' counts parked/broken-down vehicles got round per 100 episodes; ---: not
+  recorded for that run).}
+  \label{tab:rl}
+  \begin{tabular}{lccc}
+    \toprule
+                          & Direct-31 & Direct-42 & Tactical-43 \\
+    \midrule
+    Observations          & 31        & 42        & 43 \\
+    Actions               & steer, accel & steer, accel & offset, speed \\
+    Decisions trained     & 2.0M      & 3.0M      & 3.0M \\
+    \midrule
+    Reached destination   & 14\%      & 28\%      & \textbf{32\%} \\
+    Collision (road user / object) & 9\% / 7\% & 21\% / 4\% & 23\% / 4\% \\
+    Left the road         & 32\%      & 1\%       & \textbf{0\%} \\
+    Stuck behind parked vehicle & 29\% & 28\%     & \textbf{2\%} \\
+    Stalled with way clear & 2\%      & 1\%       & 14\% \\
+    Time limit            & 6\%       & 18\%      & 26\% \\
+    Passes / 100 episodes & ---       & 30        & \textbf{52} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\Cref{tab:rl} compares three runs. Adding road-edge and neighbouring-lane observations
+(Direct-31 $\to$ Direct-42) practically eliminated leaving the road (32\%$\to$1\%) and doubled
+arrivals, but the policy still ended 28\% of episodes waiting behind a parked vehicle: getting
+round a broken-down car with direct control requires stopping, backing up and swinging out
+past the obstacle's corner, a long coordinated action sequence that random exploration rarely
+discovers and that a small misstep turns into a collision. With the tactical action space the
+same manoeuvre is a single sustained choice (``offset one lane to the right, crawl''), and
+being stuck behind parked vehicles fell from 28\% to 2\% while obstacle passes rose to 52 per
+100 episodes. The cost is more stalling (14\%) and time-outs: the policy sometimes waits when
+the way is clear, and collisions with moving road users (23\%) remain the main failure.
+
+\subsection{Closed-loop evaluation}
+
+\begin{table}[t]
+  \centering
+  \caption{Closed-loop drive along the 1300\,m evaluation route (720\,s limit, all scenarios
+  active). The safety shield applies the autopilot's obstacle braking and a speed cap on top of
+  the policy.}
+  \label{tab:drive}
+  \begin{tabular}{llrrl}
+    \toprule
+    Driver & Shield & Distance & Collisions & Outcome \\
+    \midrule
+    Rule-based autopilot & --- & 1300\,m & 1 & reached B in 565\,s \\
+    RL Direct-31   & off & 50\,m  & 0 & did not finish \\
+    RL Direct-42   & on  & 46\,m  & 0 & did not finish \\
+    RL Direct-42   & off & 50\,m  & 1 & did not finish \\
+    RL Tactical-43 & on  & 612\,m & 1 & did not finish \\
+    RL Tactical-43 & off & 654\,m & 3 & did not finish \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\Cref{tab:drive} reports single closed-loop runs. The autopilot finishes the route with one
+collision. Both direct-control policies make no more than 50\,m of progress in 720\,s.
+The tactical policy drives past the broken-down car and through several junctions into the
+residential street, roughly half the route, before stalling behind cars parked on both sides of
+the narrow street---a situation where both lanes are partly blocked and the policy must commit
+to the oncoming lane. Without the shield it covers slightly more distance but collides three
+times (a two-wheeler, a car and a parked car); with the shield it has one collision, with an
+ambulance approaching at speed. \todo{repeat each run with several seeds and report mean and
+spread; add LLM-driver runs.}
+
+% ===========================================================================================
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\paragraph{Action abstraction.}
+The largest single improvement in RL came from changing \emph{what} the policy controls, not
+\emph{what it sees}. Delegating path tracking and speed regulation to classical controllers
+shortens the effective horizon of the manoeuvres that matter in this environment (pulling out,
+waiting for a gap, tucking back in) and makes them reachable by exploration. The trade-off is
+that the policy inherits the controllers' limits, e.g.\ pure pursuit's corner cutting, which
+we mitigate with a turn-dependent look-ahead.
+
+\paragraph{Engineering lessons.}
+Several pitfalls cost us training time and may help others: (i) in ML-Agents,
+\texttt{OnActionReceived} runs every physics step, so per-decision reward rates must be scaled
+by the step length; (ii) teleporting the car between episodes requires refreshing cached road
+geometry and a short grace period before penalties; (iii) a previous-action observation causes
+copycat behaviour after behaviour cloning; (iv) a model with a different observation count
+crashes the Unity editor through the inference engine's finaliser, so inference workers must be
+disposed explicitly on the main thread.
+
+\paragraph{Limitations.}
+The town is small (nine junctions) and visually simple; detector numbers come from rendered
+low-poly assets and do not transfer directly to real cameras. The RL observation uses
+privileged simulator state (leader search over the actor registry) rather than detector output,
+so it measures decision-making, not perception. Closed-loop results are single runs. The LLM
+driver has been evaluated only qualitatively and, on the free hosted tier, decides at most
+every 2.5\,s under a low speed cap.
+
+\paragraph{Future work.}
+Curriculum training on the narrow-street scenario; feeding detector output instead of
+privileged state to the policy; fine-tuning the detector on India-specific classes
+(autorickshaw, cow) using the simulator's automatic labels; multi-seed evaluation of all
+three drivers on the same scenario set; and domain randomisation of assets and lighting.
+
+% ===========================================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+We built a Unity simulation of chaotic Indian urban traffic with behaviour-driven vehicles,
+pedestrians and animals, a scenario catalogue of everyday hazards, automatic perception ground
+truth and headless evaluation, and used it to compare rule-based, LLM and RL drivers on one
+stack. A rule-based autopilot completes the route; an RL policy trained with our PPO
+implementation learns to get round blocked lanes only once its action space is lifted from
+steering and pedals to lateral offset and speed. Closing the remaining gap---narrow streets,
+moving road users, and perception-in-the-loop---is the next step.
+
+\section*{Acknowledgements}
+\todo{Supervisors, institution, compute.} Vehicle, person and animal models are from Sketchfab
+under CC Attribution licences (see \texttt{Assets/Models/sketchfab/CREDITS.md}).
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

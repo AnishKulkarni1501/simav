@@ -1,0 +1,32 @@
+RL (no safety shield) (no overtaking rule), single road drive check in Assets/Scenes/TestTown.unity; route: Road route 168 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0        168           0  Manual controls || 
+  2.5   -89.3  -118.2   17.7  yes           1.8        162           0  RL policy | offset +0.7 m, 22 km/h || steer +0.17 accel +1.00 | leader Car gap 44.7 side -1.2 | kerb 5.1 centre 0.9 | L gap 99 clear | R gap 99 clear
+  4.5   -79.7  -118.6   15.0  yes           1.4        152           0  RL policy | offset +1.9 m, 17 km/h || steer +0.44 accel +0.78 | leader Car gap 35.1 side -1.6 | kerb 5.5 centre 0.5 | L gap 35 clear | R gap 99 clear
+  -- traffic moving 48
+  6.5   -71.0  -118.9   15.2  yes           1.1        144           0  RL policy | offset +0.9 m, 14 km/h || steer +0.21 accel +0.62 | leader Car gap 26.4 side -1.6 | kerb 5.8 centre 0.1 | L gap 26 clear | R gap 32 clear
+  8.5   -61.9  -118.5   19.3  yes           1.4        134           0  RL policy | offset -3.9 m, 22 km/h || steer -0.91 accel +1.00 | leader Car gap 17.2 side +1.5 | kerb 5.5 centre 0.5 | L gap 99 clear | R gap 10 clear
+ 10.5   -52.2  -117.2   16.8  yes           2.8        126           0  RL policy | offset +1.2 m, 16 km/h || steer +0.27 accel +0.72 | leader Car gap 7.4 side +2.3 | kerb 4.1 centre 1.9 | L gap 99 clear | R gap 7 busy
+ 12.5   -47.2  -117.8    3.9  yes           2.2        120           0  RL policy | offset +4.3 m, 5 km/h || steer +1.00 accel +0.23 | leader Car gap 2.2 side -1.5 | kerb 4.7 centre 1.3 | L gap 2 clear | R gap 99 clear
+  !! 13.9s collision with 'Broken-down car (blocking lane)'
+ 14.5   -43.6  -119.6   10.4  yes           0.5        116           1  RL policy | offset +4.1 m, 17 km/h || steer +0.94 accel +0.77 | leader Car gap 0.0 side -3.0 | kerb 6.5 centre -0.5 | L gap 0 busy | R gap 99 clear
+  !! 15.1s collision with 'Broken-down car (blocking lane)'
+ 16.5   -34.9  -121.4   19.1  yes           1.4        108           2  RL policy | offset -4.3 m, 22 km/h || steer -1.00 accel +1.00 | leader Car gap 36.0 side -1.7 | kerb 8.3 centre -2.3 | L gap 36 busy | R gap 0 busy
+ 18.5   -24.0  -120.1   20.7  yes           0.1         98           2  RL policy | offset -2.0 m, 22 km/h || steer -0.47 accel +1.00 | leader Car gap 17.3 side +3.5 | kerb 7.0 centre -1.0 | L gap 99 clear | R gap 20 clear
+ 20.5   -15.0  -118.4   10.8  yes           1.6         88           2  RL policy | offset +0.1 m, 18 km/h || steer +0.02 accel +0.84 |  | kerb 5.3 centre 0.7 | L gap 99 clear | R gap 99 clear
+ 22.5    -9.6  -118.0    9.5  yes           2.4         82           2  RL policy | offset +1.7 m, 17 km/h || steer +0.39 accel +0.78 |  | kerb 2.0 centre 2.0 | L gap 0 busy | R gap 99 clear
+ 24.5    -4.7  -116.4    9.1  yes           7.2         78           2  RL policy | offset -3.4 m, 22 km/h || steer -0.79 accel +1.00 | leader Car gap 1.6 side +1.3 | kerb 2.0 centre 2.0 | L gap 0 busy | R gap 0 clear
+ 26.5    -1.6  -110.3   17.2  yes           2.5         70           2  RL policy | offset -0.9 m, 22 km/h || steer -0.21 accel +1.00 | leader TwoWheeler gap 5.0 side -1.6 | kerb 2.0 centre 2.0 | L gap 0 busy | R gap 99 clear
+ 28.5    -1.2   -99.7   20.4  yes           1.2         60           2  RL policy | offset -0.6 m, 22 km/h || steer -0.13 accel +1.00 |  | kerb 5.7 centre 0.3 | L gap 99 clear | R gap 99 busy
+ 30.5    -1.9   -88.3   20.9  yes           1.9         48           2  RL policy | offset +0.5 m, 22 km/h || steer +0.11 accel +1.00 |  | kerb 5.1 centre 0.9 | L gap 99 clear | R gap 99 clear
+ 32.5    -1.7   -76.6   20.9  yes           1.7         36           2  RL policy | offset +0.4 m, 22 km/h || steer +0.09 accel +1.00 |  | kerb 5.2 centre 0.8 | L gap 99 clear | R gap 99 clear
+ 34.5    -1.6   -65.2   20.8  yes           1.6         24           2  RL policy | offset -0.2 m, 22 km/h || steer -0.04 accel +1.00 | leader Car gap 44.7 side -0.6 | kerb 5.3 centre 0.6 | L gap 99 clear | R gap 99 clear
+  -- traffic moving 40
+ 36.5    -1.8   -53.6   20.5  yes           1.8         14           2  RL policy | offset +0.0 m, 22 km/h || steer -0.01 accel +1.00 | leader Car gap 33.2 side +0.7 | kerb 5.1 centre 0.9 | L gap 99 clear | R gap 25 clear
+ 38.5    -1.9   -44.5    5.8  yes           1.9         -1           2  RL: destination reached; holding brake || steer +0.14 accel +0.70 | leader Car gap 24.1 side -0.6 | kerb 5.1 centre 0.9 | L gap 43 clear | R gap 0 busy
+RESULT: reached B in 39 s with 2 collision(s).
+Scenario director staged 1 event(s):
+  38s Bike overtaking from the left: TwoWheeler (South-west block #3)
+Traffic agents: 56; stopped > 60 s: 0 
+Agent overlap samples: 0 (0 pairs) 
+RL overtaking rule: took over from the policy 0 time(s)

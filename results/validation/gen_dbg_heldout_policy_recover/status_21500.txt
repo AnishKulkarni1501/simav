@@ -1,0 +1,10 @@
+7000007 | timeout | still 81 | gap 0.5 | lane 2.5 | final: RL policy (training) | offset +2.4 m, 0 km/h || first over 3.5 m out:  || 89s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+7000008 | timeout | still 14 | gap 9.3 | lane 0.6 | final: RL policy (training) | offset -0.6 m, 0 km/h || first over 3.5 m out:  || 98s RL policy (training) | offset # m, # km/h
+7000016 | timeout | still 4 | gap 2.5 | lane 0.1 | final: RL policy (training) | offset +0.2 m, 1 km/h || first over 3.5 m out:  || 73s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+7000019 | timeout | still 95 | gap 0.0 | lane 2.0 | final: RL policy (training) | offset -0.5 m, 2 km/h || first over 3.5 m out:  || 96s RL policy (training) | offset # m, # km/h
+7000020 | timeout | still 2 | gap 25.3 | lane 0.6 | final: RL policy (training) | offset -0.1 m, 5 km/h || first over 3.5 m out:  || 75s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+7000024 | timeout | still 0 | gap 4.9 | lane 0.3 | final: RL recovery: backing off to get round || first over 3.5 m out:  || 97s RL policy (training) | offset # m, # km/h || 3s RL recovery: backing off to get round
+7000025 | timeout | still 0 | gap 31.4 | lane 1.0 | final: RL policy (training) | offset -0.6 m, 20 km/h || first over 3.5 m out:  || 109s RL policy (training) | offset # m, # km/h || 2s RL recovery: backing off to get round
+7000035 | timeout | still 12 | gap 2.9 | lane 1.8 | final: RL policy (training) | offset +2.1 m, 0 km/h || first over 3.5 m out:  || 73s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+7000039 | timeout | still 99 | gap 3.5 | lane 0.8 | final: RL policy (training) | offset -0.6 m, 0 km/h || first over 3.5 m out:  || 111s RL policy (training) | offset # m, # km/h
+7000048 | timeout | still 94 | gap 1.0 | lane 1.2 | final: RL policy (training) | offset +4.3 m, 0 km/h || first over 3.5 m out:  || 101s RL policy (training) | offset # m, # km/h

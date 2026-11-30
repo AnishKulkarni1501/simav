@@ -1,0 +1,33 @@
+Heuristic, single road drive check in Assets/Scenes/TestTown.unity; route: Road route 168 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0        168           0  Manual controls
+  2.5   -91.7  -118.0   11.6  yes           2.0        164           0  Following road route | route 164 m left, lane err +0.0 m
+  4.5   -83.2  -118.1   13.4  yes           1.9        156           0  Pothole in lane in 13 m | route 156 m left, lane err +0.1 m | offset +0.8 m
+  -- traffic moving 48
+  6.5   -76.8  -118.5   11.5  yes           1.5        150           0  Pothole in lane in 7 m | route 150 m left, lane err +0.5 m | offset +0.8 m
+  8.5   -70.5  -118.6   11.3  yes           1.4        144           0  Pothole in lane in 1 m | route 144 m left, lane err +0.5 m | pass -3.9 round Broken-down car (blocking lane)
+ 10.5   -64.2  -118.1   11.1  yes           1.8        138           0  Following Car at 19.6 m [Broken-down car (blocking lane)] | route 138 m left, lane err +0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 12.5   -58.2  -117.9   10.6  yes           2.1        132           0  Following Car at 13.6 m [Broken-down car (blocking lane)] | route 132 m left, lane err -0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 14.5   -53.0  -117.2   12.2  yes           2.7        126           0  Following road route | route 126 m left, lane err -0.8 m | offset -2.4 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 16.5   -44.3  -115.3   18.8  yes           4.7        118           0  Approaching uncontrolled junction | route 118 m left, lane err -2.7 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 18.5   -33.5  -114.2   19.3  yes           5.8        106           0  Approaching uncontrolled junction | route 106 m left, lane err -3.9 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 20.5   -23.8  -114.4   10.9  yes           5.6         96           0  Yielding at uncontrolled junction (12 m) | route 96 m left, lane err -3.6 m | offset -1.8 m
+ 22.5   -19.6  -115.3    3.3  yes           4.7         92           0  Yielding at uncontrolled junction (8 m) | route 92 m left, lane err -2.7 m
+ 24.5   -17.9  -115.9    0.0  yes           4.1         90           0  Yielding at uncontrolled junction (6 m) | route 90 m left, lane err -2.2 m
+ 26.5   -15.6  -116.6    9.2  yes           3.5         88           0  Approaching uncontrolled junction | route 88 m left, lane err -1.4 m
+ 28.5   -10.3  -117.6    9.7  yes           2.5         84           0  Following road route | route 84 m left, lane err -0.5 m
+ 30.5    -5.3  -116.0    9.6  yes           6.9         78           0  Following road route | route 78 m left, lane err -1.1 m
+ 32.5    -1.8  -110.1   16.4  yes           2.5         70           0  Following road route | route 70 m left, lane err +0.1 m
+ 34.5    -1.1   -99.8   19.6  yes           1.1         60           0  Following road route | route 60 m left, lane err +0.8 m
+  -- traffic moving 37
+ 36.5    -1.6   -88.5   19.6  yes           1.6         48           0  Following road route | route 48 m left, lane err +0.3 m
+ 38.5    -1.9   -77.9   18.1  yes           1.9         38           0  Following Pedestrian at 20.4 m [Jaywalker] | route 38 m left, lane err +0.0 m
+ 40.5    -2.0   -67.2   20.3  yes           2.0         26           0  Following road route | route 26 m left, lane err +0.0 m
+ 42.5    -2.0   -56.3   19.3  yes           2.0         16           0  Following road route | route 16 m left, lane err +0.0 m
+ 44.5    -2.0   -46.7   13.8  yes           2.0          6           0  Following road route | route 6 m left, lane err +0.0 m
+RESULT: reached B in 45 s with 0 collision(s).
+Scenario director staged 2 event(s):
+  17s Bike overtaking from the left: TwoWheeler (West half #5)
+  42s Bike overtaking from the left: TwoWheeler (South-west block #3)
+Traffic agents: 56; stopped > 60 s: 0 
+Agent overlap samples: 0 (0 pairs) 

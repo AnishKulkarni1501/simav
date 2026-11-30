@@ -1,0 +1,50 @@
+0,7100000,heldout,policy,random,216,3,-238,96,reached_B,60.8,4,0,0,,0,,1,0
+1,7100001,heldout,policy,random,285,0,-190,118,timeout,135.0,119,1,0,hit_scenery@37,98,Car reversing out of driveway,0,0
+2,7100002,heldout,policy,random,291,0,-184,118,timeout,137.0,119,1,0,hit_scenery@44,93,Car reversing out of driveway,0,0
+3,7100003,heldout,policy,random,188,0,-238,68,reached_B,39.4,4,0,0,,0,,1,0
+4,7100004,heldout,policy,random,249,2,-226,118,reached_B,66.2,3,0,0,,0,,2,0
+5,7100005,heldout,policy,random,271,2,-204,118,reached_B,65.8,3,0,0,,0,,1,0
+6,7100006,heldout,policy,random,309,0,-166,118,reached_B,77.8,3,0,0,,0,,1,0
+7,7100007,heldout,policy,random,210,0,-238,90,reached_B,56.8,4,1,0,hit_scenery@20,0,,1,0
+8,7100008,heldout,policy,random,208,1,-238,88,reached_B,47.9,4,0,0,,0,,2,0
+9,7100009,heldout,policy,random,216,3,-238,96,timeout,112.0,6,0,0,,56,AutoRickshaw (Residential #1),2,0
+10,7100010,heldout,policy,random,307,1,-168,118,reached_B,74.1,3,0,0,,0,,1,0
+11,7100011,heldout,policy,random,281,0,-194,118,reached_B,112.2,3,1,0,hit_scenery@36,0,,1,0
+12,7100012,heldout,policy,random,251,1,-224,118,timeout,123.6,229,1,0,hit_vehicle_front@8,116,AutoRickshaw (Residential #4),0,0
+13,7100013,heldout,policy,random,261,0,-214,118,timeout,127.0,233,1,0,hit_vehicle_front@15,112,Car (Residential #2),0,0
+14,7100014,heldout,policy,random,283,2,-242,-42,reached_B,84.2,3,0,0,,0,,4,0
+15,7100015,heldout,policy,random,311,2,-164,118,reached_B,74.5,3,0,0,,0,,4,0
+16,7100016,heldout,policy,random,287,2,-188,118,reached_B,67.0,3,0,0,,0,,1,0
+17,7100017,heldout,policy,random,265,0,-242,-24,reached_B,94.8,3,0,0,,0,,1,0
+18,7100018,heldout,policy,random,212,1,-238,92,timeout,110.7,106,0,0,,81,Car (Residential #2),1,0
+19,7100019,heldout,policy,random,267,1,-208,118,reached_B,68.9,3,0,0,,0,,1,0
+20,7100020,heldout,policy,random,216,1,-238,96,reached_B,53.8,4,0,0,,0,,1,0
+21,7100021,heldout,policy,random,265,2,-242,-24,reached_B,58.7,3,0,0,,0,Car (West half #1),2,0
+22,7100022,heldout,policy,random,283,2,-192,118,reached_B,74.2,3,0,0,,0,,2,0
+23,7100023,heldout,policy,random,261,3,-214,118,timeout,127.0,221,1,0,hit_placed_obstacle@11,116,RL random Parked car,0,0
+24,7100024,heldout,policy,random,295,3,-180,118,reached_B,72.6,3,0,0,,0,,2,0
+25,7100025,heldout,policy,random,313,3,-162,118,reached_B,81.0,3,0,0,,0,,2,0
+26,7100026,heldout,policy,random,212,1,-238,92,timeout,110.7,186,0,0,,93,Parked car,0,0
+27,7100027,heldout,policy,random,214,0,-238,94,reached_B,52.6,4,0,0,,0,,1,0
+28,7100028,heldout,policy,random,287,3,-188,118,timeout,135.6,253,1,0,hit_placed_obstacle@13,122,RL random Parked car,0,0
+29,7100029,heldout,policy,random,186,2,-238,66,reached_B,49.1,4,0,0,,0,,2,0
+30,7100030,heldout,policy,random,283,0,-242,-42,reached_B,100.9,3,0,0,,0,,1,0
+31,7100031,heldout,policy,random,210,2,-238,90,timeout,110.0,70,1,0,hit_scenery@21,11,RL random Broken-down car (blocking lane),1,0
+32,7100032,heldout,policy,random,315,3,-160,118,reached_B,81.5,3,0,0,,0,,2,0
+33,7100033,heldout,policy,random,251,2,-224,118,timeout,123.6,229,1,1,hit_vehicle_front@8;struck:hit_vehicle_other@42,116,Car (Residential #2),0,0
+34,7100034,heldout,policy,random,301,2,-174,118,reached_B,74.9,3,1,0,hit_placed_obstacle@35,0,,3,0
+35,7100035,heldout,policy,random,295,1,-180,118,reached_B,70.8,3,1,0,hit_town_obstacle@41,0,,3,0
+36,7100036,heldout,policy,random,216,2,-238,96,timeout,112.0,196,0,0,,102,AutoRickshaw (Residential #1),0,0
+37,7100037,heldout,policy,random,269,2,-206,118,timeout,129.6,219,1,0,hit_placed_obstacle@13,116,RL random Parked car,0,0
+38,7100038,heldout,policy,random,188,0,-238,68,reached_B,42.7,4,0,0,,0,,2,0
+39,7100039,heldout,policy,random,265,0,-242,-24,reached_B,55.8,3,0,0,,0,,1,0
+40,7100040,heldout,policy,random,188,3,-238,68,timeout,102.7,102,0,0,,75,RL random Parked two-wheeler,0,0
+41,7100041,heldout,policy,random,285,0,-190,118,reached_B,70.6,3,0,0,,0,,1,0
+42,7100042,heldout,policy,random,212,3,-238,92,reached_B,52.4,4,0,0,,0,,2,0
+43,7100043,heldout,policy,random,210,3,-238,90,reached_B,50.3,4,0,0,,0,,1,0
+44,7100044,heldout,policy,random,309,1,-166,118,timeout,143.0,97,0,0,,86,Car (Residential #2),2,0
+45,7100045,heldout,policy,random,283,1,-242,-42,timeout,134.4,15,0,0,,0,,2,0
+46,7100046,heldout,policy,random,297,2,-178,118,reached_B,75.5,3,1,0,hit_scenery@41,0,,2,0
+47,7100047,heldout,policy,random,210,2,-238,90,timeout,110.0,108,1,0,hit_town_obstacle@22,79,RL random Parked car,0,0
+48,7100048,heldout,policy,random,188,2,-238,68,timeout,102.7,98,1,0,hit_placed_obstacle@6,57,AutoRickshaw (Residential #4),1,0
+49,7100049,heldout,policy,random,267,2,-208,118,timeout,129.0,195,0,0,,104,RL random Broken-down car (blocking lane),1,0

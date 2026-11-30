@@ -1,0 +1,25 @@
+0,9100000,seen,autopilot,atob,216,3,-36,118,timeout,111.9,54,0,0,,39,Car (Outer ring clockwise #3),0,0,0,0
+1,9100001,seen,autopilot,random,94,1,2,94,reached_B,49.8,4,0,0,,0,,0,0,0,0
+2,9100002,seen,autopilot,atob,206,3,-2,40,timeout,108.6,166,0,0,,0,,0,0,0,0
+3,9100003,seen,autopilot,random,102,0,122,-18,reached_B,19.3,4,0,0,,0,,0,0,0,0
+4,9100004,seen,autopilot,random,197,1,118,36,timeout,105.8,109,0,0,,63,,0,0,0,0
+5,9100005,seen,autopilot,atob,154,2,20,2,reached_B,49.2,4,0,0,,0,,1,0,0,0
+6,9100006,seen,autopilot,random,186,0,122,66,reached_B,47.7,4,0,0,,0,,0,0,0,0
+7,9100007,seen,autopilot,atob,150,0,24,2,reached_B,33.7,4,0,0,,0,,0,0,0,0
+8,9100008,seen,autopilot,random,302,2,-182,122,reached_B,77.3,4,0,0,,0,,0,0,0,0
+9,9100009,seen,autopilot,atob,350,2,-170,118,timeout,156.6,310,0,0,,64,Bus (Outer ring clockwise #8),0,0,0,0
+10,9100010,seen,autopilot,atob,150,2,24,2,timeout,89.9,40,0,0,,12,RL random Broken-down car (blocking lane),1,0,0,0
+11,9100011,seen,autopilot,random,190,0,-70,-118,reached_B,58.2,4,0,0,,0,,1,0,0,0
+12,9100012,seen,autopilot,atob,202,2,-2,36,reached_B,107.1,4,1,1,hit_pedestrian@11;struck:hit_pedestrian@34,0,,1,0,0,0
+13,9100013,seen,autopilot,random,216,3,-216,122,timeout,112.0,108,0,0,,65,RL random Parked two-wheeler,1,0,0,0
+14,9100014,seen,autopilot,atob,374,1,-194,118,reached_B,113.5,4,1,0,hit_pedestrian@75,0,,0,0,0,0
+15,9100015,seen,autopilot,random,98,2,-22,118,reached_B,27.4,4,0,0,,0,,1,0,0,0
+16,9100016,seen,autopilot,random,214,1,-26,118,reached_B,45.2,4,0,0,,0,,1,0,0,0
+17,9100017,seen,autopilot,atob,224,0,-44,118,reached_B,74.3,4,0,0,,0,,0,0,0,0
+18,9100018,seen,autopilot,random,205,2,92,-2,timeout,108.4,111,0,0,,0,,0,0,0,0
+19,9100019,seen,autopilot,atob,225,3,-2,74,timeout,115.1,47,0,0,,61,RL random Parked two-wheeler,1,0,0,0
+20,9100020,seen,autopilot,random,102,1,2,-18,reached_B,20.8,4,0,0,,0,,1,0,0,0
+21,9100021,seen,autopilot,random,285,3,-122,74,reached_B,93.8,3,0,0,,0,,1,0,0,0
+22,9100022,seen,autopilot,atob,442,3,-238,99,timeout,187.3,442,0,0,,119,,1,0,0,0
+23,9100023,seen,autopilot,random,317,2,118,-84,reached_B,95.5,3,0,0,,0,,1,0,0,0
+24,9100024,seen,autopilot,atob,262,2,-82,118,reached_B,82.1,4,0,0,,0,,2,0,0,0

@@ -1,0 +1,75 @@
+0,7200000,seen,system,random,315,0,122,82,reached_B,98.9,5,0,0,,0,,0,2,0,0
+1,7200001,seen,system,random,208,1,88,-2,timeout,109.3,64,1,1,struck:hit_pedestrian@50;hit_pedestrian@77,0,,0,5,0,0
+2,7200002,seen,system,random,311,0,-2,42,reached_B,68.7,3,0,0,,0,,0,0,0,0
+3,7200003,seen,system,atob,450,0,-238,91,timeout,190.0,450,0,0,,185,,0,0,0,0
+4,7200004,seen,system,random,273,2,-118,40,timeout,130.9,11,0,0,,0,,2,2,0,0
+5,7200005,seen,system,atob,201,1,-2,98,reached_B,50.8,3,0,0,,0,,0,1,0,0
+6,7200006,seen,system,atob,361,2,-75,-118,timeout,160.3,101,0,0,,6,Bus (Middle eastbound #8),2,4,0,0
+7,7200007,seen,system,random,189,2,118,44,reached_B,60.1,3,0,0,,0,,1,2,0,0
+8,7200008,seen,system,random,90,0,2,90,reached_B,16.4,4,0,0,,0,,0,0,0,0
+9,7200009,seen,system,random,311,2,-198,-118,reached_B,90.1,5,0,0,,0,,1,3,0,0
+10,7200010,seen,system,atob,194,0,-20,2,reached_B,45.1,4,0,0,,0,,1,0,0,0
+11,7200011,seen,system,random,165,2,-2,-52,timeout,95.1,107,0,0,,31,RL random Parked car,0,5,0,0
+12,7200012,seen,system,random,339,3,99,118,reached_B,82.6,3,0,0,,0,,2,1,0,0
+13,7200013,seen,system,random,185,0,-186,122,reached_B,45.7,3,0,0,,0,,0,1,0,0
+14,7200014,seen,system,random,265,2,118,-32,reached_B,110.9,3,0,0,,0,,1,6,0,0
+15,7200015,seen,system,atob,208,3,-28,118,timeout,109.3,102,0,0,,34,Car (East half #3),0,5,0,0
+16,7200016,seen,system,random,517,0,-158,122,reached_B,160.8,3,0,0,,0,,0,4,0,0
+17,7200017,seen,system,atob,150,2,24,2,timeout,89.9,104,0,0,,75,Car (North-east block #4),0,1,0,0
+18,7200018,seen,system,atob,332,3,-152,118,timeout,150.6,106,0,0,,0,,0,5,0,0
+19,7200019,seen,system,random,482,2,118,-16,timeout,200.6,338,0,0,,160,RL random Parked two-wheeler,1,1,0,0
+20,7200020,seen,system,random,176,1,-56,-118,reached_B,55.9,4,0,0,,0,,1,1,0,0
+21,7200021,seen,system,random,179,0,-60,122,reached_B,50.5,3,0,0,,0,,0,1,0,0
+22,7200022,seen,system,atob,158,2,16,2,reached_B,50.2,4,0,0,,0,,1,2,0,0
+23,7200023,seen,system,atob,499,1,-206,-118,reached_B,146.8,5,0,0,,0,,1,6,0,0
+24,7200024,seen,system,random,279,1,118,-46,reached_B,88.9,5,0,0,,0,,1,3,0,0
+25,7200025,seen,system,random,94,1,122,-26,reached_B,31.9,4,0,0,,0,,0,0,0,0
+26,7200026,seen,system,random,203,2,118,30,reached_B,78.7,3,0,0,,0,,1,4,0,0
+27,7200027,seen,system,atob,438,0,-238,103,timeout,186.0,438,0,0,,181,,0,0,0,0
+28,7200028,seen,system,random,315,1,-196,122,reached_B,104.1,3,1,0,hit_pedestrian@27,0,AutoRickshaw (West half #2),0,2,0,0
+29,7200029,seen,system,random,452,2,99,-2,reached_B,183.7,4,0,0,,0,,2,4,0,0
+30,7200030,seen,system,atob,465,2,-172,-118,timeout,195.0,83,1,0,hit_town_obstacle@85,0,,1,3,0,0
+31,7200031,seen,system,random,176,1,118,-56,reached_B,31.3,4,0,0,,0,TwoWheeler (North-east block #3),0,0,0,0
+32,7200032,seen,system,atob,208,0,-2,42,reached_B,82.5,4,0,0,,0,,1,1,0,0
+33,7200033,seen,system,random,213,3,-122,26,reached_B,78.8,3,0,0,,0,,2,3,0,0
+34,7200034,seen,system,atob,150,0,24,2,reached_B,35.4,4,0,0,,0,,0,0,0,0
+35,7200035,seen,system,atob,150,1,24,2,timeout,89.9,50,0,0,,0,AutoRickshaw (East half #2),0,5,0,0
+36,7200036,seen,system,random,251,1,-102,-2,reached_B,60.9,5,0,0,,0,,0,1,0,0
+37,7200037,seen,system,atob,477,2,-184,-118,reached_B,110.6,5,0,0,,0,,2,3,0,0
+38,7200038,seen,system,random,311,3,-192,122,reached_B,121.4,3,0,0,,0,,3,4,0,0
+39,7200039,seen,system,atob,360,2,-180,118,timeout,159.9,360,0,0,,154,,0,0,0,0
+40,7200040,seen,system,random,174,3,122,54,reached_B,41.9,4,0,0,,0,,2,2,0,0
+41,7200041,seen,system,random,251,1,18,-2,reached_B,78.3,3,0,0,,0,,0,1,0,0
+42,7200042,seen,system,atob,324,3,-122,-31,timeout,147.9,280,0,0,,129,RL random Parked car,0,1,0,0
+43,7200043,seen,system,random,205,3,-28,118,reached_B,81.9,3,0,0,,0,,1,3,0,0
+44,7200044,seen,system,atob,452,2,-238,89,timeout,190.6,452,0,0,,185,,0,0,0,0
+45,7200045,seen,system,random,84,1,122,84,reached_B,17.0,4,0,0,,0,,0,0,0,0
+46,7200046,seen,system,atob,404,1,-224,118,timeout,174.6,404,0,0,,164,,0,0,0,0
+47,7200047,seen,system,atob,234,3,-54,118,timeout,117.9,58,0,0,,51,,1,7,0,0
+48,7200048,seen,system,random,275,3,-156,122,timeout,131.8,149,0,0,,79,Car (Outer ring clockwise #7),0,1,0,0
+49,7200049,seen,system,atob,450,0,-238,91,timeout,190.0,68,2,1,struck:hit_pedestrian@105;hit_scenery@105;hit_pedestrian@112,0,Bus (Outer ring clockwise #8),1,0,0,0
+50,7200050,seen,system,random,257,3,-138,122,timeout,125.8,75,0,0,,18,,1,4,0,0
+51,7200051,seen,system,atob,256,3,-76,118,reached_B,65.1,4,0,0,,0,,2,2,0,0
+52,7200052,seen,system,random,287,0,-2,-48,reached_B,94.7,3,0,0,,0,,0,0,0,0
+53,7200053,seen,system,random,214,3,122,94,timeout,111.3,46,0,0,,48,Ambulance (East half #1),0,2,0,0
+54,7200054,seen,system,random,205,1,-2,28,reached_B,57.1,3,0,0,,0,,0,0,0,0
+55,7200055,seen,system,random,90,1,122,-30,reached_B,16.7,4,0,0,,0,,1,1,0,0
+56,7200056,seen,system,atob,267,1,-2,-94,reached_B,81.7,3,0,0,,0,,1,3,0,0
+57,7200057,seen,system,random,170,3,-70,118,reached_B,44.7,4,0,0,,0,,2,1,0,0
+58,7200058,seen,system,atob,154,2,20,2,timeout,91.2,46,0,0,,62,RL random Parked car,1,2,0,0
+59,7200059,seen,system,atob,150,2,24,2,timeout,89.9,62,0,0,,50,Car (North-east block #2),0,6,0,0
+60,7200060,seen,system,random,404,1,118,-58,reached_B,130.8,4,0,0,,0,,1,1,0,0
+61,7200061,seen,system,random,210,0,90,-2,timeout,110.0,86,2,2,struck:hit_pedestrian@32;hit_scenery@34;hit_scenery@34;struck:hit_pedestrian@66,75,,0,1,0,0
+62,7200062,seen,system,random,94,1,-118,-26,timeout,71.3,56,0,0,,1,,0,1,0,0
+63,7200063,seen,system,atob,354,0,-122,-61,timeout,157.9,226,1,2,struck:hit_pedestrian@51;hit_scenery@51;struck:hit_pedestrian@118,0,Shopper (crossing),1,1,0,0
+64,7200064,seen,system,random,213,3,-2,26,reached_B,43.5,3,0,0,,0,,1,1,0,0
+65,7200065,seen,system,random,313,1,-118,80,timeout,144.2,67,8,3,struck:hit_pedestrian@56;hit_scenery@56;struck:hit_animal@76;hit_scenery@77;struck:hit_pedestrian@90;hit_animal@90;hit_scenery@90;hit_animal@91;hit_scenery@92;hit_animal@92;hit_scenery@93,0,Jaywalker,2,5,0,0
+66,7200066,seen,system,random,169,0,-170,122,reached_B,53.1,3,0,0,,0,,0,2,0,0
+67,7200067,seen,system,random,402,1,-2,-56,timeout,174.0,308,0,0,,0,RL random Broken-down car (blocking lane),1,7,0,0
+68,7200068,seen,system,atob,438,0,-238,103,timeout,186.0,438,0,0,,178,,0,0,0,0
+69,7200069,seen,system,random,198,2,-118,78,reached_B,46.0,4,0,0,,0,,0,0,0,0
+70,7200070,seen,system,random,263,1,-144,122,reached_B,74.9,3,0,0,,0,,0,0,0,0
+71,7200071,seen,system,atob,503,1,-210,-118,reached_B,121.4,5,0,0,,0,,1,3,0,0
+72,7200072,seen,system,random,176,0,-122,-56,reached_B,37.9,4,0,0,,0,,0,0,0,0
+73,7200073,seen,system,atob,352,3,-122,-59,timeout,157.2,104,0,0,,46,Car (North-east block #2),1,6,0,0
+74,7200074,seen,system,random,420,0,-68,122,reached_B,125.2,4,0,0,,0,,1,3,0,0

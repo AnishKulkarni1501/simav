@@ -1,0 +1,175 @@
+RL (no safety shield) (no overtaking rule), narrow street drive check in Assets/Scenes/TestTown.unity; route: Road route 204 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5  -238.0   104.0    0.0  yes           2.0        204           0  Manual controls || 
+  2.5  -238.2    99.3   13.5  yes           1.8        200           0  RL policy | offset +2.3 m, 15 km/h || steer +0.53 accel +0.68 | leader Car gap 38.6 side -2.1 | kerb 1.1 centre 0.8 | L gap 0 busy | R gap 17 clear
+  4.5  -238.4    90.9   16.3  yes           1.6        190           0  RL policy | offset +3.0 m, 19 km/h || steer +0.70 accel +0.86 | leader Car gap 30.3 side -2.1 | kerb 1.4 centre 0.6 | L gap 0 busy | R gap 8 clear
+  -- traffic moving 48
+  6.5  -238.6    81.0   16.8  yes           1.4        182           0  RL policy | offset +0.1 m, 16 km/h || steer +0.01 accel +0.72 | leader Car gap 20.5 side -0.5 | kerb 1.5 centre 0.5 | L gap 0 busy | R gap 0 busy
+  8.5  -238.5    73.6   11.9  yes           1.5        174           0  RL policy | offset +3.3 m, 15 km/h || steer +0.76 accel +0.69 | leader Car gap 13.0 side -1.9 | kerb 1.4 centre 0.6 | L gap 0 busy | R gap 0 busy
+ 10.5  -239.0    66.0   11.7  yes           1.0        166           0  RL policy | offset +4.3 m, 10 km/h || steer +1.00 accel +0.47 | leader Car gap 5.3 side -2.1 | kerb 1.9 centre 0.1 | L gap 0 busy | R gap 28 clear
+ 12.5  -239.7    58.9   16.7  yes           0.3        158           0  RL policy | offset +0.2 m, 22 km/h || steer +0.05 accel +1.00 | leader Car gap 21.1 side +0.6 | kerb 2.7 centre -0.7 | L gap 0 busy | R gap 18 clear
+ 14.5  -239.5    48.4   20.1  yes           0.4        148           0  RL policy | offset -0.6 m, 17 km/h || steer -0.23 accel +0.76 | leader Animal gap 19.7 side -3.1 | kerb 2.5 centre -0.5 | L gap 0 busy | R gap 10 clear
+ 16.5  -238.3    40.3   15.6  yes           1.6        140           0  RL policy | offset -0.6 m, 21 km/h || steer -0.21 accel +0.94 | leader Pedestrian gap 36.4 side +1.9 | kerb 1.3 centre 0.7 | L gap 0 busy | R gap 2 clear
+ 18.5  -238.1    31.5   15.1  yes           1.9        132           0  RL policy | offset +2.3 m, 19 km/h || steer +0.53 accel +0.86 | leader Car gap 41.1 side +1.0 | kerb 1.0 centre 1.0 | L gap 0 busy | R gap 99 busy
+ 20.5  -239.4    22.5   18.3  yes           0.7        122           0  RL policy | offset -0.6 m, 22 km/h || steer -0.37 accel +1.00 |  | kerb 2.3 centre -0.4 | L gap 0 busy | R gap 99 clear
+ 22.5  -240.2    11.8   14.7  yes           0.2        112           0  RL policy | offset -0.6 m, 15 km/h || steer -0.22 accel +0.67 | leader Car gap 8.3 side -3.6 | kerb 3.1 centre -1.1 | L gap 0 busy | R gap 21 clear
+ 24.5  -239.2     6.8    0.1  yes           0.8        106           0  RL policy | offset -0.6 m, 0 km/h || steer -0.15 accel -0.15 | leader Car gap 3.0 side -0.2 | kerb 2.1 centre -0.2 | L gap 0 busy | R gap 99 clear
+ 26.5  -239.2     6.8    0.0  yes           0.8        106           0  RL policy | offset -0.6 m, 0 km/h || steer -0.16 accel -0.17 | leader Car gap 3.0 side -0.2 | kerb 2.1 centre -0.2 | L gap 0 busy | R gap 99 clear
+ 28.5  -239.2     6.8    0.0  yes           0.8        106           0  RL policy | offset +0.0 m, 0 km/h || steer -0.01 accel +0.01 | leader Car gap 3.6 side -2.4 | kerb 2.1 centre -0.2 | L gap 0 busy | R gap 12 clear
+ 30.5  -238.7     3.3   14.7  yes           1.3        104           0  RL policy | offset -0.4 m, 22 km/h || steer -0.08 accel +1.00 |  | kerb 1.7 centre 0.3 | L gap 0 busy | R gap 1 busy
+ 32.5  -238.0    -6.1   15.9  yes           2.0         94           0  RL policy | offset +4.0 m, 17 km/h || steer +0.91 accel +0.75 | leader Car gap 22.3 side -0.2 | kerb 0.9 centre 1.1 | L gap 0 busy | R gap 3 busy
+ 34.5  -238.7   -15.2   18.6  yes           1.3         84           0  RL policy | offset +1.5 m, 22 km/h || steer +0.35 accel +1.00 | leader Car gap 33.0 side +1.6 | kerb 1.6 centre 0.4 | L gap 0 busy | R gap 99 busy
+  -- traffic moving 44
+ 36.5  -239.4   -24.2   17.4  yes           0.6         76           0  RL policy | offset +4.2 m, 21 km/h || steer +0.96 accel +0.97 | leader Car gap 24.0 side +0.4 | kerb 2.4 centre -0.4 | L gap 0 busy | R gap 99 clear
+ 38.5  -240.6   -34.8   20.3  yes           0.6         66           0  RL policy | offset -0.6 m, 22 km/h || steer -0.34 accel +1.00 | leader Car gap 13.3 side +1.0 | kerb 3.6 centre -1.6 | L gap 28 busy | R gap 99 clear
+ 40.5  -240.1   -46.2   21.0  yes           0.1         54           0  RL policy | offset -0.4 m, 22 km/h || steer -0.10 accel +1.00 | leader Car gap 19.9 side +0.0 | kerb 3.0 centre -1.0 | L gap 0 busy | R gap 1 clear
+ 42.5  -239.0   -55.4   12.0  yes           1.0         44           0  RL policy | offset +1.4 m, 13 km/h || steer +0.32 accel +0.58 | leader Car gap 10.7 side -0.9 | kerb 1.9 centre 0.0 | L gap 0 busy | R gap 14 clear
+ 44.5  -239.3   -62.3   13.0  yes           0.7         38           0  RL policy | offset -0.6 m, 11 km/h || steer -0.24 accel +0.50 | leader Animal gap 1.2 side +5.3 | kerb 2.2 centre -0.2 | L gap 0 busy | R gap 1 busy
+ 46.5  -239.0   -65.1    0.0  yes           1.0         34           0  RL policy | offset +3.3 m, 0 km/h || steer +0.75 accel -0.02 | leader Car gap 1.0 side -1.4 | kerb 2.0 centre 0.0 | L gap 0 busy | R gap 0 busy
+  !! 48.5s collision with 'Parked car'
+ 48.5  -239.1   -66.1    1.4  yes           0.9         34           1  RL policy | offset +1.0 m, 0 km/h || steer +0.23 accel +0.02 | leader Car gap 0.0 side -1.9 | kerb 2.0 centre 0.0 | L gap 0 busy | R gap 0 busy
+ 50.5  -239.1   -66.1    0.0  yes           0.9         34           1  RL policy | offset +4.3 m, 1 km/h || steer +1.00 accel +0.04 | leader Car gap 0.0 side -1.9 | kerb 2.0 centre -0.1 | L gap 0 busy | R gap 17 busy
+ 52.5  -239.1   -66.1    0.0  yes           0.9         34           1  RL policy | offset +4.3 m, 0 km/h || steer +1.00 accel -0.01 | leader Car gap 0.0 side -1.9 | kerb 2.0 centre -0.1 | L gap 0 busy | R gap 4 busy
+ 54.5  -239.1   -66.1    0.0  yes           0.9         34           1  RL policy | offset +4.3 m, 5 km/h || steer +1.00 accel +0.21 | leader Car gap 0.0 side -1.8 | kerb 2.0 centre -0.1 | L gap 0 busy | R gap 17 clear
+ 56.5  -239.1   -66.1    0.0  yes           0.9         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.19 | leader Car gap 0.0 side -1.8 | kerb 2.1 centre -0.1 | L gap 0 busy | R gap 4 clear
+ 58.5  -239.1   -66.1    0.0  yes           0.9         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.19 | leader Car gap 0.0 side -1.8 | kerb 2.1 centre -0.1 | L gap 0 busy | R gap 5 clear
+ 60.5  -239.2   -66.1    0.0  yes           0.8         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.19 | leader Car gap 0.0 side -1.8 | kerb 2.1 centre -0.1 | L gap 0 busy | R gap 6 clear
+ 62.5  -239.2   -66.1    0.0  yes           0.8         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.20 | leader Car gap 0.0 side -1.8 | kerb 2.1 centre -0.1 | L gap 0 busy | R gap 6 clear
+ 64.5  -239.2   -66.1    0.0  yes           0.8         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.20 | leader Car gap 0.0 side -1.8 | kerb 2.1 centre -0.2 | L gap 0 busy | R gap 7 clear
+  -- traffic moving 39
+ 66.5  -239.2   -66.1    0.0  yes           0.8         34           1  RL policy | offset +4.3 m, 5 km/h || steer +1.00 accel +0.23 | leader Car gap 0.0 side -1.8 | kerb 2.1 centre -0.2 | L gap 0 busy | R gap 17 clear
+ 68.5  -239.2   -66.1    0.1  yes           0.8         34           1  RL policy | offset +4.3 m, 5 km/h || steer +1.00 accel +0.24 | leader Car gap 0.0 side -1.8 | kerb 2.2 centre -0.2 | L gap 0 busy | R gap 17 clear
+ 70.5  -239.3   -66.1    0.0  yes           0.7         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.20 | leader Car gap 0.0 side -1.8 | kerb 2.2 centre -0.2 | L gap 0 busy | R gap 17 clear
+ 72.5  -239.3   -66.2    0.0  yes           0.7         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.19 | leader Car gap 0.0 side -1.7 | kerb 2.2 centre -0.2 | L gap 0 busy | R gap 17 clear
+ 74.5  -239.3   -66.2    0.0  yes           0.7         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.20 | leader Car gap 0.0 side -1.7 | kerb 2.2 centre -0.2 | L gap 0 busy | R gap 17 clear
+ 76.5  -239.3   -66.2    0.0  yes           0.7         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.19 | leader Car gap 0.0 side -1.7 | kerb 2.2 centre -0.2 | L gap 0 busy | R gap 17 clear
+ 78.5  -239.3   -66.2    0.0  yes           0.7         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.20 | leader Car gap 0.0 side -1.7 | kerb 2.2 centre -0.3 | L gap 0 busy | R gap 17 clear
+ 80.5  -239.3   -66.2    0.0  yes           0.7         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.20 | leader Car gap 0.0 side -1.7 | kerb 2.3 centre -0.3 | L gap 0 busy | R gap 17 clear
+ 82.5  -239.3   -66.2    0.1  yes           0.7         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.26 | leader Car gap 0.0 side -1.7 | kerb 2.3 centre -0.3 | L gap 0 busy | R gap 17 clear
+ 84.5  -239.4   -66.2    0.0  yes           0.6         34           1  RL policy | offset +4.3 m, 5 km/h || steer +1.00 accel +0.22 | leader Car gap 0.0 side -1.7 | kerb 2.3 centre -0.3 | L gap 0 busy | R gap 6 clear
+ 86.5  -239.4   -66.2    0.0  yes           0.6         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.19 | leader Car gap 0.0 side -1.7 | kerb 2.3 centre -0.3 | L gap 0 busy | R gap 6 clear
+ 88.5  -239.4   -66.2    0.0  yes           0.6         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.20 | leader Car gap 0.0 side -1.6 | kerb 2.3 centre -0.3 | L gap 0 busy | R gap 6 clear
+ 90.5  -239.4   -66.2    0.0  yes           0.6         34           1  RL policy | offset +4.3 m, 4 km/h || steer +1.00 accel +0.19 | leader Car gap 0.0 side -1.6 | kerb 2.3 centre -0.4 | L gap 0 busy | R gap 4 clear
+ 92.5  -239.4   -66.2    0.0  yes           0.6         34           1  RL policy | offset +4.3 m, 1 km/h || steer +1.00 accel +0.07 | leader Car gap 0.0 side -1.6 | kerb 2.3 centre -0.4 | L gap 0 busy | R gap 1 busy
+ 94.5  -239.4   -66.2    0.0  yes           0.6         34           1  RL policy | offset +3.0 m, 0 km/h || steer +0.69 accel -0.14 | leader Car gap 0.0 side -1.6 | kerb 2.4 centre -0.4 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 37
+     stuck 26s Bus (Outer ring clockwise #8): Normal v=0 lat=+0.0 leader=Truck (Outer ring clockwise #1)(Truck) gap=1.9 at=(-24,126)
+     stuck 22s Car (Outer ring clockwise #7): Normal v=0 lat=+0.0 leader=Bus (Outer ring clockwise #8)(Bus) gap=2.1 at=(-34,126)
+     stuck 64s Truck (Outer ring clockwise #1): Normal v=0 lat=+0.0 leader=Jaywalker(Pedestrian) gap=0.2 junction-stop=0.0 at=(-13,126)
+     stuck 22s AutoRickshaw (Middle westbound #5): Normal passing v=0 lat=+0.7 leader=Table(Static) gap=1.6 at=(-29,-5)
+     stuck 24s Bus (Outer ring anticlockwise #5): Normal v=0 lat=+0.0 junction-stop=0.1 at=(-114,-107)
+ 96.5  -239.4   -66.2    0.1  yes           0.6         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.32 | leader Car gap 0.0 side -1.6 | kerb 2.4 centre -0.4 | L gap 0 busy | R gap 99 clear
+ 98.5  -239.5   -66.3    0.1  yes           0.5         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.33 | leader Car gap 0.0 side -1.6 | kerb 2.4 centre -0.4 | L gap 0 busy | R gap 99 clear
+100.5  -239.5   -66.3    0.0  yes           0.5         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.26 | leader Car gap 0.0 side -1.6 | kerb 2.4 centre -0.4 | L gap 0 busy | R gap 7 clear
+102.5  -239.5   -66.3    0.1  yes           0.5         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.34 | leader Car gap 0.0 side -1.6 | kerb 2.4 centre -0.5 | L gap 0 busy | R gap 99 clear
+104.5  -239.5   -66.3    0.0  yes           0.5         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.34 | leader Car gap 0.0 side -1.5 | kerb 2.5 centre -0.5 | L gap 0 busy | R gap 99 clear
+106.5  -239.6   -66.3    0.1  yes           0.4         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.28 | leader Car gap 0.0 side -1.5 | kerb 2.5 centre -0.5 | L gap 0 busy | R gap 7 clear
+108.5  -239.6   -66.3    0.0  yes           0.4         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.38 | leader Car gap 0.0 side -1.5 | kerb 2.5 centre -0.5 | L gap 0 busy | R gap 99 clear
+110.5  -239.6   -66.3    0.1  yes           0.4         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.32 | leader Car gap 0.0 side -1.5 | kerb 2.5 centre -0.6 | L gap 0 busy | R gap 7 clear
+112.5  -239.6   -66.4    0.1  yes           0.4         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.33 | leader Car gap 0.0 side -1.5 | kerb 2.6 centre -0.6 | L gap 0 busy | R gap 7 clear
+114.5  -239.7   -66.4    0.1  yes           0.3         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.35 | leader Car gap 0.0 side -1.4 | kerb 2.6 centre -0.6 | L gap 0 busy | R gap 7 clear
+116.5  -239.7   -66.4    0.1  yes           0.3         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.36 | leader Car gap 0.0 side -1.4 | kerb 2.6 centre -0.6 | L gap 0 busy | R gap 7 clear
+118.5  -239.7   -66.4    0.0  yes           0.3         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.28 | leader Car gap 0.0 side -1.4 | kerb 2.6 centre -0.7 | L gap 0 busy | R gap 7 clear
+120.5  -239.7   -66.4    0.0  yes           0.3         34           1  RL policy | offset +3.9 m, 7 km/h || steer +0.91 accel +0.33 | leader Car gap 0.0 side -1.4 | kerb 2.7 centre -0.7 | L gap 0 busy | R gap 99 clear
+122.5  -239.8   -66.5    0.1  yes           0.2         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.28 | leader Car gap 0.0 side -1.4 | kerb 2.7 centre -0.7 | L gap 0 busy | R gap 6 clear
+124.5  -239.8   -66.5    0.0  yes           0.2         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.29 | leader Car gap 0.0 side -1.3 | kerb 2.7 centre -0.7 | L gap 0 busy | R gap 6 clear
+  -- traffic moving 36
+126.5  -239.8   -66.5    0.0  yes           0.2         34           1  RL policy | offset +4.0 m, 8 km/h || steer +0.92 accel +0.35 | leader Car gap 0.0 side -1.3 | kerb 2.7 centre -0.7 | L gap 0 busy | R gap 99 clear
+128.5  -239.8   -66.5    0.1  yes           0.2         34           1  RL policy | offset +4.0 m, 8 km/h || steer +0.93 accel +0.36 | leader Car gap 0.0 side -1.3 | kerb 2.7 centre -0.8 | L gap 0 busy | R gap 99 clear
+130.5  -239.8   -66.5    0.1  yes           0.2         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.31 | leader Car gap 0.0 side -1.3 | kerb 2.8 centre -0.8 | L gap 0 busy | R gap 6 clear
+132.5  -239.9   -66.5    0.0  yes           0.1         34           1  RL policy | offset +3.8 m, 8 km/h || steer +0.88 accel +0.35 | leader Car gap 0.0 side -1.3 | kerb 2.8 centre -0.8 | L gap 0 busy | R gap 99 clear
+134.5  -239.9   -66.6    0.1  yes           0.1         34           1  RL policy | offset +3.5 m, 7 km/h || steer +0.82 accel +0.32 | leader Car gap 0.0 side -1.2 | kerb 2.8 centre -0.8 | L gap 0 busy | R gap 99 clear
+136.5  -239.9   -66.6    0.0  yes           0.1         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.30 | leader Car gap 0.0 side -1.2 | kerb 2.8 centre -0.8 | L gap 0 busy | R gap 6 clear
+138.5  -239.9   -66.6    0.0  yes           0.1         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.29 | leader Car gap 0.0 side -1.2 | kerb 2.8 centre -0.9 | L gap 0 busy | R gap 6 clear
+140.5  -239.9   -66.6    0.1  yes           0.1         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.29 | leader Car gap 0.0 side -1.2 | kerb 2.9 centre -0.9 | L gap 0 busy | R gap 6 clear
+142.5  -240.0   -66.6    0.1  yes           0.0         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.29 | leader Car gap 0.0 side -1.2 | kerb 2.9 centre -0.9 | L gap 0 busy | R gap 8 clear
+144.5  -240.0   -66.6    0.1  yes           0.0         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.29 | leader Car gap 0.0 side -1.2 | kerb 2.9 centre -0.9 | L gap 0 busy | R gap 8 clear
+146.5  -240.0   -66.7    0.1  yes           0.0         34           1  RL policy | offset +4.3 m, 6 km/h || steer +1.00 accel +0.29 | leader Car gap 0.0 side -1.1 | kerb 2.9 centre -0.9 | L gap 0 busy | R gap 8 clear
+148.5  -240.0   -66.7    0.0  yes           0.0         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.32 | leader Car gap 0.0 side -1.1 | kerb 2.9 centre -1.0 | L gap 0 busy | R gap 6 clear
+150.5  -240.0   -66.7    0.1  yes           0.0         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.32 | leader Car gap 0.0 side -1.1 | kerb 2.9 centre -1.0 | L gap 0 busy | R gap 6 clear
+152.5  -240.0   -66.7    0.1  yes           0.0         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.32 | leader Car gap 0.0 side -1.1 | kerb 3.0 centre -1.0 | L gap 0 busy | R gap 6 clear
+154.5  -240.1   -66.7    0.1  yes           0.1         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.33 | leader Car gap 0.0 side -1.1 | kerb 3.0 centre -1.0 | L gap 0 busy | R gap 6 clear
+  -- traffic moving 44
+156.5  -240.1   -66.8    0.1  yes           0.1         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.31 | leader Car gap 0.0 side -1.0 | kerb 3.0 centre -1.0 | L gap 0 busy | R gap 7 clear
+158.5  -240.1   -66.8    0.0  yes           0.1         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.33 | leader Car gap 0.0 side -1.0 | kerb 3.0 centre -1.0 | L gap 0 busy | R gap 6 clear
+160.5  -240.1   -66.8    0.1  yes           0.1         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.32 | leader Car gap 0.0 side -1.0 | kerb 3.0 centre -1.1 | L gap 0 busy | R gap 7 clear
+162.5  -240.1   -66.8    0.0  yes           0.1         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.34 | leader Car gap 0.0 side -1.0 | kerb 3.1 centre -1.1 | L gap 0 busy | R gap 5 clear
+164.5  -240.2   -66.8    0.0  yes           0.2         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.35 | leader Car gap 0.0 side -1.0 | kerb 3.1 centre -1.1 | L gap 0 busy | R gap 5 clear
+166.5  -240.2   -66.9    0.1  yes           0.2         34           1  RL policy | offset +4.3 m, 7 km/h || steer +1.00 accel +0.34 | leader Car gap 0.0 side -0.9 | kerb 3.1 centre -1.1 | L gap 0 busy | R gap 6 clear
+168.5  -240.2   -66.9    0.1  yes           0.2         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.35 | leader Car gap 0.0 side -0.9 | kerb 3.1 centre -1.1 | L gap 0 busy | R gap 5 clear
+170.5  -240.2   -66.9    0.1  yes           0.2         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.34 | leader Car gap 0.0 side -0.9 | kerb 3.1 centre -1.2 | L gap 0 busy | R gap 6 clear
+172.5  -240.2   -66.9    0.0  yes           0.2         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.35 | leader Car gap 0.0 side -0.9 | kerb 3.2 centre -1.2 | L gap 0 busy | R gap 6 clear
+174.5  -240.2   -67.0    0.0  yes           0.2         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.35 | leader Car gap 0.0 side -0.8 | kerb 3.2 centre -1.2 | L gap 0 busy | R gap 6 clear
+176.5  -240.3   -67.0    0.1  yes           0.3         34           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.36 | leader Car gap 0.0 side -0.8 | kerb 3.2 centre -1.2 | L gap 0 busy | R gap 6 clear
+178.5  -240.3   -67.0    0.1  yes           0.3         32           1  RL policy | offset +4.3 m, 8 km/h || steer +1.00 accel +0.37 | leader Car gap 0.0 side -0.8 | kerb 3.2 centre -1.2 | L gap 0 busy | R gap 5 clear
+180.5  -240.3   -67.0    0.1  yes           0.3         32           1  RL policy | offset +3.0 m, 6 km/h || steer +0.69 accel +0.28 | leader Car gap 0.0 side -0.8 | kerb 3.2 centre -1.2 | L gap 0 busy | R gap 5 clear
+182.5  -240.3   -67.1    0.0  yes           0.3         32           1  RL policy | offset +2.8 m, 6 km/h || steer +0.65 accel +0.27 | leader Car gap 0.0 side -0.8 | kerb 3.2 centre -1.3 | L gap 0 busy | R gap 4 clear
+184.5  -240.3   -67.1    0.0  yes           0.3         32           1  RL policy | offset +2.8 m, 6 km/h || steer +0.65 accel +0.28 | leader Car gap 0.0 side -0.7 | kerb 3.2 centre -1.3 | L gap 0 busy | R gap 4 clear
+  -- traffic moving 42
+186.5  -240.3   -67.1    0.0  yes           0.3         32           1  RL policy | offset +2.4 m, 6 km/h || steer +0.56 accel +0.25 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 4 clear
+188.5  -240.3   -67.1    0.1  yes           0.3         32           1  RL policy | offset +2.7 m, 7 km/h || steer +0.61 accel +0.34 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 99 clear
+190.5  -240.4   -67.1    0.1  yes           0.4         32           1  RL policy | offset +2.5 m, 6 km/h || steer +0.57 accel +0.26 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 5 clear
+192.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.5 m, 0 km/h || steer +0.34 accel +0.02 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+194.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.2 m, 0 km/h || steer +0.28 accel -0.02 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+196.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.00 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+198.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+200.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+202.5  -240.4   -67.2    0.1  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+204.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+206.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+208.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+210.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+212.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.00 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+214.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +2.9 m, 2 km/h || steer +0.66 accel +0.08 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 36
+     stuck 20s Car (Residential #2): Normal v=0 lat=-0.6 leader=EgoCar(Ego) gap=1.9 at=(-243,-74)
+     stuck 22s AutoRickshaw (Residential #1): Normal passing v=0 lat=+4.0 leader=Stray dog(Animal) gap=0.3 at=(-238,-78)
+216.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +3.0 m, 2 km/h || steer +0.69 accel +0.10 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+218.5  -240.4   -67.2    0.1  yes           0.4         32           1  RL policy | offset +2.3 m, 0 km/h || steer +0.52 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+220.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.42 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+222.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+224.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+226.5  -240.4   -67.2    0.1  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.02 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+228.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.8 m, 0 km/h || steer +0.41 accel +0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+230.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+232.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+234.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+236.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+238.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+240.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.7 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+242.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+244.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 37
+246.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.9 m, 0 km/h || steer +0.44 accel +0.02 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+248.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+250.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+252.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+254.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+256.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+258.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+260.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+262.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+264.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+266.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+268.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+270.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+272.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+274.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 37
+276.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+278.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+280.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+282.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+284.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.4 m, 0 km/h || steer +0.31 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+286.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+288.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+290.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+292.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+294.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+296.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+298.5  -240.4   -67.2    0.0  yes           0.4         32           1  RL policy | offset +1.3 m, 0 km/h || steer +0.30 accel -0.01 | leader Car gap 0.0 side -0.6 | kerb 3.3 centre -1.3 | L gap 0 busy | R gap 0 busy
+RESULT: did NOT reach B within 300 s (32 m left).
+Scenario director staged 0 event(s):
+Traffic agents: 56; stopped > 60 s: 5 Truck (Outer ring clockwise #1), Car (Residential #2), AutoRickshaw (Residential #1), AutoRickshaw (Residential #4), TwoWheeler (South-west block #2)
+Agent overlap samples: 1 (1 pairs) TwoWheeler (Wrong-way scooter #1) <> Car (Outer ring anticlockwise #1)
+RL overtaking rule: took over from the policy 0 time(s)

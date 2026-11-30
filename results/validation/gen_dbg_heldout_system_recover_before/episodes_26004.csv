@@ -1,0 +1,10 @@
+0,7000000,heldout,system,random,210,0,-238,90,reached_B,59.9,4,0,0,,0,,1,1,0,0
+1,7000001,heldout,system,random,210,2,-238,90,timeout,110.0,24,0,0,,0,,3,1,0,1
+2,7000002,heldout,system,random,255,0,-220,118,reached_B,83.2,3,0,0,,0,,1,1,0,0
+3,7000003,heldout,system,random,285,1,-190,118,reached_B,81.5,3,0,0,,0,,2,2,0,0
+4,7000004,heldout,system,random,188,0,-238,68,reached_B,61.0,4,0,0,,0,,1,1,0,0
+5,7000005,heldout,system,random,263,0,-212,118,reached_B,75.2,3,0,0,,0,,1,1,0,0
+6,7000006,heldout,system,random,291,2,-184,118,timeout,137.0,119,0,0,,0,RL random Parked car,0,1,0,0
+7,7000007,heldout,system,random,261,2,-214,118,timeout,127.0,227,0,0,,0,,0,1,0,2
+8,7000008,heldout,system,random,255,3,-220,118,timeout,125.0,105,0,0,,18,RL random Broken-down car (blocking lane),1,1,0,2
+9,7000009,heldout,system,random,210,2,-238,90,timeout,110.0,122,0,0,,74,,0,0,0,0

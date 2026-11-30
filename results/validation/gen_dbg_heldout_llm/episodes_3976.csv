@@ -1,0 +1,10 @@
+0,7200000,heldout,llm,random,188,3,-238,68,timeout,102.7,80,0,0,,6,,0,0,0,0
+1,7200001,heldout,llm,random,299,1,-176,118,reached_B,130.2,3,0,0,,0,,2,0,0,0
+2,7200002,heldout,llm,random,249,2,-226,118,reached_B,116.0,3,0,0,,0,,1,0,0,0
+3,7200003,heldout,llm,random,317,1,-158,118,timeout,145.6,89,0,0,,32,,1,0,0,0
+4,7200004,heldout,llm,random,188,2,-238,68,timeout,102.7,134,0,0,,0,Parked car,0,0,0,0
+5,7200005,heldout,llm,random,305,2,-170,118,timeout,141.6,147,0,0,,13,Stray dog,1,0,0,0
+6,7200006,heldout,llm,random,265,1,-210,118,timeout,128.3,59,0,0,,0,,1,0,0,0
+7,7200007,heldout,llm,random,263,2,-212,118,timeout,127.6,231,0,0,,46,RL random Parked car,0,0,0,0
+8,7200008,heldout,llm,random,188,2,-238,68,reached_B,81.8,4,0,0,,0,,1,0,0,0
+9,7200009,heldout,llm,random,186,0,-238,66,timeout,102.0,56,0,0,,0,,0,0,0,0

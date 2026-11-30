@@ -1,0 +1,10 @@
+0,7100000,seen,llm,random,188,0,-122,-68,reached_B,74.1,4,0,0,,0,,0,0,0,0
+1,7100001,seen,llm,atob,450,3,-238,91,timeout,190.0,450,0,0,,182,,0,0,0,0
+2,7100002,seen,llm,random,297,2,-122,-58,timeout,139.2,187,0,0,,1,Car (Middle westbound #1),2,0,0,0
+3,7100003,seen,llm,atob,448,3,-238,93,timeout,189.3,448,0,0,,178,,1,0,0,0
+4,7100004,seen,llm,random,370,0,-2,-24,timeout,163.3,354,0,0,,144,AutoRickshaw (East half #2),0,0,0,0
+5,7100005,seen,llm,atob,481,0,-188,-118,reached_B,188.1,5,0,0,,0,,1,0,0,0
+6,7100006,seen,llm,random,171,0,-122,68,reached_B,50.8,3,0,0,,0,,0,0,0,0
+7,7100007,seen,llm,random,261,0,28,-2,reached_B,111.1,3,0,0,,0,,0,0,0,0
+8,7100008,seen,llm,atob,376,3,-122,-83,timeout,165.2,196,0,0,,64,Car (South-west block #1),1,0,0,0
+9,7100009,seen,llm,random,285,2,-122,74,timeout,135.2,43,0,0,,0,,1,0,0,0

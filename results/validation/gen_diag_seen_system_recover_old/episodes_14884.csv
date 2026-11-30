@@ -1,0 +1,8 @@
+0,7000000,seen,system,random,249,1,118,-16,timeout,122.9,43,0,0,,69,Ambulance (East half #1),1,7,0,0
+1,7000001,seen,system,atob,150,0,24,2,reached_B,30.9,4,0,0,,0,,0,0,0,0
+2,7000002,seen,system,random,312,1,72,118,reached_B,79.9,4,0,0,,0,,1,3,0,0
+3,7000003,seen,system,atob,223,2,-2,-50,reached_B,78.7,3,0,0,,0,,3,2,0,1
+4,7000004,seen,system,random,528,1,118,-62,reached_B,204.3,4,1,0,hit_pedestrian@117,0,,2,6,0,0
+5,7000005,seen,system,random,165,1,118,-52,reached_B,42.8,3,0,0,,0,,1,1,0,0
+6,7000006,seen,system,atob,445,2,-152,-118,timeout,188.3,281,0,0,,26,RL random Parked two-wheeler,1,1,0,4
+7,7000007,seen,system,random,362,1,-2,-16,reached_B,152.1,4,2,1,struck:hit_pedestrian@81;hit_scenery@82;hit_pedestrian@83,0,,0,6,0,0

@@ -1,0 +1,50 @@
+0,7300000,heldout,policy,random,283,3,-242,-42,timeout,134.4,189,1,0,hit_town_obstacle@18,116,Parked car,0,0,0
+1,7300001,heldout,policy,random,214,3,-238,94,timeout,111.3,192,1,0,hit_placed_obstacle@6,105,RL random Parked car,0,0,0
+2,7300002,heldout,policy,random,216,2,-238,96,timeout,112.0,158,1,0,hit_town_obstacle@12,100,Parked car,0,0,0
+3,7300003,heldout,policy,random,277,1,-198,118,timeout,132.3,219,1,0,hit_placed_obstacle@15,118,RL random Parked car,0,0,0
+4,7300004,heldout,policy,random,210,0,-238,90,timeout,110.0,158,1,0,hit_town_obstacle@11,99,Parked car,0,0,0
+5,7300005,heldout,policy,random,188,3,-238,68,timeout,102.7,182,0,0,,89,Parked car,0,0,0
+6,7300006,heldout,policy,random,303,1,-172,118,timeout,141.0,157,1,0,hit_town_obstacle@30,111,Parked car,1,0,0
+7,7300007,heldout,policy,random,277,3,-198,118,timeout,132.3,203,1,0,hit_town_obstacle@18,114,Parked car,0,0,0
+8,7300008,heldout,policy,random,186,2,-238,66,timeout,102.0,182,0,0,,85,Parked car,0,0,0
+9,7300009,heldout,policy,random,293,2,-182,118,timeout,137.6,157,1,0,hit_town_obstacle@29,109,Parked car,1,0,0
+10,7300010,heldout,policy,random,265,1,-242,-24,timeout,128.4,245,1,0,hit_scenery@6,123,Car reversing out of driveway,1,0,0
+11,7300011,heldout,policy,random,259,3,-216,118,timeout,126.3,157,1,0,hit_town_obstacle@22,104,Parked car,0,0,0
+12,7300012,heldout,policy,random,249,1,-226,118,timeout,123.0,203,1,0,hit_town_obstacle@12,111,Parked car,0,0,0
+13,7300013,heldout,policy,random,214,2,-238,94,timeout,111.3,180,1,0,hit_town_obstacle@18,93,Parked car,0,0,0
+14,7300014,heldout,policy,random,216,0,-238,96,timeout,112.0,158,1,0,hit_town_obstacle@11,101,Parked car,0,0,0
+15,7300015,heldout,policy,random,287,1,-188,118,timeout,135.6,221,1,0,hit_placed_obstacle@16,120,RL random Parked car,0,0,0
+16,7300016,heldout,policy,random,265,0,-242,-24,timeout,128.4,261,0,0,,112,Parked car,0,0,0
+17,7300017,heldout,policy,random,208,0,-238,88,timeout,109.3,158,1,0,hit_town_obstacle@11,99,Parked car,0,0,0
+18,7300018,heldout,policy,random,214,2,-238,94,timeout,111.3,176,0,1,struck:hit_vehicle_other@9,103,Car (Residential #2),0,0,0
+19,7300019,heldout,policy,random,255,1,-220,118,timeout,125.0,111,1,0,hit_town_obstacle@30,95,Parked car,1,0,0
+20,7300020,heldout,policy,random,277,0,-198,118,timeout,132.3,157,1,1,hit_town_obstacle@33;struck:hit_vehicle_other@116,17,AutoRickshaw (Residential #4),0,0,0
+21,7300021,heldout,policy,random,186,3,-238,66,timeout,102.0,182,0,0,,75,Parked car,0,0,0
+22,7300022,heldout,policy,random,309,2,-166,118,timeout,143.0,157,1,0,hit_town_obstacle@31,26,AutoRickshaw (Residential #1),0,0,0
+23,7300023,heldout,policy,random,214,0,-238,94,timeout,111.3,174,1,0,hit_vehicle_front@8,103,AutoRickshaw (Residential #4),0,0,0
+24,7300024,heldout,policy,random,210,2,-238,90,timeout,110.0,110,2,0,hit_vehicle_front@8;hit_town_obstacle@26,84,Parked car,1,0,0
+25,7300025,heldout,policy,random,186,0,-238,66,timeout,102.0,158,1,0,hit_town_obstacle@6,95,Parked car,0,0,0
+26,7300026,heldout,policy,random,214,2,-238,94,timeout,111.3,174,1,0,hit_vehicle_front@8,103,AutoRickshaw (Residential #3),0,0,0
+27,7300027,heldout,policy,random,210,1,-238,90,timeout,110.0,158,1,0,hit_town_obstacle@11,99,Parked car,0,0,0
+28,7300028,heldout,policy,random,188,2,-238,68,timeout,102.7,182,0,0,,93,Parked car,0,0,0
+29,7300029,heldout,policy,random,311,3,-164,118,timeout,143.6,157,1,0,hit_town_obstacle@32,112,Parked car,1,0,0
+30,7300030,heldout,policy,random,311,3,-164,118,timeout,143.6,111,1,0,hit_town_obstacle@53,91,Parked car,1,0,0
+31,7300031,heldout,policy,random,214,0,-238,94,timeout,111.3,158,1,0,hit_town_obstacle@11,100,Parked car,0,0,0
+32,7300032,heldout,policy,random,212,3,-238,92,timeout,110.7,190,0,0,,104,AutoRickshaw (Residential #4),0,0,0
+33,7300033,heldout,policy,random,251,0,-224,118,timeout,123.6,111,2,0,hit_town_obstacle@21;hit_town_obstacle@111,13,Parked car,1,0,0
+34,7300034,heldout,policy,random,253,2,-222,118,timeout,124.3,199,2,0,hit_placed_obstacle@8;hit_town_obstacle@17,107,Parked car,0,0,0
+35,7300035,heldout,policy,random,212,3,-238,92,timeout,110.7,158,1,0,hit_town_obstacle@15,95,Parked car,0,0,0
+36,7300036,heldout,policy,random,208,0,-238,88,timeout,109.3,158,1,0,hit_town_obstacle@10,99,Parked car,0,0,0
+37,7300037,heldout,policy,random,307,1,-168,118,timeout,142.3,111,3,0,hit_placed_obstacle@6;hit_town_obstacle@38;hit_town_obstacle@50,92,Parked car,2,0,0
+38,7300038,heldout,policy,random,293,2,-182,118,timeout,137.6,157,1,0,hit_town_obstacle@29,109,Parked car,0,0,0
+39,7300039,heldout,policy,random,315,1,-160,118,timeout,145.0,267,0,0,,135,Car (Residential #2),0,0,0
+40,7300040,heldout,policy,random,188,2,-238,68,timeout,102.7,180,1,0,hit_town_obstacle@4,98,Parked car,0,0,0
+41,7300041,heldout,policy,random,283,2,-242,-42,timeout,134.4,263,0,0,,87,Parked car,0,0,0
+42,7300042,heldout,policy,random,295,0,-180,118,timeout,138.3,157,1,0,hit_town_obstacle@29,109,Parked car,0,0,0
+43,7300043,heldout,policy,random,214,3,-238,94,timeout,111.3,176,1,2,hit_vehicle_front@8;struck:hit_vehicle_other@35;struck:hit_vehicle_other@107,100,Car (Residential #2),1,0,0
+44,7300044,heldout,policy,random,212,2,-238,92,timeout,110.7,196,0,0,,105,Car (Residential #2),0,0,0
+45,7300045,heldout,policy,random,210,3,-238,90,timeout,110.0,158,1,0,hit_town_obstacle@24,86,Parked car,0,0,0
+46,7300046,heldout,policy,random,261,0,-214,118,timeout,127.0,123,1,0,hit_scenery@29,98,Car reversing out of driveway,2,0,0
+47,7300047,heldout,policy,random,251,3,-224,118,timeout,123.6,229,2,0,hit_placed_obstacle@8;hit_placed_obstacle@19,105,RL random Broken-down car (blocking lane),0,0,0
+48,7300048,heldout,policy,random,210,1,-238,90,timeout,110.0,158,1,0,hit_town_obstacle@10,99,Parked car,0,0,0
+49,7300049,heldout,policy,random,210,1,-238,90,timeout,110.0,110,3,0,hit_vehicle_front@7;hit_town_obstacle@19;hit_town_obstacle@34,76,Parked car,1,0,0
