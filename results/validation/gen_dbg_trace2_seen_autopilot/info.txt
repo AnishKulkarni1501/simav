@@ -1,0 +1,1 @@
+run gen_dbg_trace2 step 6800003 set seen mode policy seed 9000048 players 1 per_player 1

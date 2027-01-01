@@ -1,0 +1,33 @@
+Heuristic, single road drive check in Assets/Scenes/TestTown.unity; route: Road route 168 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0        168           0  Manual controls
+  2.5   -91.6  -118.0   11.7  yes           2.0        164           0  Following road route | route 164 m left, lane err +0.0 m
+  4.5   -83.1  -118.1   12.9  yes           1.9        156           0  Pothole in lane in 13 m | route 156 m left, lane err +0.1 m | offset +0.8 m
+  -- traffic moving 48
+  6.5   -76.8  -118.5   11.5  yes           1.5        150           0  Pothole in lane in 7 m | route 150 m left, lane err +0.5 m | offset +0.8 m
+  8.5   -70.4  -118.6   11.3  yes           1.4        144           0  Pothole in lane in 0 m | route 144 m left, lane err +0.5 m | pass -3.9 round Broken-down car (blocking lane)
+ 10.5   -64.2  -118.1   11.1  yes           1.8        138           0  Following Car at 19.6 m [Broken-down car (blocking lane)] | route 138 m left, lane err +0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 12.5   -58.2  -117.9   10.4  yes           2.1        132           0  Following Car at 13.6 m [Broken-down car (blocking lane)] | route 132 m left, lane err -0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 14.5   -53.0  -117.2   12.4  yes           2.8        126           0  Following road route | route 126 m left, lane err -0.8 m | offset -2.5 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 16.5   -44.2  -115.3   19.1  yes           4.7        118           0  Approaching uncontrolled junction | route 118 m left, lane err -2.8 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 18.5   -33.2  -114.1   20.8  yes           5.9        106           0  Approaching uncontrolled junction | route 106 m left, lane err -3.9 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 20.5   -23.3  -114.3   10.3  yes           5.7         96           0  Yielding at uncontrolled junction (12 m): Car (East half #7) admitted at (16,-122) | route 96 m left, lane err -3.7 m | offset -1.8 m
+ 22.5   -19.4  -115.2    3.3  yes           4.9         92           0  Yielding at uncontrolled junction (8 m): Car (East half #7) admitted at (14,-122) | route 92 m left, lane err -2.9 m
+ 24.5   -17.9  -115.7    0.1  yes           4.3         90           0  Yielding at uncontrolled junction (6 m): Car (East half #7) inside at (6,-122) | route 90 m left, lane err -2.3 m
+ 26.5   -17.9  -115.7    0.0  yes           4.3         90           0  Yielding at uncontrolled junction (6 m): Car (East half #7) inside at (-1,-115) | route 90 m left, lane err -2.3 m
+ 28.5   -17.0  -116.0    6.4  yes           4.0         90           0  Approaching uncontrolled junction | route 90 m left, lane err -2.0 m
+ 30.5   -12.2  -117.3    9.6  yes           2.7         86           0  Approaching uncontrolled junction | route 86 m left, lane err -0.7 m
+ 32.5    -6.9  -116.9    9.5  yes           5.1         80           0  Following Pedestrian at 22.6 m [Jaywalker] | route 80 m left, lane err -0.9 m
+ 34.5    -3.0  -113.1   12.1  yes           5.4         74           0  Following Pedestrian at 16.6 m [Jaywalker] | route 74 m left, lane err -0.9 m
+  -- traffic moving 46
+ 36.5    -1.2  -105.8   16.2  yes           1.2         66           0  Following road route | route 66 m left, lane err +0.8 m
+ 38.5    -1.4   -95.5   20.0  yes           1.4         56           0  Following road route | route 56 m left, lane err +0.6 m
+ 40.5    -1.8   -84.0   21.0  yes           1.8         44           0  Following road route | route 44 m left, lane err +0.1 m
+ 42.5    -2.0   -72.5   20.7  yes           2.0         32           0  Following road route | route 32 m left, lane err +0.0 m
+ 44.5    -2.0   -60.8   20.6  yes           2.0         20           0  Following road route | route 20 m left, lane err +0.0 m
+ 46.5    -2.0   -49.4   18.5  yes           2.0         10           0  Following road route | route 10 m left, lane err +0.0 m
+RESULT: reached B in 48 s with 0 collision(s).
+Scenario director staged 1 event(s):
+  18s Bike overtaking from the left: TwoWheeler (West half #5)
+Traffic agents: 56; stopped > 60 s: 0 
+Agent overlap samples: 0 (0 pairs) 

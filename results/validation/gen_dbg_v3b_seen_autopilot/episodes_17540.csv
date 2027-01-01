@@ -1,0 +1,15 @@
+0,9300000,seen,autopilot,atob,282,0,-102,118,reached_B,76.3,4,0,0,,0,,0,0,0,0
+1,9300001,seen,autopilot,random,213,1,26,2,reached_B,51.9,3,0,0,,0,,0,0,0,0
+2,9300002,seen,autopilot,atob,360,1,-122,-67,reached_B,148.6,4,0,0,,0,,0,0,0,0
+3,9300003,seen,autopilot,random,273,1,-122,86,reached_B,105.8,3,0,0,,0,,0,0,0,0
+4,9300004,seen,autopilot,atob,154,1,20,2,timeout,91.2,50,0,0,,0,,1,0,0,0
+5,9300005,seen,autopilot,atob,150,2,24,2,timeout,89.9,50,0,0,,0,Car (Outer ring anticlockwise #1),0,0,0,0
+6,9300006,seen,autopilot,random,392,1,118,-46,reached_B,139.3,4,0,0,,0,,0,0,0,0
+7,9300007,seen,autopilot,random,372,3,-2,-26,timeout,164.0,94,0,0,,0,,1,0,0,0
+8,9300008,seen,autopilot,random,205,2,-2,-92,timeout,108.4,129,0,0,,45,,0,0,0,0
+9,9300009,seen,autopilot,atob,154,0,20,2,reached_B,37.6,4,0,0,,0,,0,0,0,0
+10,9300010,seen,autopilot,random,285,0,122,52,reached_B,83.2,5,0,0,,0,,0,0,0,0
+11,9300011,seen,autopilot,random,211,0,28,122,reached_B,57.5,3,0,0,,0,,0,0,0,0
+12,9300012,seen,autopilot,random,215,0,24,2,reached_B,51.8,3,0,0,,0,,0,0,0,0
+13,9300013,seen,autopilot,random,261,1,118,92,reached_B,90.6,3,0,0,,0,,0,0,0,0
+14,9300014,seen,autopilot,atob,463,3,-170,-118,timeout,194.3,387,0,0,,3,RL random Broken-down car (blocking lane),0,0,0,0

@@ -1,0 +1,10 @@
+0,7300000,seen,llm,random,311,1,118,-78,reached_B,142.0,3,0,0,,0,TwoWheeler (North-east block #3),1,0,0,0
+1,7300001,seen,llm,atob,150,2,24,2,timeout,89.9,20,0,0,,0,,1,0,0,0
+2,7300002,seen,llm,random,194,3,-74,122,reached_B,64.1,4,0,0,,0,,0,0,0,0
+3,7300003,seen,llm,atob,495,3,-202,-118,timeout,205.0,169,0,0,,0,Ambulance (East half #1),2,0,0,0
+4,7300004,seen,llm,random,213,3,26,2,timeout,111.2,109,0,0,,69,RL random Parked two-wheeler,1,0,0,0
+5,7300005,seen,llm,atob,150,2,24,2,timeout,89.9,38,0,0,,33,RL random Broken-down car (blocking lane),0,0,0,0
+6,7300006,seen,llm,atob,382,2,-122,-89,timeout,167.2,148,0,0,,0,,3,0,0,0
+7,7300007,seen,llm,random,302,3,62,118,reached_B,134.7,4,0,0,,0,,1,0,0,0
+8,7300008,seen,llm,atob,473,2,-180,-118,timeout,197.6,437,0,0,,0,RL random Parked car,0,0,0,0
+9,7300009,seen,llm,random,257,3,24,-2,timeout,125.8,197,0,0,,102,Shopper (crossing),0,0,0,0

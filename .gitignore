@@ -9,6 +9,8 @@
 [Ll]ogs/
 MemoryCaptures/
 
+.env/
+
 ############################
 # User-specific settings   #
 ############################
@@ -81,3 +83,40 @@ il2cppOutput/
 #! Packages/
 #! ProjectSettings/
 #! *.meta
+############################
+# Local secrets             #
+############################
+DetectionServer/.env
+TestTownPreviews/
+
+############################
+# Too big for GitHub, or    #
+# easy to make again        #
+############################
+# Python environments (packages: RL/requirements.txt)
+.venv*/
+venv*/
+__pycache__/
+*.pyc
+
+# Videos and hand-in packages (shared through Drive instead)
+videos/
+deliverables/
+
+# Detection server: models that can be downloaded, run logs
+DetectionServer/models/*.pt
+!DetectionServer/models/bestv5.pt
+DetectionServer/runs/
+DetectionServer/plan_log.jsonl
+
+# Raw data of test drives
+results/validation/
+results/*_sa/
+results/*_ss/
+results/*_na/
+results/*_ns/
+results/*_auto/
+results/*_sys/
+results/sd_?/
+results/**/*.log
+results/**/*.jpg

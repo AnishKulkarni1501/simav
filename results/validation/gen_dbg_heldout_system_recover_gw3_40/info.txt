@@ -1,0 +1,1 @@
+run gen_dbg step 6800003 set heldout mode system seed 7000000 players 4 per_player 10

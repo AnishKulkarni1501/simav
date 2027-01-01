@@ -1,0 +1,350 @@
+Heuristic drive check in Assets/Scenes/TestTown.unity; route: Road route 1317 m via 8 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0       1317           0  Manual controls
+  2.5   -91.7  -118.0   11.6  yes           2.0       1313           0  Following road route | route 1313 m left, lane err +0.0 m
+  4.5   -83.2  -118.1   13.4  yes           1.9       1305           0  Pothole in lane in 13 m | route 1305 m left, lane err +0.1 m | offset +0.8 m
+  -- traffic moving 49
+  6.5   -76.8  -118.5   11.5  yes           1.5       1299           0  Pothole in lane in 7 m | route 1299 m left, lane err +0.5 m | offset +0.8 m
+  8.5   -70.5  -118.6   11.3  yes           1.4       1293           0  Pothole in lane in 1 m | route 1293 m left, lane err +0.5 m | pass -3.9 round Broken-down car (blocking lane)
+ 10.5   -64.2  -118.1   11.1  yes           1.8       1287           0  Following Car at 19.6 m [Broken-down car (blocking lane)] | route 1287 m left, lane err +0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 12.5   -58.2  -117.9   10.6  yes           2.1       1281           0  Following Car at 13.6 m [Broken-down car (blocking lane)] | route 1281 m left, lane err -0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 14.5   -53.0  -117.2   12.2  yes           2.7       1275           0  Following road route | route 1275 m left, lane err -0.8 m | offset -2.4 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 16.5   -44.3  -115.3   18.6  yes           4.7       1267           0  Approaching uncontrolled junction | route 1267 m left, lane err -2.7 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 18.5   -33.4  -114.2   20.4  yes           5.8       1255           0  Approaching uncontrolled junction | route 1255 m left, lane err -3.9 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 20.5   -23.7  -114.4   10.8  yes           5.6       1245           0  Yielding at uncontrolled junction (12 m) | route 1245 m left, lane err -3.6 m | offset -1.8 m
+ 22.5   -19.6  -115.3    3.3  yes           4.7       1241           0  Yielding at uncontrolled junction (8 m) | route 1241 m left, lane err -2.8 m
+ 24.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 26.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 28.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 30.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 32.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 34.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+  -- traffic moving 42
+ 36.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 38.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 40.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 42.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 44.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 46.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 48.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 50.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 52.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 54.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 56.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 58.5   -17.9  -115.8    0.0  yes           4.2       1239           0  Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -2.2 m
+ 60.5   -16.2  -116.4    8.4  yes           3.6       1239           0  Approaching uncontrolled junction | route 1239 m left, lane err -1.6 m
+ 62.5   -11.1  -117.5    9.6  yes           2.5       1233           0  Approaching uncontrolled junction | route 1233 m left, lane err -0.5 m
+ 64.5    -6.4  -116.7    0.1  yes           5.6       1229           0  Stopped behind TwoWheeler at 0.8 m [TwoWheeler (Outer ring anticlockwise #7)] | route 1229 m left, lane err -1.0 m
+  -- traffic moving 39
+ 66.5    -4.7  -115.4    8.4  yes           7.8       1225           0  Following road route | route 1225 m left, lane err -1.1 m
+ 68.5    -1.7  -109.3   16.5  yes           1.9       1219           0  Following road route | route 1219 m left, lane err +0.3 m
+ 70.5    -1.2   -98.9   20.2  yes           1.2       1207           0  Following road route | route 1207 m left, lane err +0.8 m
+ 72.5    -1.7   -87.4   21.1  yes           1.7       1197           0  Following road route | route 1197 m left, lane err +0.3 m
+ 74.5    -1.9   -75.9   21.2  yes           1.9       1185           0  Following road route | route 1185 m left, lane err +0.0 m
+ 76.5    -2.0   -64.4   20.2  yes           2.0       1173           0  Following road route | route 1173 m left, lane err +0.0 m
+ 78.5    -2.0   -60.5    0.6  yes           2.0       1169           0  Stopped behind Pedestrian at 2.9 m [Jaywalker] | route 1169 m left, lane err +0.0 m
+ 80.5    -2.0   -60.3    0.2  yes           2.0       1169           0  Stopped behind Pedestrian at 2.6 m [Jaywalker] | route 1169 m left, lane err +0.0 m | offset -1.2 m (passing) | pass -3.9 round Jaywalker
+ 82.5    -2.1   -61.9    6.1  yes           2.1       1169           0  Backing up to get round an obstacle
+ 84.5    -1.5   -65.3    6.1  yes           1.5       1169           0  Backing up to get round an obstacle
+ 86.5    -1.0   -66.7    3.0  yes           1.0       1169           0  Following road route | route 1169 m left, lane err +1.0 m | offset -0.9 m
+ 88.5    -2.3   -62.3   13.3  yes           2.2       1169           0  Following road route | route 1169 m left, lane err -0.3 m
+ 90.5    -2.7   -53.1   18.2  yes           2.7       1161           0  Following road route | route 1161 m left, lane err -0.8 m
+ 92.5    -2.3   -43.0   17.3  yes           2.3       1151           0  Waiting at amber light (32 m) | route 1151 m left, lane err -0.3 m
+ 94.5    -2.0   -34.8   11.7  yes           2.0       1143           0  Waiting at red light (24 m) | route 1143 m left, lane err -0.1 m
+  -- traffic moving 36
+     stuck 42s Car (Middle eastbound #7): Normal v=0 lat=+0.0 leader=Table(Static) gap=2.1 at=(-60,6)
+     stuck 20s Car (Middle westbound #7): Normal passing v=0 lat=+0.8 leader=Hand cart(Static) gap=1.7 at=(-58,-5)
+     stuck 88s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 28s Bus (Middle eastbound #8): Normal v=0 lat=+1.4 leader=Car (South-west block #1)(Car) gap=1.8 junction-stop=11.2 at=(-25,5)
+     stuck 26s AutoRickshaw (Middle eastbound #6): Normal v=0 lat=+0.0 leader=Car (Middle eastbound #7)(Car) gap=1.9 at=(-66,6)
+     stuck 46s Car (South-west block #1): Normal v=0 lat=+0.0 leader=Car (North-east block #4)(Car) gap=43.2 junction-stop=2.0 at=(-15,2)
+     stuck 28s Car (Middle westbound #1): Normal v=0 lat=+0.0 junction-stop=2.1 at=(-104,-6)
+     stuck 34s AutoRickshaw (East half #5): SuddenStop v=0 lat=-0.1 leader=Jaywalker(Pedestrian) gap=41.7 junction-stop=1.9 at=(-2,-15)
+ 96.5    -2.0   -33.4    0.4  yes           2.0       1143           0  Waiting at red light (24 m) | route 1143 m left, lane err +0.0 m
+ 98.5    -2.0   -33.3    0.1  yes           2.0       1141           0  Waiting at red light (22 m) | route 1141 m left, lane err +0.0 m
+100.5    -2.0   -31.2    5.9  yes           2.0       1139           0  Waiting at red light (20 m) | route 1139 m left, lane err +0.0 m
+102.5    -2.0   -29.2    2.1  yes           2.0       1137           0  Waiting at red light (18 m) | route 1137 m left, lane err +0.0 m
+104.5    -2.0   -28.6    0.6  yes           2.0       1137           0  Waiting at red light (18 m) | route 1137 m left, lane err +0.0 m
+106.5    -2.0   -28.4    0.1  yes           2.0       1137           0  Waiting at red light (18 m) | route 1137 m left, lane err +0.0 m
+108.5    -2.0   -28.4    0.1  yes           2.0       1137           0  Waiting at red light (18 m) | route 1137 m left, lane err +0.0 m
+110.5    -2.0   -28.4    0.0  yes           2.0       1137           0  Waiting at red light (18 m) | route 1137 m left, lane err +0.0 m
+112.5    -2.0   -28.4    0.1  yes           2.0       1137           0  Waiting at red light (18 m) | route 1137 m left, lane err +0.0 m
+114.5    -2.0   -28.4    0.0  yes           2.0       1137           0  Stopped behind Car at 2.5 m [Car (East half #4)] | route 1137 m left, lane err +0.0 m
+116.5    -2.0   -28.4    0.1  yes           2.0       1137           0  Stopped behind Car at 2.6 m [Car (East half #4)] | route 1137 m left, lane err +0.0 m
+118.5    -2.0   -28.4    0.0  yes           2.0       1137           0  Stopped behind Pedestrian at 0.4 m [Jaywalker] | route 1137 m left, lane err +0.0 m
+120.5    -2.0   -28.1    3.5  yes           2.0       1137           0  Following Car at 13.5 m [Car (East half #4)] | route 1137 m left, lane err +0.0 m
+122.5    -2.0   -23.1   13.7  yes           2.0       1131           0  Following Car at 20.9 m [Car (East half #4)] | route 1131 m left, lane err +0.0 m
+124.5    -2.0   -13.9   18.8  yes           2.0       1123           0  Following road route | route 1123 m left, lane err +0.0 m
+  -- traffic moving 43
+126.5    -2.0    -2.9   20.3  yes           8.2       1111           0  Following road route | route 1111 m left, lane err +0.0 m
+128.5    -2.0     8.4   20.7  yes           3.8       1101           0  Following road route | route 1101 m left, lane err +0.0 m
+130.5    -2.0    19.9   20.6  yes           2.0       1089           0  Following road route | route 1089 m left, lane err +0.0 m
+132.5    -2.0    31.0   18.1  yes           2.0       1077           0  Following AutoRickshaw at 18.0 m [AutoRickshaw (East half #5)] | route 1077 m left, lane err +0.0 m
+134.5    -2.0    39.8   13.7  yes           2.0       1069           0  Following AutoRickshaw at 10.0 m [AutoRickshaw (East half #5)] | route 1069 m left, lane err +0.0 m
+136.5    -2.0    47.3   13.3  yes           2.0       1061           0  Following AutoRickshaw at 8.9 m [AutoRickshaw (East half #5)] | route 1061 m left, lane err +0.0 m
+138.5    -2.0    54.6   13.9  yes           2.0       1055           0  Following AutoRickshaw at 9.7 m [AutoRickshaw (East half #5)] | route 1055 m left, lane err +0.0 m
+140.5    -2.0    63.2   17.0  yes           2.0       1045           0  Following AutoRickshaw at 13.6 m [AutoRickshaw (East half #5)] | route 1045 m left, lane err +0.0 m
+142.5    -2.0    73.2   17.9  yes           2.0       1035           0  Following AutoRickshaw at 15.3 m [AutoRickshaw (East half #5)] | route 1035 m left, lane err +0.0 m
+144.5    -2.0    81.0   10.4  yes           2.0       1027           0  Following AutoRickshaw at 7.9 m [AutoRickshaw (East half #5)] | route 1027 m left, lane err +0.0 m
+146.5    -2.0    84.7    3.4  yes           2.0       1025           0  Following AutoRickshaw at 4.1 m [AutoRickshaw (East half #5)] | route 1025 m left, lane err +0.0 m
+148.5    -2.0    87.1    6.3  yes           2.0       1021           0  Following AutoRickshaw at 6.3 m [AutoRickshaw (East half #5)] | route 1021 m left, lane err +0.0 m
+150.5    -2.0    91.8    9.3  yes           2.0       1017           0  Following AutoRickshaw at 7.3 m [AutoRickshaw (East half #5)] | route 1017 m left, lane err +0.0 m
+152.5    -2.0    95.0    1.5  yes           2.0       1013           0  Yielding at uncontrolled junction (14 m) | route 1013 m left, lane err +0.0 m
+154.5    -2.0    95.9    1.8  yes           2.0       1013           0  Yielding at uncontrolled junction (14 m) | route 1013 m left, lane err +0.0 m
+  -- traffic moving 43
+156.5    -2.0    96.7    0.0  yes           2.0       1011           0  Stopped behind AutoRickshaw at 1.3 m [AutoRickshaw (East half #5)] | route 1011 m left, lane err +0.0 m
+158.5    -2.0    97.3    4.3  yes           2.0       1011           0  Following AutoRickshaw at 7.2 m [AutoRickshaw (East half #5)] | route 1011 m left, lane err +0.0 m
+160.5    -2.0   102.0   11.5  yes           2.0       1007           0  Approaching uncontrolled junction | route 1007 m left, lane err +0.0 m
+162.5    -2.0   107.9    9.8  yes           2.0       1001           0  Approaching uncontrolled junction | route 1001 m left, lane err +0.0 m
+164.5    -3.0   113.2    9.7  yes           4.9        995           0  Following road route | route 995 m left, lane err -0.8 m
+166.5    -7.5   117.2   14.0  yes           4.8        989           0  Following road route | route 989 m left, lane err -0.9 m
+168.5   -14.4   118.6   14.3  yes           1.4        981           0  Following road route | route 981 m left, lane err +0.6 m
+170.5   -24.1   118.5   19.2  yes           1.5        971           0  Following road route | route 971 m left, lane err +0.5 m
+172.5   -32.5   118.5   11.5  yes           1.5        963           0  Pothole in lane in 9 m | route 963 m left, lane err +0.5 m | offset +0.8 m
+174.5   -38.9   118.7   11.4  yes           1.3        957           0  Pothole in lane in 3 m | route 957 m left, lane err +0.7 m | offset +0.8 m
+176.5   -45.8   118.7   15.4  yes           1.3        949           0  Following road route | route 949 m left, lane err +0.7 m
+178.5   -55.9   118.3   20.0  yes           1.7        939           0  Following road route | route 939 m left, lane err +0.3 m
+180.5   -66.8   118.1   16.6  yes           1.9        929           0  Speed breaker in 8 m | route 929 m left, lane err +0.0 m
+182.5   -72.9   118.0    7.8  yes           2.0        923           0  Following Animal at 24.3 m [Stray cow] | route 923 m left, lane err +0.0 m
+184.5   -77.3   118.0   10.0  yes           2.0        919           0  Following Pedestrian at 15.0 m [Jaywalker] | route 919 m left, lane err +0.0 m
+  -- traffic moving 41
+186.5   -83.9   118.0   11.1  yes           2.0        911           0  Following Pedestrian at 8.5 m [Jaywalker] | route 911 m left, lane err +0.0 m
+188.5   -89.8   118.0    9.7  yes           2.0        905           0  Following Animal at 7.4 m [Stray cow] | route 905 m left, lane err +0.0 m
+190.5   -93.2   118.0    3.2  yes           2.0        903           0  Following Animal at 4.0 m [Stray cow] | route 903 m left, lane err +0.0 m
+192.5   -94.3   118.0    1.0  yes           2.0        901           0  Stopped behind Animal at 2.9 m [Stray cow] | route 901 m left, lane err +0.0 m
+194.5   -94.5   118.0    0.2  yes           2.0        901           0  Stopped behind Animal at 2.7 m [Stray cow] | route 901 m left, lane err +0.0 m
+196.5   -94.6   118.0    0.0  yes           2.0        901           0  Stopped behind Animal at 2.6 m [Stray cow] | route 901 m left, lane err +0.0 m
+198.5   -94.7   118.0    0.0  yes           2.0        901           0  Stopped behind Animal at 2.5 m [Stray cow] | route 901 m left, lane err +0.0 m
+200.5   -94.7   118.0    0.0  yes           2.0        901           0  Stopped behind Pedestrian at 0.0 m [Jaywalker] | route 901 m left, lane err +0.0 m
+202.5   -94.7   118.0    0.0  yes           2.0        901           0  Stopped behind Animal at 2.5 m [Stray cow] | route 901 m left, lane err +0.0 m
+204.5   -94.9   118.0    0.0  yes           2.0        901           0  Stopped behind Pedestrian at 0.0 m [Jaywalker] | route 901 m left, lane err +0.0 m
+206.5   -94.9   118.0    0.0  yes           2.0        901           0  Stopped behind Pedestrian at 0.4 m [Jaywalker] | route 901 m left, lane err +0.0 m
+208.5   -95.3   118.0    4.1  yes           2.0        901           0  Approaching uncontrolled junction | route 901 m left, lane err +0.0 m
+210.5  -100.6   118.0   14.4  yes           2.0        895           0  Approaching uncontrolled junction | route 895 m left, lane err +0.0 m
+212.5  -109.8   118.0   17.9  yes           2.0        885           0  Following road route | route 885 m left, lane err +0.0 m
+214.5  -120.7   118.0   20.8  yes           9.1        875           0  Following road route | route 875 m left, lane err +0.0 m
+  -- traffic moving 38
+     stuck 22s Car (Middle eastbound #3): Normal passing v=0 lat=+1.3 leader=AutoRickshaw (Middle eastbound #5)(AutoRickshaw) gap=2.2 at=(24,5)
+     stuck 30s Ambulance (Middle eastbound #1): Normal v=0 lat=+0.0 leader=Table(Static) gap=1.7 at=(-60,6)
+     stuck 24s AutoRickshaw (Middle eastbound #5): Normal passing v=0 lat=+1.5 leader=Closed lane(Static) gap=1.8 at=(30,5)
+216.5  -132.2   118.0   20.8  yes           2.0        863           0  Following road route | route 863 m left, lane err +0.0 m
+218.5  -143.8   118.0   21.1  yes           2.0        851           0  Following road route | route 851 m left, lane err +0.0 m
+220.5  -155.4   118.0   21.2  yes           2.0        841           0  Following road route | route 841 m left, lane err +0.0 m
+222.5  -167.0   118.0   20.8  yes           2.0        829           0  Following road route | route 829 m left, lane err +0.0 m
+224.5  -178.7   118.0   21.4  yes           2.0        817           0  Following road route | route 817 m left, lane err +0.0 m
+226.5  -190.3   118.0   21.2  yes           2.0        805           0  Following road route | route 805 m left, lane err +0.0 m
+228.5  -201.9   118.0   20.6  yes           2.0        793           0  Approaching uncontrolled junction | route 793 m left, lane err +0.0 m
+230.5  -212.8   118.0   19.1  yes           2.0        783           0  Approaching uncontrolled junction | route 783 m left, lane err +0.0 m
+232.5  -222.4   118.0   12.3  yes           2.0        773           0  Approaching uncontrolled junction | route 773 m left, lane err +0.0 m
+234.5  -228.1   118.0    9.8  yes           2.0        767           0  Approaching uncontrolled junction | route 767 m left, lane err +0.0 m
+236.5  -233.5   117.7    9.5  yes           2.2        761           0  Residential: 20 km/h | route 761 m left, lane err -0.3 m
+238.5  -237.4   114.1   12.1  yes           3.0        756           0  Residential: 20 km/h | route 756 m left, lane err -0.6 m
+240.5  -239.1   107.4   10.5  yes           0.9        748           0  Following Car at 24.9 m [Parked car] | route 748 m left, lane err +1.0 m
+242.5  -238.8    99.4   16.9  yes           1.2        740           0  Residential: 20 km/h | route 740 m left, lane err +0.8 m
+244.5  -238.3    89.6   17.8  yes           1.7        732           0  Residential: 20 km/h | route 732 m left, lane err +0.2 m | pass +1.8 via oncoming round Parked car
+  -- traffic moving 46
+246.5  -238.1    79.9   16.9  yes           1.9        722           0  Following Car at 19.4 m [Parked car] | route 722 m left, lane err +0.1 m | pass +1.8 via oncoming round Parked car
+248.5  -238.3    71.6   11.7  yes           1.8        712           0  Residential: 20 km/h | route 712 m left, lane err +0.2 m | offset +1.2 m (passing) | pass +1.8 via oncoming round Parked car
+250.5  -239.4    63.4   16.6  yes           0.6        704           0  Residential: 20 km/h | route 704 m left, lane err +1.3 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+252.5  -239.9    54.5   13.5  yes           0.1        696           0  Speed breaker in 7 m | route 696 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+254.5  -239.8    49.1    7.8  yes           0.2        690           0  Speed breaker in 1 m | route 690 m left, lane err +1.8 m | offset +0.3 m
+256.5  -239.1    44.1   12.9  yes           0.8        686           0  Residential: 20 km/h | route 686 m left, lane err +1.1 m
+258.5  -238.4    36.8   10.8  yes           1.6        678           0  Following Animal at 8.3 m [Stray dog] | route 678 m left, lane err +0.4 m | no pass: +1.8 gap 11
+260.5  -238.2    30.3   14.1  yes           1.8        672           0  Following Car at 16.4 m [Parked car] | route 672 m left, lane err +0.1 m | pass +1.8 via oncoming round Parked car
+262.5  -238.5    23.5   11.0  yes           1.6        664           0  Residential: 20 km/h | route 664 m left, lane err +0.4 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+264.5  -239.5    15.7   14.7  yes           0.5        658           0  Residential: 20 km/h | route 658 m left, lane err +1.5 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+266.5  -239.8     9.4    7.1  yes           0.2        650           0  Following Car at 5.8 m [Car reversing out of driveway] | route 650 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+268.5  -239.8     7.1    2.4  yes           0.2        648           0  Following Car at 3.5 m [Car reversing out of driveway] | route 648 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+270.5  -239.8     4.4   10.1  yes           0.2        646           0  Residential: 20 km/h | route 646 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+272.5  -239.5    -3.3   16.2  yes           0.5        638           0  Residential: 20 km/h | route 638 m left, lane err +1.5 m | offset +0.9 m (passing) | pass +1.8 via oncoming round Parked car
+274.5  -239.1   -12.4   16.0  yes           0.8        628           0  Following Car at 16.1 m [Parked car] | route 628 m left, lane err +1.1 m | offset +0.9 m | pass +1.8 via oncoming round Parked car
+  -- traffic moving 36
+276.5  -239.3   -19.7   13.1  yes           0.7        622           0  Residential: 20 km/h | route 622 m left, lane err +1.2 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+278.5  -239.8   -28.2   16.3  yes           0.2        614           0  Following Car at 19.9 m [Parked car] | route 614 m left, lane err +1.7 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+280.5  -239.9   -37.2   15.4  yes           0.1        604           0  Following AutoRickshaw at 16.0 m [AutoRickshaw (Residential #3)] | route 604 m left, lane err +1.9 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+282.5  -239.6   -43.5    7.8  yes           0.4        598           0  Following Animal at 20.3 m [Stray dog] | route 598 m left, lane err +1.6 m | no pass: +1.8 gap 10
+284.5  -239.0   -47.9    9.4  yes           1.0        594           0  Following Car at 18.2 m [Parked car] | route 594 m left, lane err +1.0 m | no pass: +1.8 gap 16
+286.5  -238.3   -54.6   13.2  yes           1.7        586           0  Following Car at 11.5 m [Parked car] | route 586 m left, lane err +0.3 m | no pass: +1.8 oncoming
+288.5  -238.1   -60.4    7.0  yes           1.9        580           0  Following Car at 5.7 m [Parked car] | route 580 m left, lane err +0.0 m | no pass: +1.8 oncoming
+290.5  -238.0   -62.6    2.1  yes           2.0        578           0  Following Car at 3.5 m [Parked car] | route 578 m left, lane err +0.0 m | no pass: +1.8 gap 5
+292.5  -238.0   -63.3    0.7  yes           2.0        578           0  Stopped behind Car at 2.8 m [Parked car] | route 578 m left, lane err +0.0 m | no pass: +1.8 gap 0
+294.5  -238.0   -63.5    0.1  yes           2.0        578           0  Stopped behind Car at 2.6 m [Parked car] | route 578 m left, lane err +0.0 m | no pass: +1.8 oncoming
+296.5  -238.0   -63.5    0.1  yes           2.0        578           0  Stopped behind Car at 2.5 m [Parked car] | route 578 m left, lane err +0.0 m | no pass: +1.8 oncoming
+298.5  -238.0   -63.5    0.0  yes           2.0        578           0  Stopped behind Car at 2.5 m [Parked car] | route 578 m left, lane err +0.0 m | no pass: +1.8 oncoming
+300.5  -238.0   -63.5    0.0  yes           2.0        578           0  Stopped behind Animal at 0.3 m [Stray dog] | route 578 m left, lane err +0.0 m | no pass: +1.8 gap 0
+302.5  -238.0   -63.6    0.0  yes           2.0        578           0  Stopped behind Car at 2.5 m [Parked car] | route 578 m left, lane err +0.0 m | no pass: +1.8 oncoming
+304.5  -238.0   -63.6    0.0  yes           2.0        578           0  Stopped behind Car at 2.5 m [Parked car] | route 578 m left, lane err +0.0 m | no pass: +1.8 oncoming
+  -- traffic moving 40
+306.5  -238.0   -63.6    0.1  yes           2.0        578           0  Stopped behind Car at 2.5 m [Parked car] | route 578 m left, lane err +0.0 m | no pass: +1.8 oncoming
+308.5  -238.0   -63.6    0.0  yes           2.0        578           0  Stopped behind Animal at 0.3 m [Stray dog] | route 578 m left, lane err +0.0 m | no pass: +0.6 gap 3
+310.5  -238.0   -63.6    0.0  yes           2.0        578           0  Stopped behind Car at 2.5 m [Parked car] | route 578 m left, lane err +0.0 m | pass +1.8 via oncoming round Parked car
+312.5  -238.2   -64.0    3.8  yes           1.9        578           0  Following Car at 19.7 m [Parked car] | route 578 m left, lane err +0.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+314.5  -238.6   -65.5    0.0  yes           1.4        576           0  Stopped behind Car at 0.0 m [Parked car] | route 576 m left, lane err +0.6 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+316.5  -238.3   -63.9    6.0  yes           1.6        576           0  Backing up to get round an obstacle
+318.5  -237.2   -60.8    6.0  yes           2.8        576           0  Backing up to get round an obstacle
+320.5  -236.2   -59.3    2.0  yes           3.8        576           0  Edging out round an obstacle | route 576 m left, lane err -1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+322.5  -236.7   -60.0    0.0  yes           3.3        576           0  Stopped behind Animal at 0.0 m [Stray dog] | route 576 m left, lane err -1.3 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+324.5  -236.8   -60.1    2.6  yes           3.2        576           0  Residential: 20 km/h | route 576 m left, lane err -1.2 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+326.5  -238.8   -64.2   13.2  yes           1.4        576           0  Residential: 20 km/h | route 576 m left, lane err +0.7 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+328.5  -239.9   -72.2   13.5  yes           0.1        570           0  Following Car at 11.3 m [Parked car] | route 570 m left, lane err +1.9 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+330.5  -239.6   -81.0   18.0  yes           0.4        560           0  Residential: 20 km/h | route 560 m left, lane err +1.6 m
+332.5  -238.5   -91.3   18.7  yes           1.4        550           0  Residential: 20 km/h | route 550 m left, lane err +0.5 m
+334.5  -238.0  -101.9   18.7  yes           1.9        540           0  Residential: 20 km/h | route 540 m left, lane err +0.0 m
+  -- traffic moving 35
+     stuck 20s TwoWheeler (East half #8): Normal v=0 lat=+0.0 leader=AutoRickshaw (East half #5)(AutoRickshaw) gap=1.0 junction-stop=5.4 at=(-2,-19)
+     stuck 22s AutoRickshaw (East half #5): Normal v=0 lat=+0.0 junction-stop=1.9 at=(-2,-15)
+     stuck 22s Car (Residential #2): Normal passing v=0 lat=+0.8 leader=Parked car(Car) gap=1.9 at=(-241,-58)
+     stuck 20s AutoRickshaw (Middle westbound #6): Normal passing v=0 lat=+0.4 leader=Hand cart(Static) gap=1.9 at=(-59,-6)
+336.5  -238.0  -108.3    9.8  yes           2.0        534           0  Residential: 20 km/h | route 534 m left, lane err +0.0 m
+338.5  -237.8  -113.7    9.5  yes           2.2        528           0  Residential: 20 km/h | route 528 m left, lane err -0.3 m
+340.5  -233.9  -117.6   13.0  yes           2.8        520           0  Residential: 20 km/h | route 520 m left, lane err -0.4 m
+342.5  -225.0  -119.2   19.0  yes           0.8        512           0  Following road route | route 512 m left, lane err +1.2 m
+344.5  -214.0  -118.6   20.6  yes           1.4        500           0  Following road route | route 500 m left, lane err +0.6 m
+346.5  -202.5  -118.1   20.7  yes           1.9        488           0  Following road route | route 488 m left, lane err +0.1 m
+348.5  -190.9  -118.0   21.1  yes           2.0        478           0  Following road route | route 478 m left, lane err +0.0 m
+350.5  -179.2  -118.0   20.8  yes           2.0        466           0  Following road route | route 466 m left, lane err +0.0 m
+352.5  -167.6  -118.0   21.1  yes           2.0        454           0  Approaching uncontrolled junction | route 454 m left, lane err +0.0 m
+354.5  -156.1  -118.0   20.8  yes           2.0        442           0  Approaching uncontrolled junction | route 442 m left, lane err +0.0 m
+356.5  -144.6  -118.0   19.8  yes           2.0        432           0  Approaching uncontrolled junction | route 432 m left, lane err +0.0 m
+358.5  -138.9  -118.0    7.1  yes           2.0        426           0  Yielding at uncontrolled junction (10 m) | route 426 m left, lane err +0.0 m
+360.5  -136.8  -118.0    3.5  yes           2.0        424           0  Yielding at uncontrolled junction (8 m) | route 424 m left, lane err +0.0 m
+362.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+364.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+  -- traffic moving 45
+366.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+368.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+370.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+372.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+374.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+376.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+378.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+380.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+382.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+384.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+386.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+388.5  -136.6  -118.0    0.0  yes           2.0        422           0  Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+390.5  -135.4  -118.0    6.9  yes           2.0        422           0  Approaching uncontrolled junction | route 422 m left, lane err +0.0 m
+392.5  -130.4  -117.9    9.7  yes           2.1        416           0  Following road route | route 416 m left, lane err -0.1 m
+394.5  -125.4  -116.1    9.7  yes           6.7        410           0  Following road route | route 410 m left, lane err -1.1 m
+  -- traffic moving 30
+396.5  -121.9  -110.0   16.4  yes           2.3        404           0  Following road route | route 404 m left, lane err +0.1 m
+398.5  -121.1   -99.7   20.5  yes           1.1        392           0  Following road route | route 392 m left, lane err +0.8 m
+400.5  -121.6   -88.3   21.0  yes           1.6        382           0  Following road route | route 382 m left, lane err +0.3 m
+402.5  -121.9   -76.7   20.8  yes           1.9        370           0  Following road route | route 370 m left, lane err +0.0 m
+404.5  -122.0   -65.3   19.9  yes           2.0        358           0  Following road route | route 358 m left, lane err +0.0 m
+406.5  -122.0   -54.3   19.7  yes           2.0        348           0  Following road route | route 348 m left, lane err +0.0 m
+408.5  -122.0   -43.1   20.0  yes           2.0        336           0  Approaching uncontrolled junction | route 336 m left, lane err +0.0 m
+410.5  -122.0   -32.1   18.7  yes           2.0        326           0  Following AutoRickshaw at 25.0 m [AutoRickshaw (West half #2)] | route 326 m left, lane err +0.0 m
+412.5  -122.0   -22.6   15.6  yes           2.0        316           0  Following AutoRickshaw at 15.4 m [AutoRickshaw (West half #2)] | route 316 m left, lane err +0.0 m
+414.5  -122.0   -14.5   14.0  yes           2.0        308           0  Approaching uncontrolled junction | route 308 m left, lane err +0.0 m
+416.5  -121.7    -8.6    9.7  yes           2.8        302           0  Following road route | route 302 m left, lane err +0.3 m
+418.5  -119.9    -3.5    9.6  yes           7.4        296           0  Following road route | route 296 m left, lane err +0.7 m
+420.5  -115.3     0.6   13.7  yes           6.5        290           0  Following road route | route 290 m left, lane err +0.7 m
+422.5  -107.7     2.4   12.0  yes           2.4        282           0  Following AutoRickshaw at 9.3 m [AutoRickshaw (Middle eastbound #6)] | route 282 m left, lane err -0.4 m
+424.5   -99.4     2.5   17.3  yes           2.5        272           0  Following Car at 21.6 m [Car (Middle eastbound #3)] | route 272 m left, lane err -0.5 m
+  -- traffic moving 42
+426.5   -92.6     2.2   11.2  yes           2.2        266           0  Following Car at 20.7 m [Car (Middle eastbound #3)] | route 266 m left, lane err -0.3 m
+428.5   -86.4     2.1   10.8  yes           2.1        260           0  Following Car at 15.3 m [Car (Middle eastbound #3)] | route 260 m left, lane err -0.1 m
+430.5   -80.7     2.0    9.5  yes           2.0        254           0  Following Car at 9.6 m [Car (Middle eastbound #3)] | route 254 m left, lane err +0.0 m | no pass: -3.9 gap 6
+432.5   -76.4     2.0    5.4  yes           2.0        250           0  Following Car at 5.3 m [Car (Middle eastbound #3)] | route 250 m left, lane err +0.0 m | no pass: -3.9 gap 4
+434.5   -74.4     2.0    1.9  yes           2.0        248           0  Following Car at 3.3 m [Car (Middle eastbound #3)] | route 248 m left, lane err +0.0 m | no pass: -3.9 gap 3
+436.5   -73.8     2.0    0.6  yes           2.0        248           0  Stopped behind Car at 2.7 m [Car (Middle eastbound #3)] | route 248 m left, lane err +0.0 m | no pass: -3.9 gap 3
+438.5   -73.7     2.0    0.1  yes           2.0        248           0  Stopped behind Car at 2.6 m [Car (Middle eastbound #3)] | route 248 m left, lane err +0.0 m | no pass: -3.9 gap 3
+440.5   -73.6     2.0    0.0  yes           2.0        248           0  Stopped behind Car at 2.6 m [Car (Middle eastbound #3)] | route 248 m left, lane err +0.0 m | no pass: -3.9 gap 3
+442.5   -73.6     2.0    0.0  yes           2.0        248           0  Stopped behind Car at 2.5 m [Car (Middle eastbound #3)] | route 248 m left, lane err +0.0 m | no pass: -3.9 gap 3
+444.5   -72.6     2.0    2.2  yes           2.0        246           0  Following Pedestrian at 3.7 m [Shopper (crossing)] | route 246 m left, lane err +0.0 m | no pass: -3.9 gap 2
+446.5   -71.8     2.0    0.6  yes           2.0        246           0  Stopped behind Pedestrian at 2.8 m [Shopper (crossing)] | route 246 m left, lane err +0.0 m | no pass: -3.9 gap 1
+448.5   -71.6     2.0    0.1  yes           2.0        246           0  Stopped behind Pedestrian at 2.5 m [Shopper (crossing)] | route 246 m left, lane err +0.0 m | no pass: -3.9 gap 1
+450.5   -71.5     2.0    0.1  yes           2.0        246           0  Stopped behind Pedestrian at 2.3 m [Shopper (crossing)] | route 246 m left, lane err +0.0 m | no pass: -3.9 gap 0
+452.5   -71.4     2.0    0.5  yes           2.0        244           0  Stopped behind Pedestrian at 3.7 m [Shopper (crossing)] | route 244 m left, lane err +0.0 m | no pass: -3.9 gap 0
+454.5   -71.2     2.0    0.0  yes           2.0        244           0  Stopped behind Pedestrian at 1.8 m [Shopper (crossing)] | route 244 m left, lane err +0.0 m | no pass: -3.9 gap 0
+  -- traffic moving 37
+     stuck 28s Car (Middle eastbound #7): Normal v=0 lat=+0.0 leader=Table(Static) gap=2.1 at=(-60,6)
+     stuck 26s Car (Middle eastbound #3): Normal v=0 lat=+0.3 leader=Shopper (crossing)(Pedestrian) gap=0.0 at=(-67,6)
+     stuck 94s Car (Middle westbound #4): Normal v=0 lat=+0.0 leader=Parked two-wheeler(Static) gap=2.0 at=(-85,-6)
+     stuck 48s Car (East half #4): Normal v=0 lat=+0.0 leader=Car (South-west block #1)(Car) gap=10.8 junction-stop=2.2 at=(-2,-16)
+     stuck 24s Car (East half #7): Normal v=0 lat=+0.0 leader=Car (East half #3)(Car) gap=2.5 at=(122,30)
+     stuck 22s Car (East half #6): Normal v=0 lat=+0.0 leader=Car (East half #7)(Car) gap=1.8 at=(122,36)
+     stuck 28s Car (East half #3): Normal v=2 lat=+0.0 leader=TwoWheeler (East half #8)(TwoWheeler) gap=3.0 at=(122,23)
+     stuck 32s Car (Middle eastbound #4): Normal v=0 lat=+0.0 leader=Bus (Outer ring clockwise #8)(Bus) gap=13.2 junction-stop=2.0 at=(-104,114)
+456.5   -71.1     2.0    0.0  yes           2.0        244           0  Stopped behind Pedestrian at 1.6 m [Shopper (crossing)] | route 244 m left, lane err +0.0 m | no pass: -3.9 gap 0
+458.5   -71.0     2.0    0.0  yes           2.0        244           0  Stopped behind Pedestrian at 1.6 m [Shopper (crossing)] | route 244 m left, lane err +0.0 m | no pass: -3.9 gap 0
+460.5   -71.0     2.0    0.0  yes           2.0        244           0  Stopped behind Pedestrian at 1.5 m [Shopper (crossing)] | route 244 m left, lane err +0.0 m | no pass: -3.9 gap 0
+462.5   -71.0     2.0    0.0  yes           2.0        244           0  Stopped behind Pedestrian at 1.3 m [Shopper (crossing)] | route 244 m left, lane err +0.0 m | no pass: -3.9 gap 0
+464.5   -70.0     2.0    6.4  yes           2.0        244           0  Following Animal at 17.2 m [Stray cow] | route 244 m left, lane err +0.0 m | no pass: -3.9 gap 0
+466.5   -64.9     2.0   10.1  yes           2.0        238           0  Following Animal at 12.1 m [Stray cow] | route 238 m left, lane err +0.0 m | no pass: -3.9 gap 1
+468.5   -59.9     2.0    4.0  yes           2.0        234           0  Following Animal at 7.1 m [Stray cow] | route 234 m left, lane err +0.0 m | offset -0.3 m | no pass: -3.9 gap 0
+470.5   -57.8     2.4    0.1  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -2.7 m | no pass: -3.9 gap 0
+472.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+474.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+476.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+478.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+480.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+482.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+484.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+  -- traffic moving 37
+486.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+488.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+490.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+492.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+494.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+496.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -4.7 m | no pass: -3.9 gap 0
+498.5   -57.8     2.4    0.0  yes           2.4        232           0  Stopped behind Static at 0.7 m [Table] | route 232 m left, lane err -0.5 m | offset -3.3 m
+500.5   -57.0     2.6    5.6  yes           2.5        230           0  Following Static at 14.5 m [Hand cart] | route 230 m left, lane err -0.6 m | offset -0.9 m
+502.5   -53.9     2.7    4.1  yes           2.7        228           0  Market: 12 km/h | route 228 m left, lane err -0.8 m
+504.5   -49.1     2.6   11.1  yes           2.6        222           0  Waiting at red light (38 m) | route 222 m left, lane err -0.6 m
+506.5   -42.8     2.2   11.4  yes           2.2        216           0  Waiting at red light (32 m) | route 216 m left, lane err -0.3 m
+508.5   -36.5     2.0   11.2  yes           2.0        210           0  Waiting at red light (26 m) | route 210 m left, lane err -0.1 m
+510.5   -30.4     2.0   10.8  yes           2.0        204           0  Waiting at red light (20 m) | route 204 m left, lane err +0.0 m
+512.5   -24.6     2.0    9.7  yes           2.0        198           0  Waiting at red light (14 m) | route 198 m left, lane err +0.0 m
+514.5   -19.9     2.0    7.1  yes           2.0        194           0  Waiting at green light (10 m) | route 194 m left, lane err +0.0 m
+  -- traffic moving 35
+516.5   -17.7     2.0    3.5  yes           2.0        192           0  Waiting at green light (8 m) | route 192 m left, lane err +0.0 m
+518.5   -17.4     2.0    0.0  yes           2.0        190           0  Waiting at green light (6 m) | route 190 m left, lane err +0.0 m
+520.5   -17.4     2.0    0.0  yes           2.0        190           0  Waiting at green light (6 m) | route 190 m left, lane err +0.0 m
+522.5   -17.4     2.0    0.0  yes           2.0        190           0  Waiting at green light (6 m) | route 190 m left, lane err +0.0 m
+524.5   -16.7     2.0    5.6  yes           2.0        190           0  Following road route | route 190 m left, lane err +0.0 m
+526.5   -10.7     2.0   15.7  yes           2.0        184           0  Following road route | route 184 m left, lane err +0.0 m
+528.5    -0.5     2.0   20.3  yes           9.1        174           0  Following road route | route 174 m left, lane err +0.0 m
+530.5    10.9     2.0   20.8  yes           2.1        162           0  Following road route | route 162 m left, lane err +0.0 m
+532.5    21.7     2.0   16.9  yes           2.0        152           0  Road works: 18 km/h | route 152 m left, lane err +0.0 m
+534.5    31.3     2.0   17.3  yes           2.0        142           0  Road works: 18 km/h | route 142 m left, lane err +0.0 m
+536.5    40.9     2.0   17.3  yes           2.0        132           0  Road works: 18 km/h | route 132 m left, lane err +0.0 m
+538.5    50.5     2.0   17.3  yes           2.0        124           0  Road works: 18 km/h | route 124 m left, lane err +0.0 m
+540.5    60.1     2.0   17.3  yes           2.0        114           0  Road works: 18 km/h | route 114 m left, lane err +0.0 m
+542.5    69.7     2.0   17.3  yes           2.0        104           0  Road works: 18 km/h | route 104 m left, lane err +0.0 m
+544.5    79.3     2.0   17.3  yes           2.0         94           0  Road works: 18 km/h | route 94 m left, lane err +0.0 m
+  -- traffic moving 41
+546.5    88.9     2.0   17.3  yes           2.0         84           0  Road works: 18 km/h | route 84 m left, lane err +0.0 m
+548.5    97.4     2.0   10.3  yes           2.0         76           0  Yielding at broken signal (12 m) | route 76 m left, lane err +0.0 m
+550.5   101.2     2.0    3.8  yes           2.0         72           0  Approaching broken signal | route 72 m left, lane err +0.0 m
+552.5   105.8     2.0    9.9  yes           2.0         68           0  Approaching broken signal | route 68 m left, lane err +0.0 m
+554.5   111.3     2.3    9.7  yes           3.0         62           0  Following road route | route 62 m left, lane err -0.4 m
+556.5   115.9     5.2   11.2  yes           7.4         56           0  Following road route | route 56 m left, lane err -1.1 m
+558.5   118.6    12.8   18.0  yes           1.4         48           0  Following road route | route 48 m left, lane err +0.6 m
+560.5   118.7    23.7   20.6  yes           1.3         36           0  Following road route | route 36 m left, lane err +0.6 m
+562.5   118.2    35.2   20.8  yes           1.8         26           0  Following road route | route 26 m left, lane err +0.2 m
+564.5   118.0    46.9   21.1  yes           2.0         14           0  Following road route | route 14 m left, lane err +0.0 m
+566.5   118.0    55.9    6.6  yes           2.0         -1           0  Destination reached
+RESULT: reached B in 567 s with 0 collision(s).
+Scenario director staged 18 event(s):
+  16s Bike overtaking from the left: TwoWheeler (West half #5)
+  100s Auto-rickshaw sudden stop: AutoRickshaw (East half #5)
+  131s Cut-in: AutoRickshaw (East half #5)
+  142s Auto-rickshaw sudden stop: AutoRickshaw (East half #5)
+  150s Auto-rickshaw sudden stop: AutoRickshaw (East half #5)
+  174s Emergency vehicle approaching: Ambulance (East half #1)
+  180s Bike overtaking from the left: TwoWheeler (Wrong-way scooter #1)
+  186s Bus stopping anywhere: Bus (Outer ring clockwise #8)
+  213s Bike overtaking from the left: TwoWheeler (West half #7)
+  271s Emergency vehicle approaching: Ambulance (East half #1)
+  409s Auto-rickshaw sudden stop: AutoRickshaw (West half #2)
+  426s Bike overtaking from the left: TwoWheeler (West half #7)
+  468s Emergency vehicle approaching: Ambulance (Middle eastbound #1)
+  504s Bike overtaking from the left: TwoWheeler (West half #5)
+  513s Bike overtaking from the left: TwoWheeler (West half #4)
+  529s Bike overtaking from the left: TwoWheeler (West half #4)
+  539s Emergency vehicle approaching: Ambulance (Middle eastbound #1)
+  550s Emergency vehicle approaching: Ambulance (East half #1)
+Traffic agents: 56; stopped > 60 s: 9 AutoRickshaw (East half #2), TwoWheeler (Wrong-way scooter #1), Ambulance (East half #1), Car (Middle eastbound #7), AutoRickshaw (Middle eastbound #6), Car (Middle eastbound #4), Car (Middle westbound #4), Car (Middle eastbound #3), Car (Middle eastbound #2)
+Agent overlap samples: 3 (3 pairs) TwoWheeler (Wrong-way scooter #1) <> Car (Middle westbound #1); Car (Outer ring anticlockwise #6) <> Car (Middle westbound #4); Car (Middle westbound #7) <> TwoWheeler (Wrong-way scooter #1)

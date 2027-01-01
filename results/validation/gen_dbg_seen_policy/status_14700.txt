@@ -1,0 +1,29 @@
+7300001 | timeout | still 75 | gap 4.3 | lane 0.5 | final: RL policy (training) | offset -0.1 m, 0 km/h || first over 3.5 m out:  || 77s RL policy (training) | offset # m, # km/h
+7300002 | timeout | still 0 | gap Infinity | lane 0.3 | final: RL policy (training) | offset +0.6 m, 22 km/h || first over 3.5 m out:  || 66s RL policy (training) | offset # m, # km/h
+7300003 | timeout | still 114 | gap 0.4 | lane -0.2 | final: RL policy (training) | offset +2.7 m, 0 km/h || first over 3.5 m out:  || 159s RL policy (training) | offset # m, # km/h
+7300006 | timeout | still 10 | gap 0.0 | lane -0.3 | final: RL policy (training) | offset -4.3 m, 0 km/h || first over 3.5 m out:  || 157s RL policy (training) | offset # m, # km/h
+7300008 | timeout | still 154 | gap 0.9 | lane 1.0 | final: RL policy (training) | offset +1.3 m, 0 km/h || first over 3.5 m out:  || 159s RL policy (training) | offset # m, # km/h
+7300009 | timeout | still 61 | gap 0.0 | lane 0.6 | final: RL policy (training) | offset +2.1 m, 0 km/h || first over 3.5 m out:  || 85s RL policy (training) | offset # m, # km/h
+7300015 | timeout | still 136 | gap 0.2 | lane -0.2 | final: RL policy (training) | offset -4.3 m, 0 km/h || first over 3.5 m out:  || 169s RL policy (training) | offset # m, # km/h
+7300018 | timeout | still 180 | gap Infinity | lane 0.6 | final: RL policy (training) | offset +4.3 m, 0 km/h || first over 3.5 m out: 0s RL policy (training) | offset +0.7 m, 22 km/h || 184s RL policy (training) | offset # m, # km/h
+7300020 | timeout | still 68 | gap 0.0 | lane -1.3 | final: RL policy (training) | offset +0.7 m, 0 km/h || first over 3.5 m out:  || 72s RL policy (training) | offset # m, # km/h
+7300024 | timeout | still 76 | gap 0.2 | lane 0.8 | final: RL policy (training) | offset +2.1 m, 0 km/h || first over 3.5 m out:  || 109s RL policy (training) | offset # m, # km/h
+7300025 | timeout | still 12 | gap 3.1 | lane 0.3 | final: RL policy (training) | offset +0.0 m, 0 km/h || first over 3.5 m out:  || 126s RL policy (training) | offset # m, # km/h
+7300030 | timeout | still 57 | gap Infinity | lane 0.0 | final: RL policy (training) | offset +4.3 m, 0 km/h || first over 3.5 m out: 0s RL policy (training) | offset +0.6 m, 22 km/h || 162s RL policy (training) | offset # m, # km/h
+7300031 | timeout | still 36 | gap 0.0 | lane 2.1 | final: RL policy (training) | offset +1.5 m, 10 km/h || first over 3.5 m out:  || 68s RL policy (training) | offset # m, # km/h
+7300032 | timeout | still 101 | gap 4.3 | lane 1.0 | final: RL policy (training) | offset -0.2 m, 0 km/h || first over 3.5 m out:  || 103s RL policy (training) | offset # m, # km/h
+7300034 | timeout | still 14 | gap 0.0 | lane 0.8 | final: RL policy (training) | offset +0.9 m, 0 km/h || first over 3.5 m out:  || 96s RL policy (training) | offset # m, # km/h
+7300035 | timeout | still 42 | gap 0.0 | lane 1.3 | final: RL policy (training) | offset +4.3 m, 10 km/h || first over 3.5 m out:  || 109s RL policy (training) | offset # m, # km/h
+7300039 | timeout | still 166 | gap Infinity | lane -0.5 | final: RL policy (training) | offset +4.3 m, 0 km/h || first over 3.5 m out: 0s RL policy (training) | offset +1.4 m, 22 km/h || 170s RL policy (training) | offset # m, # km/h
+7300041 | timeout | still 16 | gap 0.0 | lane 0.3 | final: RL policy (training) | offset +0.1 m, 1 km/h || first over 3.5 m out:  || 95s RL policy (training) | offset # m, # km/h
+7300042 | timeout | still 168 | gap 0.0 | lane 3.0 | final: RL policy (training) | offset -2.8 m, 4 km/h || first over 3.5 m out:  || 168s RL policy (training) | offset # m, # km/h
+7300046 | timeout | still 168 | gap Infinity | lane -0.6 | final: RL policy (training) | offset +4.3 m, 0 km/h || first over 3.5 m out: 0s RL policy (training) | offset +1.0 m, 22 km/h || 172s RL policy (training) | offset # m, # km/h
+7300047 | timeout | still 10 | gap Infinity | lane -1.3 | final: RL policy (training) | offset +4.3 m, 0 km/h || first over 3.5 m out: 0s RL policy (training) | offset +4.3 m, 0 km/h || 204s RL policy (training) | offset # m, # km/h
+7300050 | timeout | still 44 | gap 0.0 | lane 1.3 | final: RL policy (training) | offset +1.9 m, 3 km/h || first over 3.5 m out:  || 56s RL policy (training) | offset # m, # km/h
+7300054 | timeout | still 163 | gap Infinity | lane -0.5 | final: RL policy (training) | offset +4.3 m, 0 km/h || first over 3.5 m out: 0s RL policy (training) | offset +1.0 m, 22 km/h || 167s RL policy (training) | offset # m, # km/h
+7300056 | timeout | still 207 | gap Infinity | lane 0.2 | final: RL policy (training) | offset +4.3 m, 0 km/h || first over 3.5 m out: 0s RL policy (training) | offset +0.7 m, 22 km/h || 212s RL policy (training) | offset # m, # km/h
+7300058 | timeout | still 38 | gap 0.0 | lane 0.4 | final: RL policy (training) | offset -1.1 m, 0 km/h || first over 3.5 m out:  || 66s RL policy (training) | offset # m, # km/h
+7300061 | timeout | still 44 | gap Infinity | lane 0.5 | final: RL policy (training) | offset -0.8 m, 13 km/h || first over 3.5 m out:  || 123s RL policy (training) | offset # m, # km/h
+7300064 | timeout | still 16 | gap 1.7 | lane -3.7 | final: RL policy (training) | offset +2.0 m, 13 km/h || first over 3.5 m out: 155s RL policy (training) | offset -2.1 m, 19 km/h || 145s RL policy (training) | offset # m, # km/h
+7300072 | timeout | still 107 | gap 2.8 | lane 0.3 | final: RL policy (training) | offset -0.3 m, 0 km/h || first over 3.5 m out:  || 120s RL policy (training) | offset # m, # km/h
+7300073 | timeout | still 10 | gap Infinity | lane -0.1 | final: RL policy (training) | offset -0.6 m, 0 km/h || first over 3.5 m out: 0s RL policy (training) | offset -0.3 m, 0 km/h || 185s RL policy (training) | offset # m, # km/h

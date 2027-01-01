@@ -1,0 +1,68 @@
+Detector validation on 914 simulated frames
+Model: yolov8l.pt on NVIDIA GeForce RTX 3050 6GB Laptop GPU, imgsz 640, conf 0.35 (person 0.2, motorcycle 0.25, bicycle 0.25), 13 classes, confirm 2 frames
+Ground truth: visibility >= 0.4, height >= 14 px counted; match IoU >= 0.5
+
+Objects in view: 2208 counted, 17155 ignored (hidden or tiny)
+
+== confidence >= 0.25 ==
+precision 78.9% (1527 TP, 409 FP)   recall 69.2% (1527/2208)   exact class 51.1% of matches
+  autorickshaw  recall  83.5% (213/255)   exact class 0/213
+  bus           recall  74.4% (61/82)   exact class 48/61
+  car           recall  94.5% (844/893)   exact class 327/844
+  cow           recall  46.4% (13/28)   exact class 11/13
+  dog           recall  96.3% (26/27)   exact class 25/26
+  motorcycle    recall  79.5% (66/83)   exact class 66/66
+  person        recall  36.0% (301/836)   exact class 301/301
+  truck         recall  75.0% (3/4)   exact class 2/3
+  distance 0-20 m   recall  79.5% (886/1114)
+  distance 20-40 m  recall  60.0% (601/1002)
+  distance 40+ m    recall  43.5% (40/92)
+  false positives by class: traffic light 286, motorcycle 35, person 33, car 21, truck 16, stop sign 8, bus 3, bicycle 3, train 3, cow 1
+
+== confidence >= 0.35 ==
+precision 86.1% (1452 TP, 234 FP)   recall 65.8% (1452/2208)   exact class 51.4% of matches
+  autorickshaw  recall  73.7% (188/255)   exact class 0/188
+  bus           recall  72.0% (59/82)   exact class 48/59
+  car           recall  92.8% (829/893)   exact class 326/829
+  cow           recall  46.4% (13/28)   exact class 11/13
+  dog           recall  96.3% (26/27)   exact class 25/26
+  motorcycle    recall  77.1% (64/83)   exact class 64/64
+  person        recall  32.3% (270/836)   exact class 270/270
+  truck         recall  75.0% (3/4)   exact class 2/3
+  distance 0-20 m   recall  77.4% (862/1114)
+  distance 20-40 m  recall  55.5% (556/1002)
+  distance 40+ m    recall  37.0% (34/92)
+  false positives by class: traffic light 168, motorcycle 27, person 14, car 11, truck 6, stop sign 4, train 2, bus 1, cow 1
+
+== server thresholds: 0.35, person 0.20, motorcycle 0.25, bicycle 0.25 ==
+precision 83.9% (1497 TP, 287 FP)   recall 67.8% (1497/2208)   exact class 52.8% of matches
+  autorickshaw  recall  74.1% (189/255)   exact class 0/189
+  bus           recall  72.0% (59/82)   exact class 48/59
+  car           recall  92.8% (829/893)   exact class 326/829
+  cow           recall  46.4% (13/28)   exact class 11/13
+  dog           recall  96.3% (26/27)   exact class 25/26
+  motorcycle    recall  79.5% (66/83)   exact class 66/66
+  person        recall  37.3% (312/836)   exact class 312/312
+  truck         recall  75.0% (3/4)   exact class 2/3
+  distance 0-20 m   recall  78.4% (873/1114)
+  distance 20-40 m  recall  58.8% (589/1002)
+  distance 40+ m    recall  38.0% (35/92)
+  false positives by class: traffic light 168, person 56, motorcycle 35, car 11, truck 6, stop sign 4, bicycle 3, train 2, bus 1, cow 1
+
+== confidence >= 0.50 ==
+precision 91.2% (1221 TP, 118 FP)   recall 55.3% (1221/2208)   exact class 52.2% of matches
+  autorickshaw  recall  48.6% (124/255)   exact class 0/124
+  bus           recall  65.9% (54/82)   exact class 47/54
+  car           recall  82.2% (734/893)   exact class 284/734
+  cow           recall  39.3% (11/28)   exact class 10/11
+  dog           recall  88.9% (24/27)   exact class 23/24
+  motorcycle    recall  65.1% (54/83)   exact class 54/54
+  person        recall  26.0% (217/836)   exact class 217/217
+  truck         recall  75.0% (3/4)   exact class 2/3
+  distance 0-20 m   recall  70.2% (782/1114)
+  distance 20-40 m  recall  41.6% (417/1002)
+  distance 40+ m    recall  23.9% (22/92)
+  false positives by class: traffic light 93, motorcycle 16, person 5, truck 3, car 1
+
+Annotated examples: ..\results\detection_eval\detection_eval
+  green = ground truth found, orange = missed, grey = ignored, blue = detection, red = false positive

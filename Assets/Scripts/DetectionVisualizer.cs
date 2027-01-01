@@ -41,12 +41,13 @@ public class DetectionVisualizer : MonoBehaviour
                 continue;
             }
 
-            CreateBoundingBox(detection);
+            CreateBoundingBox(detection, response);
         }
     }
 
     private void CreateBoundingBox(
-        Detection detection
+        Detection detection,
+        DetectionResponse response
     )
     {
         // =================================================
@@ -68,8 +69,8 @@ public class DetectionVisualizer : MonoBehaviour
         // YOLO IMAGE SIZE
         // =================================================
 
-        float imageWidth = 640f;
-        float imageHeight = 360f;
+        float imageWidth = response.image_width > 0 ? response.image_width : 640f;
+        float imageHeight = response.image_height > 0 ? response.image_height : 360f;
 
         // =================================================
         // DETECTION SIZE
@@ -229,7 +230,8 @@ public class DetectionVisualizer : MonoBehaviour
                 (
                     detection.confidence * 100f
                 ).ToString("F1") +
-                "%";
+                "%" +
+                (detection.distance_m >= 0f ? $" {detection.distance_m:F0}m" : "");
 
             RectTransform labelRect =
                 label.GetComponent<RectTransform>();

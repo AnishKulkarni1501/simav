@@ -1,0 +1,483 @@
+RL (no overtaking rule) drive check in Assets/Scenes/TestTown.unity; route: Road route 1317 m via 8 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0       1317           0  Manual controls || 
+  2.5   -89.4  -118.1   17.7  yes           1.9       1311           0  RL policy | offset +0.3 m, 22 km/h || steer +0.08 accel +1.00 | leader Car gap 44.8 side -0.8 | kerb 5.1 centre 0.9 | L gap 99 clear | R gap 99 clear
+  4.5   -80.0  -118.5   13.7  yes           1.5       1303           0  RL policy | offset +1.2 m, 17 km/h || steer +0.27 accel +0.79 | leader Car gap 35.3 side -2.1 | kerb 5.4 centre 0.5 | L gap 35 clear | R gap 99 clear
+  -- traffic moving 47
+  6.5   -71.8  -118.8   14.4  yes           1.2       1293           0  RL policy | offset +0.4 m, 13 km/h || steer +0.09 accel +0.58 | leader Car gap 27.2 side -1.4 | kerb 5.8 centre 0.2 | L gap 33 clear | R gap 33 clear
+  8.5   -63.9  -118.1   13.9  yes           1.8       1285           0  RL policy | offset +0.0 m, 15 km/h || steer +0.01 accel +0.66 |  | kerb 5.1 centre 0.9 | L gap 99 clear | R gap 11 clear
+ 10.5   -57.2  -117.4   12.4  yes           2.6       1279           0  RL policy | offset -2.4 m, 22 km/h || steer -0.55 accel +1.00 | leader Car gap 12.4 side +2.4 | kerb 4.3 centre 1.6 | L gap 99 clear | R gap 0 busy
+ 12.5   -49.4  -116.7   11.9  yes           3.3       1271           0  RL policy | offset -4.3 m, 11 km/h || steer -1.00 accel +0.51 | leader Car gap 4.6 side +2.3 | kerb 3.6 centre 2.4 | L gap 99 clear | R gap 5 clear
+ 14.5   -41.5  -115.3   17.7  yes           4.6       1263           0  RL policy | offset +1.9 m, 20 km/h || steer +0.44 accel +0.91 | leader Car gap 40.2 side -3.2 | kerb 2.3 centre 3.7 | L gap 0 busy | R gap 0 busy
+ 16.5   -35.2  -115.3    0.1  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.82 accel +0.16 | leader Car gap 31.3 side -3.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 18.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.95 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 20.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.64 accel +0.37 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 22.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.67 accel +0.15 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 24.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.56 accel +0.35 | leader Car gap 27.8 side +0.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 26.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 28.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.65 accel +0.32 | leader Car gap 30.9 side -0.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 30.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 32.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 34.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 40
+ 36.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 38.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.07 | leader TwoWheeler gap 33.5 side -5.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 40.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 42.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.91 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 44.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 46.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.66 accel +0.36 | leader AutoRickshaw gap 29.2 side +0.6 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 48.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.89 accel +0.40 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 50.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 52.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.98 accel +0.29 | leader TwoWheeler gap 32.3 side -1.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 54.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 56.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.77 accel +0.28 | leader Car gap 29.9 side -1.6 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 58.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 60.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.76 accel +0.15 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 62.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.98 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 64.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.58 accel +0.36 | leader Car gap 28.1 side +0.8 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 40
+ 66.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.64 accel +0.56 | leader Car gap 32.8 side +2.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 68.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.86 accel +0.19 | leader Car gap 29.5 side -3.4 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 70.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.97 accel +0.23 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 72.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.76 accel +0.46 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 74.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 76.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 78.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 80.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 82.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 84.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.19 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 86.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 88.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 90.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 92.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.02 | leader TwoWheeler gap 34.0 side -6.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 94.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.97 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 29
+     stuck 32s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=EgoCar(Ego) gap=1.0 at=(-40,-114)
+     stuck 34s TwoWheeler (West half #5): Normal v=0 lat=+0.0 leader=Car (West half #6)(Car) gap=1.0 junction-stop=6.4 at=(2,20)
+     stuck 26s AutoRickshaw (West half #3): Normal v=0 lat=-0.1 leader=TwoWheeler (West half #4)(TwoWheeler) gap=1.9 junction-stop=13.6 at=(2,27)
+     stuck 34s Car (West half #6): Normal v=0 lat=+0.0 junction-stop=2.1 at=(2,16)
+     stuck 28s AutoRickshaw (East half #5): Normal v=0 lat=+0.0 junction-stop=1.9 at=(-2,-15)
+     stuck 88s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 22s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 at=(-45,-114)
+     stuck 32s TwoWheeler (West half #4): Normal v=0 lat=+0.0 leader=TwoWheeler (West half #5)(TwoWheeler) gap=1.0 junction-stop=9.4 at=(2,23)
+     stuck 38s Bus (Outer ring clockwise #8): Normal v=0 lat=+0.0 junction-stop=1.9 at=(-15,126)
+ 96.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.91 accel +0.34 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+ 98.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+100.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+102.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+104.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+106.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.62 accel +0.38 | leader AutoRickshaw gap 29.8 side +1.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+108.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+110.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+112.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+114.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.72 accel +0.40 | leader TwoWheeler gap 32.8 side +2.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+116.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.94 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+118.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.61 accel +0.33 | leader Emergency gap 27.2 side +0.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+120.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+122.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+124.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 32
+126.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+128.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+130.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+132.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.96 accel +0.06 | leader Car gap 32.7 side -5.6 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+134.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.53 accel +0.39 | leader Car gap 26.9 side +2.8 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+136.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.44 accel +0.55 | leader TwoWheeler gap 29.6 side +1.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+138.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.11 | leader TwoWheeler gap 33.4 side -4.5 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+140.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+142.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+144.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+146.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+148.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+150.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+152.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.87 accel +0.27 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+154.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.51 accel +0.52 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 32
+156.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.75 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+158.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.09 | leader AutoRickshaw gap 34.2 side -5.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+160.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.76 accel +0.15 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+162.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.72 accel +0.37 | leader AutoRickshaw gap 29.9 side +1.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+164.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.75 accel +0.38 | leader TwoWheeler gap 30.5 side +1.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+166.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.67 accel +0.35 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+168.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.51 accel +0.36 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+170.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.65 accel +0.36 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+172.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: AutoRickshaw in path at 0.0 m || steer +0.25 accel +0.62 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+174.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.81 accel +0.44 | leader Car gap 30.2 side -2.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+176.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.69 accel +0.15 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+178.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.30 accel +0.45 | leader Car gap 44.4 side +2.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+180.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.98 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+182.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.64 accel +0.30 | leader Car gap 30.5 side -0.6 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+184.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.54 accel +0.38 | leader Car gap 30.9 side +2.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 37
+186.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.97 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+188.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+190.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+192.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.80 accel +0.29 | leader Car gap 29.0 side -1.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+194.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.10 | leader TwoWheeler gap 33.0 side -4.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+196.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.65 accel +0.44 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+198.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.79 accel +0.35 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+200.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+202.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.85 accel +0.28 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+204.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.63 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+206.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.62 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+208.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.62 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+210.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.38 accel +0.53 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+212.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.62 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+214.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.62 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 33
+     stuck 152s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=EgoCar(Ego) gap=1.0 at=(-40,-114)
+     stuck 20s Car (Outer ring anticlockwise #1): Normal v=0 lat=+0.0 leader=Car (South-west block #1)(Car) gap=11.3 junction-stop=0.0 at=(-114,-107)
+     stuck 46s TwoWheeler (Outer ring anticlockwise #3): Normal v=0 lat=+2.7 leader=Car (Middle westbound #7)(Car) gap=1.0 at=(-62,-117)
+     stuck 122s Car (Middle westbound #2): Normal v=0 lat=+3.7 leader=Broken-down car (blocking lane)(Car) gap=2.0 at=(-46,-118)
+     stuck 20s Car (North-east block #4): Normal v=0 lat=+0.0 junction-stop=2.0 at=(2,15)
+     stuck 40s Car (Outer ring anticlockwise #4): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #6)(AutoRickshaw) gap=2.0 at=(-69,-114)
+     stuck 64s AutoRickshaw (Middle westbound #6): Normal v=0 lat=+0.0 leader=Bus (Outer ring anticlockwise #5)(Bus) gap=1.9 at=(-64,-114)
+     stuck 208s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 40s TwoWheeler (Outer ring anticlockwise #2): Normal v=0 lat=+2.0 leader=Car (Middle westbound #2)(Car) gap=1.0 at=(-50,-116)
+     stuck 142s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 at=(-45,-114)
+     stuck 106s Bus (Outer ring anticlockwise #5): Normal v=0 lat=-0.5 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.1 at=(-55,-113)
+     stuck 76s Car (Middle westbound #7): Normal v=0 lat=+3.2 leader=Car (Middle westbound #1)(Car) gap=1.7 at=(-58,-117)
+     stuck 98s Car (Middle westbound #1): Normal v=0 lat=+3.6 leader=TwoWheeler (Outer ring anticlockwise #2)(TwoWheeler) gap=0.0 at=(-52,-118)
+216.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.61 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+218.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+220.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+222.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.91 accel +0.26 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+224.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.65 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+226.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+228.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+230.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+232.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+234.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+236.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+238.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+240.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+242.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+244.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 31
+246.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+248.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+250.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+252.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+254.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+256.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+258.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+260.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+262.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.48 accel +0.31 | leader Emergency gap 40.7 side +2.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+264.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.54 accel +0.35 | leader Emergency gap 28.0 side +1.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+266.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+268.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+270.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+272.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.98 accel +0.29 | leader TwoWheeler gap 32.2 side -1.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+274.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 37
+276.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.61 accel +0.30 | leader Car gap 44.4 side +2.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+278.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+280.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.67 accel +0.31 | leader Car gap 30.5 side -0.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+282.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.60 accel +0.39 | leader AutoRickshaw gap 32.1 side +2.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+284.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+286.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.52 accel +0.34 | leader Car gap 28.0 side +0.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+288.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+290.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+292.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+294.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.04 | leader TwoWheeler gap 33.5 side -5.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+296.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+298.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.61 accel +0.34 | leader Car gap 29.9 side +0.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+300.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+302.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.53 accel +0.47 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+304.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 29
+306.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+308.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+310.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+312.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+314.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.60 accel +0.31 | leader Car gap 43.1 side +2.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+316.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+318.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.78 accel +0.24 | leader Car gap 29.7 side -2.4 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+320.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.69 accel +0.35 | leader AutoRickshaw gap 29.0 side +0.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+322.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+324.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.71 accel +0.26 | leader Car gap 29.7 side -1.8 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+326.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+328.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+330.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.15 | leader TwoWheeler gap 32.8 side -3.8 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+332.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.97 accel +0.04 | leader Car gap 33.3 side -7.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+334.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.42 accel +0.37 | leader Car gap 28.8 side +1.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 28
+     stuck 272s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=EgoCar(Ego) gap=1.0 at=(-40,-114)
+     stuck 36s Car (East half #4): Normal v=0 lat=+0.0 junction-stop=2.2 at=(-2,-16)
+     stuck 72s Car (Outer ring anticlockwise #1): Normal v=0 lat=+0.0 leader=Car (Outer ring anticlockwise #4)(Car) gap=2.1 at=(-76,-114)
+     stuck 166s TwoWheeler (Outer ring anticlockwise #3): Normal v=0 lat=+2.5 leader=Car (Middle westbound #7)(Car) gap=1.0 at=(-62,-117)
+     stuck 242s Car (Middle westbound #2): Normal v=0 lat=+3.7 leader=Broken-down car (blocking lane)(Car) gap=2.0 at=(-46,-118)
+     stuck 48s AutoRickshaw (West half #3): Normal v=0 lat=+0.0 leader=TwoWheeler (West half #4)(TwoWheeler) gap=1.9 junction-stop=5.2 at=(2,19)
+     stuck 30s Car (East half #3): Normal v=0 lat=+0.0 leader=AutoRickshaw (East half #5)(AutoRickshaw) gap=2.0 junction-stop=13.4 at=(-2,-27)
+     stuck 32s AutoRickshaw (East half #5): Normal v=0 lat=+0.0 leader=Car (East half #4)(Car) gap=1.9 junction-stop=7.8 at=(-2,-21)
+     stuck 160s Car (Outer ring anticlockwise #4): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #6)(AutoRickshaw) gap=2.0 at=(-69,-114)
+     stuck 184s AutoRickshaw (Middle westbound #6): Normal v=0 lat=-0.2 leader=Bus (Outer ring anticlockwise #5)(Bus) gap=1.9 at=(-64,-114)
+     stuck 328s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 22s Car (West half #1): Normal v=0 lat=+0.0 leader=TwoWheeler (West half #7)(TwoWheeler) gap=2.1 junction-stop=14.1 at=(2,28)
+     stuck 160s TwoWheeler (Outer ring anticlockwise #2): Normal v=0 lat=+2.0 leader=Car (Middle westbound #2)(Car) gap=1.0 at=(-50,-116)
+     stuck 40s TwoWheeler (West half #7): Normal v=0 lat=+0.0 leader=AutoRickshaw (West half #3)(AutoRickshaw) gap=1.0 junction-stop=8.7 at=(2,22)
+     stuck 130s AutoRickshaw (Middle westbound #5): Normal v=0 lat=+3.3 leader=TwoWheeler (Outer ring anticlockwise #3)(TwoWheeler) gap=1.8 at=(-66,-117)
+     stuck 28s TwoWheeler (East half #8): Normal v=0 lat=+0.0 leader=Car (East half #3)(Car) gap=1.0 junction-stop=17.7 at=(-2,-31)
+     stuck 262s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 at=(-45,-114)
+     stuck 38s AutoRickshaw (West half #2): Normal v=0 lat=-2.8 junction-stop=1.6 at=(5,15)
+     stuck 52s TwoWheeler (West half #4): Normal v=0 lat=+0.0 junction-stop=1.0 at=(2,15)
+     stuck 62s Car (Middle westbound #4): Normal v=0 lat=+4.0 leader=AutoRickshaw (Middle westbound #5)(AutoRickshaw) gap=2.0 at=(-72,-118)
+     stuck 226s Bus (Outer ring anticlockwise #5): Normal v=0 lat=-0.5 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.1 at=(-55,-113)
+     stuck 20s AutoRickshaw (Middle eastbound #6): Normal v=0 lat=+0.0 leader=Table(Static) gap=1.9 at=(-59,6)
+     stuck 196s Car (Middle westbound #7): Normal v=0 lat=+3.2 leader=Car (Middle westbound #1)(Car) gap=1.7 at=(-58,-117)
+     stuck 218s Car (Middle westbound #1): Normal v=0 lat=+3.6 leader=TwoWheeler (Outer ring anticlockwise #2)(TwoWheeler) gap=0.0 at=(-52,-118)
+336.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+338.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.53 accel +0.47 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+340.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.26 | leader TwoWheeler gap 32.6 side -1.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+342.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+344.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.74 accel +0.45 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+346.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+348.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+350.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+352.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+354.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+356.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+358.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.94 accel +0.24 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+360.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.89 accel +0.39 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+362.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.95 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+364.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 29
+366.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+368.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+370.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+372.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+374.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+376.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+378.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.66 accel +0.29 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+380.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+382.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.79 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+384.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.58 accel +0.34 | leader Emergency gap 27.7 side +0.4 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+386.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+388.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.92 accel +0.27 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+390.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.61 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+392.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+394.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 31
+396.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+398.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+400.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.96 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+402.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.30 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+404.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.70 accel +0.41 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+406.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.20 | leader TwoWheeler gap 32.0 side -2.8 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+408.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.15 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+410.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.81 accel +0.47 | leader AutoRickshaw gap 33.7 side -2.5 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+412.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.50 accel +0.46 | leader AutoRickshaw gap 31.0 side +0.6 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+414.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.08 | leader AutoRickshaw gap 33.1 side -5.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+416.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.20 accel +0.53 | leader AutoRickshaw gap 28.0 side +2.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+418.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.93 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+420.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.57 accel +0.57 | leader Car gap 29.8 side +0.4 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+422.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.83 accel +0.33 | leader TwoWheeler gap 31.4 side -0.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+424.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.59 accel +0.46 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 32
+426.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.85 accel +0.45 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+428.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.95 accel +0.10 | leader Car gap 32.2 side -4.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+430.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.50 accel +0.39 | leader Car gap 26.4 side +3.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+432.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.57 accel +0.52 | leader TwoWheeler gap 30.8 side +0.8 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+434.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.83 accel +0.30 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+436.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.51 accel +0.31 | leader Car gap 43.1 side +2.4 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+438.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+440.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.76 accel +0.25 | leader Car gap 29.7 side -2.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+442.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+444.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+446.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+448.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+450.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.75 accel +0.15 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+452.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+454.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.78 accel +0.25 | leader Car gap 29.7 side -2.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 32
+     stuck 392s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=EgoCar(Ego) gap=1.0 at=(-40,-114)
+     stuck 192s Car (Outer ring anticlockwise #1): Normal v=0 lat=+0.0 leader=Car (Outer ring anticlockwise #4)(Car) gap=2.1 at=(-76,-114)
+     stuck 286s TwoWheeler (Outer ring anticlockwise #3): Normal v=0 lat=+2.5 leader=Car (Middle westbound #7)(Car) gap=1.0 at=(-62,-117)
+     stuck 362s Car (Middle westbound #2): Normal v=0 lat=+3.7 leader=Broken-down car (blocking lane)(Car) gap=2.0 at=(-46,-118)
+     stuck 280s Car (Outer ring anticlockwise #4): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #6)(AutoRickshaw) gap=2.0 at=(-69,-114)
+     stuck 304s AutoRickshaw (Middle westbound #6): Normal v=0 lat=-0.2 leader=Bus (Outer ring anticlockwise #5)(Bus) gap=1.9 at=(-64,-114)
+     stuck 448s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 280s TwoWheeler (Outer ring anticlockwise #2): Normal v=0 lat=+2.0 leader=Car (Middle westbound #2)(Car) gap=1.0 at=(-50,-116)
+     stuck 250s AutoRickshaw (Middle westbound #5): Normal v=0 lat=+3.3 leader=TwoWheeler (Outer ring anticlockwise #3)(TwoWheeler) gap=1.8 at=(-66,-117)
+     stuck 382s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 at=(-45,-114)
+     stuck 182s Car (Middle westbound #4): Normal v=0 lat=+4.0 leader=AutoRickshaw (Middle westbound #5)(AutoRickshaw) gap=2.0 at=(-72,-118)
+     stuck 346s Bus (Outer ring anticlockwise #5): Normal v=0 lat=-0.5 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.1 at=(-55,-113)
+     stuck 316s Car (Middle westbound #7): Normal v=0 lat=+3.2 leader=Car (Middle westbound #1)(Car) gap=1.7 at=(-58,-117)
+     stuck 338s Car (Middle westbound #1): Normal v=0 lat=+3.6 leader=TwoWheeler (Outer ring anticlockwise #2)(TwoWheeler) gap=0.0 at=(-52,-118)
+456.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+458.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+460.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+462.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+464.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+466.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.75 accel +0.38 | leader AutoRickshaw gap 33.8 side +2.8 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+468.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.86 accel +0.25 | leader AutoRickshaw gap 30.3 side -2.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+470.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+472.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+474.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+476.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.66 accel +0.34 | leader Car gap 27.5 side -0.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+478.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+480.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+482.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+484.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 35
+486.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+488.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.70 accel +0.34 | leader Car gap 29.7 side +0.4 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+490.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+492.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.53 accel +0.47 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+494.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+496.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+498.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.59 accel +0.39 | leader AutoRickshaw gap 31.2 side +2.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+500.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+502.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.65 accel +0.30 | leader Car gap 30.4 side -0.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+504.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.98 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+506.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+508.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.85 accel +0.37 | leader TwoWheeler gap 30.5 side +1.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+510.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+512.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.15 | leader TwoWheeler gap 32.3 side -3.7 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+514.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 28
+516.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+518.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+520.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+522.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+524.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+526.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+528.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+530.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+532.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+534.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.53 accel +0.30 | leader Emergency gap 41.9 side +2.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+536.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.82 accel +0.34 | leader Emergency gap 32.9 side +2.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+538.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.74 accel +0.25 | leader Emergency gap 29.4 side -2.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+540.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+542.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.92 accel +0.15 | leader Car gap 31.9 side -4.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+544.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.80 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 30
+546.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.69 accel +0.37 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+548.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.99 accel +0.28 | leader TwoWheeler gap 32.4 side -1.4 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+550.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+552.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.67 accel +0.46 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+554.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+556.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+558.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+560.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+562.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.93 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+564.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.42 accel +0.53 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+566.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.36 accel +0.54 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+568.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+570.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.61 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+572.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+574.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 35
+     stuck 512s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=EgoCar(Ego) gap=1.0 at=(-40,-114)
+     stuck 312s Car (Outer ring anticlockwise #1): Normal v=0 lat=+0.0 leader=Car (Outer ring anticlockwise #4)(Car) gap=2.1 at=(-76,-114)
+     stuck 406s TwoWheeler (Outer ring anticlockwise #3): Normal v=0 lat=+2.5 leader=Car (Middle westbound #7)(Car) gap=1.0 at=(-62,-117)
+     stuck 482s Car (Middle westbound #2): Normal v=0 lat=+3.7 leader=Broken-down car (blocking lane)(Car) gap=2.0 at=(-46,-118)
+     stuck 400s Car (Outer ring anticlockwise #4): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #6)(AutoRickshaw) gap=2.0 at=(-69,-114)
+     stuck 424s AutoRickshaw (Middle westbound #6): Normal v=0 lat=-0.2 leader=Bus (Outer ring anticlockwise #5)(Bus) gap=1.9 at=(-64,-114)
+     stuck 568s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 400s TwoWheeler (Outer ring anticlockwise #2): Normal v=0 lat=+2.0 leader=Car (Middle westbound #2)(Car) gap=1.0 at=(-50,-116)
+     stuck 370s AutoRickshaw (Middle westbound #5): SuddenStop v=0 lat=+3.3 leader=TwoWheeler (Outer ring anticlockwise #3)(TwoWheeler) gap=1.8 at=(-66,-117)
+     stuck 20s Ambulance (East half #1): Normal v=0 lat=+0.0 junction-stop=1.7 at=(-2,-15)
+     stuck 502s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 at=(-45,-114)
+     stuck 302s Car (Middle westbound #4): Normal v=0 lat=+4.0 leader=AutoRickshaw (Middle westbound #5)(AutoRickshaw) gap=2.0 at=(-72,-118)
+     stuck 466s Bus (Outer ring anticlockwise #5): Normal v=0 lat=-0.5 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.1 at=(-55,-113)
+     stuck 436s Car (Middle westbound #7): Normal v=0 lat=+3.2 leader=Car (Middle westbound #1)(Car) gap=1.7 at=(-58,-117)
+     stuck 458s Car (Middle westbound #1): Normal v=0 lat=+3.6 leader=TwoWheeler (Outer ring anticlockwise #2)(TwoWheeler) gap=0.0 at=(-52,-118)
+576.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+578.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.59 accel +0.31 | leader Car gap 42.9 side +2.6 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+580.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.54 accel +0.37 | leader Car gap 29.6 side +1.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+582.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+584.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+586.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+588.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.82 accel +0.38 | leader TwoWheeler gap 30.1 side +1.4 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+590.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.83 accel +0.29 | leader Car gap 44.8 side +2.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+592.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+594.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.66 accel +0.31 | leader Car gap 30.7 side -0.5 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+596.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+598.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.96 accel +0.04 | leader Car gap 33.5 side -6.5 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+600.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.57 accel +0.38 | leader Car gap 27.9 side +2.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+602.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.47 accel +0.51 | leader AutoRickshaw gap 30.0 side +1.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+604.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.20 | leader TwoWheeler gap 32.0 side -2.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 33
+606.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.76 accel +0.15 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+608.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.82 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+610.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.90 accel +0.24 | leader AutoRickshaw gap 33.4 side -2.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+612.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.86 accel +0.25 | leader AutoRickshaw gap 33.7 side -2.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+614.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.86 accel +0.25 | leader AutoRickshaw gap 33.7 side -2.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+616.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.68 accel +0.37 | leader AutoRickshaw gap 30.2 side +1.3 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+618.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.83 accel +0.37 | leader TwoWheeler gap 30.5 side +1.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+620.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.85 accel +0.45 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+622.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+624.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+626.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.97 accel +0.22 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+628.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.69 accel +0.52 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+630.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.84 accel +0.25 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+632.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.74 accel +0.42 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+634.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 35
+636.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+638.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.77 accel +0.30 | leader AutoRickshaw gap 31.1 side -1.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+640.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+642.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.90 accel +0.26 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+644.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.56 accel +0.40 | leader TwoWheeler gap 30.5 side +1.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+646.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+648.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+650.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.94 accel +0.10 | leader Car gap 32.6 side -4.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+652.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.79 accel +0.04 | leader TwoWheeler gap 33.6 side -5.8 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+654.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.55 accel +0.37 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+656.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.79 accel +0.30 | leader Car gap 28.9 side -1.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+658.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.25 | leader TwoWheeler gap 31.4 side -1.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+660.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.69 accel +0.44 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+662.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.95 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+664.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 31
+666.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.59 accel +0.41 | leader Car gap 27.8 side +0.2 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+668.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.45 accel +0.59 | leader AutoRickshaw gap 32.2 side +2.4 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+670.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+672.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.60 accel +0.33 | leader Car gap 27.6 side +0.1 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+674.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+676.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+678.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+680.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+682.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+684.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+686.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+688.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+690.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+692.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+694.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+  -- traffic moving 28
+     stuck 632s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=EgoCar(Ego) gap=1.0 at=(-40,-114)
+     stuck 24s AutoRickshaw (Residential #1): Normal v=0 lat=+0.0 leader=Car (Residential #2)(Car) gap=1.8 junction-stop=7.2 at=(-141,122)
+     stuck 432s Car (Outer ring anticlockwise #1): Normal v=0 lat=+0.0 leader=Car (Outer ring anticlockwise #4)(Car) gap=2.1 at=(-76,-114)
+     stuck 526s TwoWheeler (Outer ring anticlockwise #3): Normal v=0 lat=+2.5 leader=Car (Middle westbound #7)(Car) gap=1.0 at=(-62,-117)
+     stuck 602s Car (Middle westbound #2): Normal v=0 lat=+3.7 leader=Broken-down car (blocking lane)(Car) gap=2.0 at=(-46,-118)
+     stuck 38s Car (Residential #2): Normal v=0 lat=+0.0 junction-stop=1.9 at=(-136,122)
+     stuck 520s Car (Outer ring anticlockwise #4): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #6)(AutoRickshaw) gap=2.0 at=(-69,-114)
+     stuck 26s TwoWheeler (North-east block #3): Normal v=0 lat=+0.0 junction-stop=1.0 at=(2,14)
+     stuck 544s AutoRickshaw (Middle westbound #6): Normal v=0 lat=-0.2 leader=Bus (Outer ring anticlockwise #5)(Bus) gap=1.9 at=(-64,-114)
+     stuck 688s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 520s TwoWheeler (Outer ring anticlockwise #2): Normal v=0 lat=+2.0 leader=Car (Middle westbound #2)(Car) gap=1.0 at=(-50,-116)
+     stuck 490s AutoRickshaw (Middle westbound #5): Normal v=0 lat=+3.3 leader=TwoWheeler (Outer ring anticlockwise #3)(TwoWheeler) gap=1.8 at=(-66,-117)
+     stuck 622s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 at=(-45,-114)
+     stuck 422s Car (Middle westbound #4): Normal v=0 lat=+4.0 leader=AutoRickshaw (Middle westbound #5)(AutoRickshaw) gap=2.0 at=(-72,-118)
+     stuck 586s Bus (Outer ring anticlockwise #5): Normal v=0 lat=-0.5 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.1 at=(-55,-113)
+     stuck 556s Car (Middle westbound #7): Normal v=0 lat=+3.2 leader=Car (Middle westbound #1)(Car) gap=1.7 at=(-58,-117)
+     stuck 578s Car (Middle westbound #1): Normal v=0 lat=+3.6 leader=TwoWheeler (Outer ring anticlockwise #2)(TwoWheeler) gap=0.0 at=(-52,-118)
+696.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+698.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.15 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+700.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+702.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+704.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.19 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+706.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.25 | leader TwoWheeler gap 31.1 side -2.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+708.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+710.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.13 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+712.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +1.00 accel +0.17 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+714.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.71 accel +0.28 | leader Emergency gap 44.3 side +1.9 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+716.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.88 accel +0.14 |  | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+718.5   -35.2  -115.3    0.0  yes           4.7       1257           0  RL safety shield: TwoWheeler in path at 0.0 m || steer +0.64 accel +0.33 | leader Emergency gap 27.2 side +0.0 | kerb 2.2 centre 3.8 | L gap 0 busy | R gap 0 busy
+RESULT: did NOT reach B within 720 s (1257 m left).
+Scenario director staged 0 event(s):
+Traffic agents: 56; stopped > 60 s: 24 TwoWheeler (Wrong-way scooter #1), TwoWheeler (Outer ring anticlockwise #7), AutoRickshaw (East half #5), Car (Outer ring anticlockwise #6), Car (East half #4), Car (East half #3), Car (Middle westbound #2), Bus (Outer ring anticlockwise #5), Car (Middle westbound #1), Car (Middle westbound #7), AutoRickshaw (Middle westbound #6), TwoWheeler (Outer ring anticlockwise #3), Car (Outer ring anticlockwise #4), TwoWheeler (Outer ring anticlockwise #2), AutoRickshaw (Middle westbound #5), Car (Outer ring anticlockwise #1), Car (Middle westbound #4), TwoWheeler (West half #4), AutoRickshaw (West half #3), TwoWheeler (West half #7), AutoRickshaw (West half #2), Car (West half #1), AutoRickshaw (Middle eastbound #5), Car (Residential #2)
+Agent overlap samples: 0 (0 pairs) 
+RL overtaking rule: took over from the policy 0 time(s)

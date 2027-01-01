@@ -1,0 +1,50 @@
+hit_scenery,1108,random,-240.0,3.6,2.79,2.79,92.4,10.9,Car reversing out of driveway,,3.28,-3.31,0.00,0.00,3.0,3.9,0,0.0,0
+hit_scenery,2144,random,-240.3,1.1,2.28,2.25,124.3,98.6,Car reversing out of driveway,,0.91,-3.36,0.00,0.00,3.0,3.9,0,0.3,0
+hit_scenery,2114,random,-240.0,3.5,2.65,2.64,133.2,70.6,Car reversing out of driveway,,3.37,-3.19,0.00,0.00,3.0,3.9,0,0.0,0
+struck_while_stopped:hit_vehicle_other,4082,random,-239.8,0.3,0.08,0.10,135.9,70.6,AutoRickshaw (Residential #1),Normal,3.66,1.99,0.00,0.00,1.0,3.9,0,0.2,0
+hit_scenery,1060,random,-240.0,3.5,2.86,2.86,62.5,40.8,Car reversing out of driveway,,3.34,-3.20,0.00,0.00,3.0,3.9,0,0.0,0
+hit_scenery,2052,random,-239.8,3.5,2.61,2.57,128.3,71.9,Car reversing out of driveway,,3.36,-3.05,0.00,0.00,3.0,3.9,0,0.2,0
+hit_vehicle_front,1567,random,-239.8,88.8,3.09,3.07,112.8,7.5,AutoRickshaw (Residential #1),CutIn,3.86,-1.67,0.00,0.00,1.6,3.9,0,0.2,0
+hit_vehicle_other,1928,random,-239.6,89.0,0.50,0.55,113.0,7.5,AutoRickshaw (Residential #1),Normal,3.83,-1.63,0.00,0.00,1.6,3.9,0,0.4,0
+struck_while_stopped:hit_vehicle_other,6363,random,-239.5,89.4,0.28,0.31,113.4,7.5,AutoRickshaw (Residential #1),PullOver,3.99,-1.13,0.00,0.00,2.1,3.9,0,0.5,0
+hit_scenery,1651,random,-240.5,2.5,3.50,3.48,118.1,96.9,Car reversing out of driveway,,2.81,-3.24,0.00,0.00,3.0,3.9,0,0.5,0
+hit_placed_obstacle,584,random,-239.7,91.7,3.22,3.21,29.7,24.2,RL random Parked car,,4.42,-2.23,0.00,0.00,2.0,3.9,0,0.3,0
+hit_scenery,1613,random,-240.3,1.6,2.58,2.59,92.4,59.9,Car reversing out of driveway,,1.32,-3.38,0.00,0.00,3.0,3.9,0,0.3,0
+hit_scenery,1050,random,-239.9,3.6,2.75,2.75,92.5,70.1,Car reversing out of driveway,,3.32,-3.19,0.00,0.00,3.0,3.9,0,0.1,0
+hit_placed_obstacle,817,random,-239.6,101.0,3.33,3.33,54.3,88.3,RL random Parked car,,3.89,-1.88,0.00,0.00,2.2,3.9,0,0.4,0
+hit_scenery,1017,random,-240.0,3.6,2.87,2.87,84.5,45.3,Car reversing out of driveway,,3.29,-3.31,0.00,0.00,3.0,3.9,0,0.0,0
+hit_vehicle_front,1834,random,-239.8,-41.7,1.67,1.67,135.7,68.5,Car (Residential #2),Normal,4.68,1.56,0.00,0.00,1.4,3.9,0,0.2,0
+hit_town_obstacle,1521,random,-240.7,-83.5,3.96,3.86,149.5,9.2,Parked car,,4.62,1.79,0.00,0.00,2.8,3.9,0,0.7,0
+hit_placed_obstacle,2902,random,-240.4,-83.6,0.02,0.03,149.7,9.2,RL random Parked car,,-4.03,-1.66,0.00,0.00,2.0,3.9,0,0.4,0
+hit_scenery,2111,random,-239.9,3.5,2.52,2.50,136.3,66.4,Car reversing out of driveway,,3.36,-3.11,0.00,0.00,3.0,3.9,0,0.1,0
+hit_vehicle_other,4724,random,-240.2,0.1,0.81,0.82,139.3,66.4,AutoRickshaw (Residential #4),Normal,3.82,1.71,0.00,0.00,1.3,3.9,0,0.2,0
+struck_while_stopped:hit_vehicle_other,4855,random,-240.2,0.1,0.02,0.02,139.4,66.4,AutoRickshaw (Residential #4),Normal,3.85,1.78,0.00,0.00,1.6,3.9,0,0.2,0
+hit_scenery,1011,random,-240.1,3.5,2.66,2.66,62.5,15.9,Car reversing out of driveway,,3.22,-3.38,0.00,0.00,3.0,3.9,0,0.1,0
+hit_scenery,1023,random,-240.1,2.9,2.65,2.65,63.2,15.9,Car reversing out of driveway,,2.58,-3.38,0.00,0.00,3.0,3.9,0,0.1,0
+hit_scenery,1177,random,-240.3,-2.5,3.04,3.10,68.6,15.9,Car reversing out of driveway,,-2.42,-3.33,0.00,0.00,3.0,3.9,0,0.3,0
+hit_scenery,1179,random,-240.3,1.4,2.52,2.48,92.7,12.4,Car reversing out of driveway,,1.10,-3.37,0.00,0.00,3.0,3.9,0,0.3,0
+hit_scenery,1088,random,-240.0,3.6,2.65,2.65,86.5,38.8,Car reversing out of driveway,,3.36,-3.21,0.00,0.00,3.0,3.9,0,0.0,0
+hit_vehicle_other,2377,random,-240.0,-0.7,0.68,0.67,90.7,38.8,AutoRickshaw (Residential #4),Normal,3.90,-1.23,0.00,0.00,1.6,3.9,0,0.0,0
+struck_while_stopped:hit_vehicle_other,3639,random,-240.0,-0.7,0.14,0.16,90.7,38.8,AutoRickshaw (Residential #4),Normal,3.93,-1.20,0.00,0.00,1.6,3.9,0,0.0,0
+hit_scenery,7018,random,-240.1,3.6,2.92,2.92,137.4,54.0,Car reversing out of driveway,,3.31,-3.31,0.00,0.00,3.0,3.9,0,0.1,0
+hit_scenery,2178,random,-240.3,-1.9,3.47,3.52,142.1,64.4,Car reversing out of driveway,,-1.80,-3.31,0.00,0.00,3.0,3.9,0,0.3,0
+hit_scenery,1105,random,-240.1,3.6,2.60,2.60,90.5,68.1,Car reversing out of driveway,,3.31,-3.32,0.00,0.00,3.0,3.9,0,0.1,0
+hit_vehicle_other,616,random,-239.5,72.3,0.75,0.78,19.8,40.6,Car (Residential #2),Normal,0.79,2.53,0.00,0.00,2.1,3.9,0,0.5,0
+hit_placed_obstacle,1672,random,-240.7,2.5,5.28,5.37,89.5,40.6,RL random Broken-down car (blocking lane),,4.58,1.67,0.00,0.00,2.5,3.9,0,0.7,0
+hit_scenery,1668,random,-239.9,3.6,2.72,2.71,115.6,41.4,Car reversing out of driveway,,3.31,-3.20,0.00,0.00,3.0,3.9,0,0.1,0
+hit_scenery,1658,random,-240.3,-0.6,2.12,2.16,120.0,95.0,Car reversing out of driveway,,-0.57,-3.30,0.00,0.00,3.0,3.9,0,0.3,0
+hit_scenery,981,random,-240.4,1.3,2.38,2.35,90.8,66.1,Car reversing out of driveway,,1.33,-3.30,0.00,0.00,3.0,3.9,0,0.4,0
+hit_scenery,2617,random,-240.0,3.6,2.82,2.82,135.2,69.0,Car reversing out of driveway,,3.31,-3.23,0.00,0.00,3.0,3.9,0,0.0,0
+hit_scenery,1961,random,-240.0,3.6,2.84,2.84,128.3,82.3,Car reversing out of driveway,,3.32,-3.24,0.00,0.00,3.0,3.9,0,0.0,0
+hit_vehicle_other,3113,random,-239.7,0.2,0.54,0.55,131.2,82.3,AutoRickshaw (Residential #1),Normal,3.76,1.76,0.00,0.00,0.5,3.9,0,0.3,0
+struck_while_stopped:hit_vehicle_other,3218,random,-239.7,0.2,0.03,0.04,131.2,82.3,AutoRickshaw (Residential #1),Normal,3.85,1.76,0.00,0.00,1.1,3.9,0,0.3,0
+struck_while_stopped:hit_vehicle_other,3232,random,-239.7,0.2,0.03,0.03,131.2,82.3,AutoRickshaw (Residential #1),Normal,3.86,1.77,0.00,0.00,1.1,3.9,0,0.3,0
+hit_scenery,2540,random,-240.1,3.6,2.90,2.90,139.7,60.5,Car reversing out of driveway,,3.31,-3.33,0.00,0.00,3.0,3.9,0,0.1,0
+hit_scenery,1128,random,-240.3,1.5,2.79,2.75,90.5,49.2,Car reversing out of driveway,,1.30,-3.35,0.00,0.00,3.0,3.9,0,0.3,0
+hit_scenery,1049,random,-239.9,3.5,2.69,2.69,86.5,4.9,Car reversing out of driveway,,3.43,-2.97,0.00,0.00,3.0,3.9,0,0.1,0
+hit_scenery,5059,random,-240.5,3.2,0.40,0.44,86.9,4.9,Car reversing out of driveway,,4.08,-2.89,0.00,0.00,3.3,3.9,0,0.5,0
+hit_scenery,1889,random,-240.0,3.6,2.81,2.79,115.6,94.7,Car reversing out of driveway,,3.27,-3.33,0.00,0.00,3.0,3.9,0,0.0,0
+hit_scenery,1037,random,-239.9,3.6,2.75,2.75,86.5,14.1,Car reversing out of driveway,,3.33,-3.17,0.00,0.00,3.0,3.9,0,0.1,0
+hit_vehicle_front,3255,random,-239.6,-0.4,1.04,1.05,90.4,14.1,Car (Residential #2),Normal,4.44,1.89,0.00,0.00,0.4,3.9,0,0.4,0
+struck_while_stopped:hit_vehicle_other,3451,random,-239.7,-0.4,0.06,0.06,90.4,14.1,Car (Residential #2),Normal,4.59,2.02,0.00,0.00,1.4,3.9,0,0.3,0
+hit_scenery,1098,random,-240.0,3.6,2.68,2.68,86.5,12.6,Car reversing out of driveway,,3.33,-3.27,0.00,0.00,3.0,3.9,0,0.0,0

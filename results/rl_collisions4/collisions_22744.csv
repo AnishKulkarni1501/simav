@@ -1,0 +1,41 @@
+hit_vehicle_front,1459,random,-104.6,116.7,2.31,2.30,38.6,13.0,Car (Middle eastbound #3),Normal,4.57,0.60,0.00,0.00,2.9,7.9,1,3.3,0
+struck_while_stopped:hit_pedestrian,3253,atob,-34.5,1.9,0.17,0.17,98.3,44.6,Shopper (crossing),Wander,-2.56,0.36,1.41,0.01,1.2,7.9,0,1.9,0
+hit_scenery,3254,atob,-34.5,2.0,0.17,8.83,98.4,44.6,Road 0-1 E,,-25.50,-2.17,0.00,0.00,0.0,7.9,0,2.0,0
+hit_placed_obstacle,698,random,-164.0,120.8,0.57,0.59,32.1,56.2,RL random Parked car,,3.92,-1.89,0.00,0.00,2.6,3.9,0,0.8,0
+struck_while_stopped:hit_pedestrian,4634,atob,-56.7,1.4,0.00,0.00,87.6,57.7,Shopper (crossing),Wander,1.61,-0.44,-0.91,-0.12,1.7,7.9,0,1.4,0
+hit_pedestrian,4682,atob,-56.8,-0.5,0.56,0.58,86.2,57.7,Shopper (crossing),Wander,2.59,-1.26,-0.72,-0.58,1.7,7.9,0,0.5,0
+struck_while_stopped:hit_vehicle_other,1956,random,-89.8,-121.1,0.16,0.18,39.8,48.7,TwoWheeler (West half #7),Normal,3.44,-0.92,0.00,0.00,2.0,7.9,0,1.1,0
+struck_while_stopped:hit_vehicle_other,2679,random,-89.8,-121.0,0.26,0.32,39.8,48.7,TwoWheeler (West half #7),Normal,3.43,-0.89,0.00,0.00,2.0,7.9,0,1.0,0
+struck_while_stopped:hit_vehicle_other,3970,random,-89.8,-121.0,0.20,0.19,39.8,48.7,TwoWheeler (West half #7),Normal,3.43,-0.91,0.00,0.00,2.0,7.9,0,1.0,0
+struck_while_stopped:hit_vehicle_other,4478,random,-89.8,-121.0,0.11,0.13,39.8,48.7,TwoWheeler (West half #7),Normal,3.44,-0.93,0.00,0.00,2.0,7.9,0,1.0,0
+struck_while_stopped:hit_vehicle_other,4733,random,-89.8,-121.0,0.11,0.16,39.8,48.7,TwoWheeler (West half #7),Normal,3.45,-0.94,0.00,0.00,2.0,7.9,0,1.0,0
+hit_vehicle_front,2394,atob,4.0,-1.1,3.01,3.03,138.9,15.5,Car (North-east block #4),Normal,4.69,-0.80,0.00,0.00,4.1,3.9,1,7.1,1
+hit_pedestrian,2196,atob,-1.6,-29.8,0.55,0.55,89.6,10.2,Jaywalker,Cross,1.73,0.81,-0.04,1.30,0.8,7.9,0,1.6,0
+struck_while_stopped:hit_vehicle_other,4041,atob,1.6,0.9,0.25,0.26,155.2,28.2,Car (North-east block #2),Normal,2.47,-2.86,0.00,0.00,7.8,7.9,1,9.5,1
+struck_while_stopped:hit_vehicle_other,4256,atob,1.6,0.9,0.04,0.06,155.2,28.2,Car (North-east block #2),Normal,2.51,-2.85,0.00,0.00,7.8,7.9,1,9.5,1
+struck_while_stopped:hit_vehicle_other,4541,atob,1.6,0.9,0.06,0.07,155.2,28.2,Car (North-east block #2),Normal,2.52,-2.85,0.00,0.00,7.8,7.9,1,9.5,1
+struck_while_stopped:hit_vehicle_other,4757,atob,1.6,0.9,0.17,0.19,155.2,28.2,Car (North-east block #2),Normal,2.56,-2.81,0.00,0.00,7.8,7.9,1,9.5,1
+struck_while_stopped:hit_vehicle_other,5180,atob,1.6,0.9,0.11,0.18,155.2,28.2,Car (North-east block #2),Normal,2.60,-2.80,0.00,0.00,7.8,7.9,1,9.5,1
+struck_while_stopped:hit_vehicle_other,5395,atob,1.6,0.9,0.21,0.23,155.2,28.2,Car (North-east block #2),Normal,2.62,-2.79,0.00,0.00,7.8,7.9,1,9.5,1
+hit_pedestrian,3182,atob,-24.3,1.4,1.89,1.85,118.1,65.4,Shopper (crossing),Wander,2.66,-0.51,1.21,0.68,1.8,7.9,0,1.4,0
+hit_placed_obstacle,650,atob,-23.7,-116.7,3.44,3.47,43.3,50.1,RL random Parked car,,4.48,-1.61,0.00,0.00,3.8,7.9,0,3.3,0
+hit_placed_obstacle,657,random,37.6,114.6,2.64,2.69,28.6,22.2,RL random Parked car,,2.89,2.69,0.00,0.00,3.8,7.9,0,5.4,0
+hit_placed_obstacle,1705,random,-139.3,118.6,2.38,2.43,139.7,13.4,RL random Parked two-wheeler,,3.47,-0.70,0.00,0.00,2.4,3.9,0,1.4,0
+hit_pedestrian,736,random,-9.0,121.7,2.51,2.51,59.0,28.0,Jaywalker,Cross,-0.93,1.02,0.16,1.29,1.3,7.9,1,2.7,1
+hit_pedestrian,1087,random,-84.4,2.3,2.87,2.87,58.1,20.1,Shopper (crossing),Wander,-0.50,0.30,-0.55,-0.23,2.1,7.9,0,2.3,0
+struck_while_stopped:hit_vehicle_other,3759,random,-64.5,2.9,0.00,0.00,96.0,51.5,Car (Middle eastbound #7),Normal,4.83,-1.61,0.00,0.00,5.0,7.9,0,2.9,0
+struck_while_stopped:hit_vehicle_other,3836,random,-64.4,2.8,0.03,0.08,96.0,51.5,Car (Middle eastbound #7),Normal,4.55,-2.18,0.00,0.00,5.0,7.9,0,2.8,0
+hit_vehicle_other,3850,random,-64.3,2.8,0.66,0.67,96.0,51.5,Car (Middle eastbound #7),Normal,4.24,-2.59,0.00,0.00,5.0,7.9,0,2.8,0
+hit_placed_obstacle,4841,random,-28.6,117.4,2.00,1.91,210.8,42.5,RL random Parked two-wheeler,,3.29,0.59,0.00,0.00,2.0,7.9,0,2.6,0
+struck_while_stopped:hit_pedestrian,1474,random,-1.8,-25.7,0.16,0.16,40.3,15.9,Jaywalker,Cross,-2.37,0.81,-0.10,1.30,0.8,7.9,0,1.8,0
+hit_scenery,1475,random,-1.9,-25.5,0.16,7.61,40.5,15.9,Road 1-0 N,,-34.50,-1.67,0.00,0.00,0.0,7.9,0,1.9,0
+hit_vehicle_other,1924,random,-119.1,0.4,2.91,2.88,122.9,96.9,TwoWheeler (South-west block #3),Normal,1.74,1.89,0.00,0.00,7.7,7.9,1,10.2,1
+struck_while_stopped:hit_vehicle_other,3176,random,-44.9,120.9,0.34,0.40,108.9,48.1,Car (Outer ring clockwise #7),Normal,4.62,-1.83,0.00,0.00,2.3,7.9,0,0.9,0
+struck_while_stopped:hit_vehicle_other,4823,random,-44.8,120.6,0.17,0.22,108.7,48.1,Car (Outer ring clockwise #7),Normal,4.73,-1.56,0.00,0.00,2.3,7.9,0,0.6,0
+struck_while_stopped:hit_vehicle_other,5675,random,-44.8,120.5,0.08,0.15,108.7,48.1,Car (Outer ring clockwise #7),Normal,4.77,-1.47,0.00,0.00,2.3,7.9,0,0.5,0
+struck_while_stopped:hit_vehicle_other,2484,random,12.8,122.1,0.08,0.09,170.8,59.1,Ambulance (East half #1),Normal,4.59,-2.73,0.00,0.00,3.3,7.9,0,2.1,1
+struck_while_stopped:hit_vehicle_other,2512,random,12.8,122.1,0.08,0.11,170.8,59.1,Ambulance (East half #1),Normal,4.56,-2.79,0.00,0.00,3.4,7.9,0,2.1,1
+hit_placed_obstacle,3031,random,20.0,120.8,3.08,3.09,178.1,59.1,RL random Parked car,,3.91,-1.33,0.00,0.00,2.0,7.9,0,0.8,0
+struck_while_stopped:hit_vehicle_other,3588,atob,24.7,1.2,0.01,0.01,156.7,33.7,Car (Middle eastbound #7),CutIn,3.81,-1.97,0.00,0.00,2.9,3.9,0,1.2,0
+struck_while_stopped:hit_vehicle_other,3754,atob,24.7,1.0,0.03,0.02,156.6,33.7,Car (Middle eastbound #7),CutIn,3.88,-1.99,0.00,0.00,2.5,3.9,0,1.0,0
+hit_placed_obstacle,1925,atob,-156.3,-119.2,0.26,0.33,84.5,32.4,RL random Parked car,,4.50,-1.88,0.00,0.00,2.2,3.9,0,0.8,0

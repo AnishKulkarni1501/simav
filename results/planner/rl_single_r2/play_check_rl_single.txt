@@ -1,0 +1,34 @@
+RL, single road drive check in Assets/Scenes/TestTown.unity; route: Road route 168 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0        168           0  Manual controls || 
+  2.5   -89.4  -118.0   17.6  yes           2.0        162           0  RL policy | offset -1.4 m, 20 km/h || steer -0.33 accel +0.93 | leader Car gap 44.8 side +0.2 | kerb 5.0 centre 1.0 | L gap 99 clear | R gap 99 clear
+  4.5   -79.5  -117.6   16.5  yes           2.4        152           0  RL policy | offset +0.6 m, 17 km/h || steer +0.14 accel +0.78 |  | kerb 4.5 centre 1.5 | L gap 99 clear | R gap 35 clear
+  -- traffic moving 48
+  6.5   -71.8  -117.2   15.2  yes           2.8        144           0  RL policy | offset +0.7 m, 18 km/h || steer +0.17 accel +0.80 |  | kerb 4.2 centre 1.8 | L gap 99 clear | R gap 27 clear
+  8.5   -65.0  -117.1   11.1  yes           2.9        138           0  RL + OVERTAKING RULE | Following Car at 20.4 m [Broken-down car (blocking lane)] | route 138 m left, lane err -1.0 m | offset -1.0 m | pass -3.9 round Broken-down car (blocking lane) || steer -0.37 accel +1.00 | leader Car gap 20.3 side +1.5 | kerb 4.0 centre 2.0 | L gap 99 clear | R gap 13 clear
+ 10.5   -58.9  -117.0   10.5  yes           3.0        132           0  RL + OVERTAKING RULE | Following Car at 14.3 m [Broken-down car (blocking lane)] | route 132 m left, lane err -1.0 m | offset -1.1 m | pass -3.9 round Broken-down car (blocking lane) || steer -0.53 accel +1.00 | leader Car gap 14.3 side +1.2 | kerb 3.9 centre 2.1 | L gap 99 clear | R gap 0 busy
+ 12.5   -53.5  -116.4   12.3  yes           3.5        126           0  RL + OVERTAKING RULE | Following road route | route 126 m left, lane err -1.6 m | offset -3.1 m (passing) | pass -3.9 round Broken-down car (blocking lane) || steer -0.41 accel +1.00 |  | kerb 3.4 centre 2.6 | L gap 0 busy | R gap 8 clear
+ 14.5   -44.6  -114.8   18.7  yes           5.1        118           0  RL + OVERTAKING RULE | Approaching uncontrolled junction | route 118 m left, lane err -3.2 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane) || steer -0.48 accel +1.00 | leader Car gap 43.1 side -1.9 | kerb 1.7 centre 4.3 | L gap 0 busy | R gap 0 busy
+ 16.5   -33.9  -114.1   19.3  yes           5.9        106           0  RL + OVERTAKING RULE | Approaching uncontrolled junction | route 106 m left, lane err -4.0 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane) || steer -0.31 accel +1.00 | leader Car gap 30.9 side +2.0 | kerb 1.0 centre 5.0 | L gap 0 busy | R gap 29 busy
+ 18.5   -24.1  -114.3   11.4  yes           5.7         98           0  RL + OVERTAKING RULE | Yielding at uncontrolled junction (14 m): Car (West half #1) inside at (-7,-122) | route 98 m left, lane err -3.7 m | offset -2.0 m || steer +0.09 accel +0.72 |  | kerb 1.2 centre 4.7 | L gap 0 busy | R gap 13 clear
+ 20.5   -19.7  -115.2    3.3  yes           4.8         92           0  RL + OVERTAKING RULE | Yielding at uncontrolled junction (8 m): Car (East half #7) admitted at (16,-122) | route 92 m left, lane err -2.8 m || steer +0.33 accel +0.39 | leader Car gap 31.0 side -1.5 | kerb 2.1 centre 3.9 | L gap 0 busy | R gap 29 clear
+ 22.5   -17.9  -115.8    0.1  yes           4.2         90           0  RL + OVERTAKING RULE | Yielding at uncontrolled junction (6 m): Car (East half #7) inside at (10,-122) | route 90 m left, lane err -2.2 m || steer +0.37 accel -0.07 | leader Car gap 20.2 side -2.8 | kerb 2.7 centre 3.3 | L gap 0 busy | R gap 17 clear
+ 24.5   -17.9  -115.8    0.0  yes           4.2         90           0  RL + OVERTAKING RULE | Yielding at uncontrolled junction (6 m): Car (East half #7) inside at (2,-120) | route 90 m left, lane err -2.2 m || steer +0.51 accel -0.16 | leader Car gap 15.3 side -2.3 | kerb 2.7 centre 3.3 | L gap 0 busy | R gap 99 clear
+ 26.5   -17.9  -115.8    0.3  yes           4.2         90           0  RL + OVERTAKING RULE | Stopped behind Car at 17.7 m [Car (East half #7)] | route 90 m left, lane err -2.2 m || steer +0.19 accel +0.60 |  | kerb 2.7 centre 3.3 | L gap 0 busy | R gap 99 clear
+ 28.5   -14.9  -116.7    9.3  yes           3.3         88           0  RL + OVERTAKING RULE | Approaching uncontrolled junction | route 88 m left, lane err -1.3 m || steer +0.24 accel +1.00 |  | kerb 3.6 centre 2.3 | L gap 26 clear | R gap 99 clear
+ 30.5    -9.6  -117.5    9.6  yes           2.8         82           0  RL + OVERTAKING RULE | Following road route | route 82 m left, lane err -0.5 m || steer +0.12 accel +1.00 |  | kerb 2.0 centre 2.0 | L gap 0 busy | R gap 21 clear
+ 32.5    -4.8  -115.6    9.9  yes           7.4         76           0  RL + OVERTAKING RULE | Following road route | route 76 m left, lane err -1.1 m || steer +0.08 accel +1.00 |  | kerb 2.0 centre 2.0 | L gap 0 busy | R gap 99 clear
+ 34.5    -1.6  -108.9   17.1  yes           1.7         68           0  RL + OVERTAKING RULE | Following road route | route 68 m left, lane err +0.4 m || steer -0.18 accel +1.00 |  | kerb 2.0 centre 2.0 | L gap 0 busy | R gap 1 clear
+  -- traffic moving 43
+ 36.5    -1.2   -98.4   20.3  yes           1.2         58           0  RL + OVERTAKING RULE | Following road route | route 58 m left, lane err +0.8 m || steer -0.11 accel +1.00 |  | kerb 5.7 centre 0.2 | L gap 99 clear | R gap 41 clear
+ 38.5    -1.7   -87.0   19.8  yes           1.7         46           0  RL + OVERTAKING RULE | Following road route | route 46 m left, lane err +0.3 m || steer -0.14 accel +0.70 | leader Pedestrian gap 29.3 side +2.7 | kerb 5.2 centre 0.8 | L gap 99 clear | R gap 29 clear
+ 40.5    -2.1   -76.8   17.4  yes           2.1         36           0  RL policy | offset -0.3 m, 17 km/h || steer -0.07 accel +0.76 | leader Pedestrian gap 19.2 side -0.1 | kerb 4.8 centre 1.2 | L gap 99 clear | R gap 13 clear
+ 42.5    -2.2   -66.6   20.1  yes           2.2         26           0  RL policy | offset +0.0 m, 22 km/h || steer +0.00 accel +1.00 |  | kerb 4.7 centre 1.3 | L gap 9 clear | R gap 99 busy
+ 44.5    -2.5   -56.3   18.2  yes           2.4         16           0  RL policy | offset -1.5 m, 19 km/h || steer -0.35 accel +0.85 | leader Car gap 35.7 side +2.7 | kerb 4.5 centre 1.5 | L gap 26 clear | R gap 36 clear
+ 46.5    -2.9   -46.4   14.7  yes           2.9          6           0  RL policy | offset +0.0 m, 22 km/h || steer +0.00 accel +1.00 |  | kerb 4.0 centre 2.0 | L gap 16 clear | R gap 26 clear
+RESULT: reached B in 47 s with 0 collision(s).
+Scenario director staged 1 event(s):
+  34s Bike overtaking from the left: TwoWheeler (South-west block #3)
+Traffic agents: 56; stopped > 60 s: 0 
+Agent overlap samples: 0 (0 pairs) 
+RL overtaking rule: took over from the policy 1 time(s)

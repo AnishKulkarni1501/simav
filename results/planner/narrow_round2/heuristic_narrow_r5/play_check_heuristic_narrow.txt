@@ -1,0 +1,181 @@
+Heuristic, narrow street drive check in Assets/Scenes/TestTown.unity; route: Road route 204 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5  -238.0   104.0    0.0  yes           2.0        204           0  Manual controls
+  2.5  -238.0   100.8   11.3  yes           2.0        200           0  Residential: 20 km/h | route 200 m left, lane err +0.0 m
+  4.5  -238.0    92.6   16.9  yes           2.0        192           0  Residential: 20 km/h | route 192 m left, lane err +0.0 m
+  -- traffic moving 47
+  6.5  -238.0    83.0   17.2  yes           2.0        184           0  Following Car at 22.5 m [Parked car] | route 184 m left, lane err +0.0 m | no pass: +1.8 gap 7
+  8.5  -238.0    73.9   14.8  yes           2.0        174           0  Following Car at 13.4 m [Parked car] | route 174 m left, lane err +0.0 m | no pass: +1.8 gap 0
+ 10.5  -238.0    67.3    6.5  yes           2.0        168           0  Following Car at 6.7 m [Parked car] | route 168 m left, lane err +0.0 m | pass +1.8 via oncoming round Parked car
+ 12.5  -238.8    63.4   10.7  yes           1.2        164           0  Following Pedestrian at 17.9 m [Resident] | route 164 m left, lane err +0.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 14.5  -239.7    55.8   14.8  yes           0.3        156           0  Following Car at 18.1 m [Parked car] | route 156 m left, lane err +1.7 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 16.5  -239.8    50.0    7.8  yes           0.2        150           0  Speed breaker in 2 m | route 150 m left, lane err +1.8 m | offset +0.7 m
+ 18.5  -239.3    45.5   10.5  yes           0.7        146           0  Following Animal at 17.4 m [Stray dog] | route 146 m left, lane err +1.3 m
+ 20.5  -238.5    38.0   15.8  yes           1.5        138           0  Following Car at 24.1 m [Parked car] | route 138 m left, lane err +0.5 m | pass +1.8 via oncoming round Parked car
+ 22.5  -238.8    33.7    5.3  yes           1.3        134           0  Following Animal at 5.6 m [Stray dog] | route 134 m left, lane err +0.7 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 24.5  -239.2    31.4    6.0  yes           0.8        132           0  Residential: 20 km/h | route 132 m left, lane err +1.2 m | offset +1.4 m
+ 26.5  -239.2    25.6   12.7  yes           0.8        126           0  Following Car at 11.8 m [Parked car] | route 126 m left, lane err +1.2 m | no pass: +1.8 oncoming
+ 28.5  -238.7    19.8    7.3  yes           1.3        120           0  Following Car at 5.9 m [Parked car] | route 120 m left, lane err +0.7 m | no pass: +1.8 oncoming
+ 30.5  -238.5    17.4    2.1  yes           1.5        118           0  Following Car at 3.5 m [Parked car] | route 118 m left, lane err +0.5 m | no pass: +1.8 gap 14
+ 32.5  -238.5    16.7    0.8  yes           1.5        116           0  Stopped behind Car at 2.8 m [Parked car] | route 116 m left, lane err +0.4 m | no pass: +1.8 gap 13
+ 34.5  -238.5    16.5    0.3  yes           1.5        116           0  Stopped behind Car at 2.6 m [Parked car] | route 116 m left, lane err +0.4 m | no pass: +1.8 parked 17<16
+  -- traffic moving 45
+ 36.5  -238.5    16.5    0.1  yes           1.5        116           0  Stopped behind Car at 2.6 m [Parked car] | route 116 m left, lane err +0.4 m | no pass: +1.8 gap 13
+ 38.5  -238.5    16.4    0.0  yes           1.5        116           0  Stopped behind Car at 2.5 m [Parked car] | route 116 m left, lane err +0.4 m | pass +1.8 via oncoming round Parked car
+ 40.5  -238.5    16.7    3.7  yes           1.5        116           0  Backing up to get round an obstacle
+ 42.5  -238.6    20.0    6.1  yes           1.4        116           0  Backing up to get round an obstacle
+ 44.5  -237.9    23.0    2.7  yes           2.1        116           0  Residential: 20 km/h | route 116 m left, lane err -0.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 46.5  -238.4    21.2    9.2  yes           1.6        116           0  Residential: 20 km/h | route 116 m left, lane err +0.4 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 48.5  -239.6    14.0   15.7  yes           0.4        114           0  Following Car at 23.6 m [Parked car] | route 114 m left, lane err +1.6 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 50.5  -239.9     5.0   17.3  yes           0.0        106           0  Residential: 20 km/h | route 106 m left, lane err +1.9 m | offset +1.4 m
+ 52.5  -239.3    -4.7   17.4  yes           0.7         96           0  Following Car at 23.8 m [Parked car] | route 96 m left, lane err +1.3 m | pass +1.8 via oncoming round Parked car
+ 54.5  -238.6   -13.9   15.4  yes           1.4         86           0  Following Car at 14.6 m [Parked car] | route 86 m left, lane err +0.6 m | offset +0.3 m | pass +1.8 via oncoming round Parked car
+ 56.5  -239.0   -20.0   11.6  yes           1.1         80           0  Residential: 20 km/h | route 80 m left, lane err +1.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 58.5  -239.8   -28.0   16.0  yes           0.3         72           0  Following Car at 20.2 m [Parked car] | route 72 m left, lane err +1.7 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 60.5  -240.0   -36.9   15.6  yes           0.0         64           0  Following AutoRickshaw at 16.2 m [AutoRickshaw (Residential #4)] | route 64 m left, lane err +1.9 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 62.5  -239.6   -43.4    7.8  yes           0.4         56           0  Following Car at 22.7 m [Parked car] | route 56 m left, lane err +1.6 m | no pass: +1.8 gap 20
+ 64.5  -238.9   -47.8    9.7  yes           1.1         52           0  Following Car at 18.2 m [Parked car] | route 52 m left, lane err +0.9 m | no pass: +1.8 oncoming
+  -- traffic moving 40
+ 66.5  -238.2   -54.7   13.3  yes           1.8         46           0  Following Car at 11.5 m [Parked car] | route 46 m left, lane err +0.2 m | no pass: +1.8 oncoming
+ 68.5  -238.0   -60.4    6.9  yes           2.0         40           0  Following Car at 5.7 m [Parked car] | route 40 m left, lane err +0.0 m | no pass: +1.8 oncoming
+ 70.5  -238.0   -62.6    2.3  yes           2.0         38           0  Following Car at 3.5 m [Parked car] | route 38 m left, lane err +0.0 m | no pass: +1.8 gap 10
+ 72.5  -238.1   -63.2    0.0  yes           1.9         36           0  Stopped behind Animal at 0.3 m [Stray dog] | route 36 m left, lane err +0.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 74.5  -238.1   -63.2    0.0  yes           1.9         36           0  Stopped behind Animal at 0.4 m [Stray dog] | route 36 m left, lane err +0.0 m | no pass: -0.4 gap 3 +3.2 gap 2
+ 76.5  -238.1   -63.3    0.5  yes           1.9         36           0  Stopped behind Car at 2.7 m [Parked car] | route 36 m left, lane err +0.0 m | offset +1.0 m (passing) | pass +1.8 via oncoming round Parked car
+ 78.5  -238.2   -64.0    3.1  yes           1.8         36           0  Following Car at 19.7 m [Parked car] | route 36 m left, lane err +0.2 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 80.5  -239.1   -67.5    0.1  yes           0.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err +1.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 82.5  -239.1   -67.2    3.6  yes           0.9         32           0  Backing up to get round an obstacle
+ 84.5  -238.2   -64.1    6.0  yes           1.8         32           0  Backing up to get round an obstacle
+ 86.5  -237.0   -61.7    0.2  yes           3.0         32           0  Residential: 20 km/h | route 32 m left, lane err -1.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 88.5  -238.2   -64.7    8.7  yes           1.9         32           0  Following Car at 1.0 m [Parked car] | route 32 m left, lane err +0.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 90.5  -238.3   -65.1    1.1  yes           1.7         32           0  Backing up to get round an obstacle
+ 92.5  -237.3   -62.3    6.1  yes           2.6         32           0  Backing up to get round an obstacle
+ 94.5  -236.9   -61.3    3.9  yes           3.1         32           0  Residential: 20 km/h | route 32 m left, lane err -1.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+  -- traffic moving 33
+     stuck 30s AutoRickshaw (Middle eastbound #6): Normal v=0 lat=-0.1 leader=Table(Static) gap=1.9 at=(-59,6)
+     stuck 56s TwoWheeler (West half #4): Normal v=0 lat=+0.0 leader=TwoWheeler (West half #5)(TwoWheeler) gap=1.0 junction-stop=4.0 at=(-18,122)
+     stuck 62s TwoWheeler (West half #5): Normal v=0 lat=+0.0 junction-stop=1.0 at=(-15,122)
+     stuck 44s AutoRickshaw (West half #3): Normal v=0 lat=-0.6 leader=TwoWheeler (West half #4)(TwoWheeler) gap=1.9 junction-stop=8.2 at=(-22,123)
+     stuck 52s Bus (Middle eastbound #8): Normal v=0 lat=+0.0 leader=Hand cart(Static) gap=0.0 at=(-44,6)
+     stuck 56s Truck (Outer ring clockwise #1): Normal v=0 lat=+0.0 junction-stop=2.0 at=(-15,126)
+ 96.5  -238.2   -65.3    0.0  yes           1.8         32           0  Stopped behind Car at 0.1 m [Parked car] | route 32 m left, lane err +0.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 98.5  -238.1   -65.0    3.8  yes           1.9         32           0  Backing up to get round an obstacle
+100.5  -237.2   -61.9    6.0  yes           2.8         32           0  Backing up to get round an obstacle
+102.5  -237.0   -61.4    5.1  yes           3.0         32           0  Residential: 20 km/h | route 32 m left, lane err -1.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+104.5  -238.1   -65.3    0.2  yes           1.9         32           0  Stopped behind Car at 0.2 m [Parked car] | route 32 m left, lane err +0.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+106.5  -238.0   -64.9    5.1  yes           2.0         32           0  Backing up to get round an obstacle
+108.5  -237.1   -61.6    6.1  yes           2.9         32           0  Backing up to get round an obstacle
+110.5  -237.1   -61.5    1.2  yes           2.9         32           0  Following Animal at 2.7 m [Stray dog] | route 32 m left, lane err -0.9 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+112.5  -237.5   -62.9    7.8  yes           2.6         32           0  Residential: 20 km/h | route 32 m left, lane err -0.6 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+114.5  -238.0   -65.1    0.0  yes           2.0         32           0  Stopped behind Car at 0.4 m [Parked car] | route 32 m left, lane err +0.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+116.5  -237.6   -63.4    6.1  yes           2.4         32           0  Backing up to get round an obstacle
+118.5  -236.9   -60.6    1.2  yes           3.1         32           0  Residential: 20 km/h | route 32 m left, lane err -1.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+120.5  -237.6   -63.2   10.4  yes           2.5         32           0  Residential: 20 km/h | route 32 m left, lane err -0.5 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+122.5  -238.0   -65.3    0.0  yes           2.0         32           0  Stopped behind Animal at 0.0 m [Stray dog] | route 32 m left, lane err +0.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+124.5  -237.6   -63.4    6.0  yes           2.4         32           0  Backing up to get round an obstacle
+  -- traffic moving 43
+126.5  -236.9   -60.6    1.5  yes           3.1         32           0  Residential: 20 km/h | route 32 m left, lane err -1.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+128.5  -237.5   -63.0   10.2  yes           2.6         32           0  Residential: 20 km/h | route 32 m left, lane err -0.5 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+130.5  -238.0   -65.3    0.0  yes           2.0         32           0  Stopped behind Car at 0.3 m [Parked car] | route 32 m left, lane err +0.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+132.5  -237.6   -63.4    6.0  yes           2.4         32           0  Backing up to get round an obstacle
+134.5  -236.9   -60.5    1.9  yes           3.1         32           0  Residential: 20 km/h | route 32 m left, lane err -1.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+136.5  -237.1   -61.1    1.4  yes           2.9         32           0  Following Animal at 3.3 m [Stray dog] | route 32 m left, lane err -1.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+138.5  -237.2   -61.6    2.9  yes           2.8         32           0  Residential: 20 km/h | route 32 m left, lane err -0.9 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+140.5  -238.0   -64.9    0.2  yes           2.0         32           0  Stopped behind Car at 0.6 m [Parked car] | route 32 m left, lane err -0.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+142.5  -237.9   -64.4    4.9  yes           2.1         32           0  Backing up to get round an obstacle
+144.5  -237.1   -61.2    6.1  yes           2.9         32           0  Backing up to get round an obstacle
+146.5  -237.3   -62.0    2.7  yes           2.8         32           0  Following Car at 3.8 m [Parked car] | route 32 m left, lane err -0.8 m | no pass: +1.8 oncoming
+148.5  -237.3   -62.1    0.0  yes           2.7         32           0  Stopped behind Animal at 1.7 m [Stray dog] | route 32 m left, lane err -0.8 m | no pass: +1.8 oncoming
+150.5  -237.4   -62.6    4.3  yes           2.6         32           0  Following Car at 21.3 m [Parked car] | route 32 m left, lane err -0.7 m | offset +1.8 m (passing) | pass +2.3 via oncoming round Stray dog
+152.5  -238.0   -64.9    0.0  yes           2.0         32           0  Stopped behind Car at 0.5 m [Parked car] | route 32 m left, lane err -0.1 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+154.5  -237.6   -63.6    6.0  yes           2.3         32           0  Backing up to get round an obstacle
+  -- traffic moving 41
+156.5  -236.9   -60.7    2.2  yes           3.1         32           0  Residential: 20 km/h | route 32 m left, lane err -1.1 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+158.5  -237.5   -62.8    9.7  yes           2.6         32           0  Residential: 20 km/h | route 32 m left, lane err -0.6 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+160.5  -238.1   -65.2    0.0  yes           1.9         32           0  Stopped behind Animal at 0.0 m [Stray dog] | route 32 m left, lane err +0.1 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+162.5  -237.6   -63.5    6.1  yes           2.3         32           0  Backing up to get round an obstacle
+164.5  -237.0   -60.9    1.3  yes           3.0         32           0  Following Animal at 4.0 m [Stray dog] | route 32 m left, lane err -1.1 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+166.5  -237.5   -62.7    8.8  yes           2.6         32           0  Residential: 20 km/h | route 32 m left, lane err -0.6 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+168.5  -238.1   -65.2    0.0  yes           1.9         32           0  Stopped behind Car at 0.2 m [Parked car] | route 32 m left, lane err +0.1 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+170.5  -237.7   -63.5    6.1  yes           2.3         32           0  Backing up to get round an obstacle
+172.5  -236.9   -60.6    2.3  yes           3.1         32           0  Residential: 20 km/h | route 32 m left, lane err -1.1 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+174.5  -237.5   -62.7    9.6  yes           2.5         32           0  Residential: 20 km/h | route 32 m left, lane err -0.6 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+176.5  -238.2   -65.2    0.0  yes           1.8         32           0  Stopped behind Car at 0.1 m [Parked car] | route 32 m left, lane err +0.1 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+178.5  -237.7   -63.6    6.1  yes           2.3         32           0  Backing up to get round an obstacle
+180.5  -236.9   -60.6    2.5  yes           3.1         32           0  Residential: 20 km/h | route 32 m left, lane err -1.1 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+182.5  -237.4   -62.5    9.1  yes           2.6         32           0  Following AutoRickshaw at 24.5 m [AutoRickshaw (Residential #1)] | route 32 m left, lane err -0.6 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+184.5  -238.2   -65.1    0.0  yes           1.8         32           0  Stopped behind Car at 0.2 m [Parked car] | route 32 m left, lane err +0.1 m | offset +2.3 m (passing) | pass +2.3 via oncoming round Stray dog
+  -- traffic moving 34
+186.5  -237.7   -63.6    6.1  yes           2.3         32           0  Backing up to get round an obstacle
+188.5  -237.0   -61.1    1.1  yes           3.0         32           0  Residential: 20 km/h | route 32 m left, lane err -1.0 m | offset +1.6 m
+190.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+192.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+194.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+196.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+198.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+200.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+202.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+204.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+206.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 2
+208.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+210.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+212.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+214.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+  -- traffic moving 39
+     stuck 66s Car (Residential #2): Normal v=0 lat=+0.0 leader=Parked car(Car) gap=1.9 at=(-242,-58)
+     stuck 22s Car (West half #6): Normal v=0 lat=+0.0 junction-stop=2.1 at=(2,-104)
+     stuck 22s AutoRickshaw (Residential #1): Normal v=0 lat=+0.0 leader=Car (Residential #2)(Car) gap=1.8 at=(-242,-63)
+     stuck 172s Bus (Middle eastbound #8): Normal v=0 lat=+0.0 leader=Hand cart(Static) gap=0.0 at=(-44,6)
+216.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+218.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 12
+220.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+222.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+224.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 14
+226.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 2
+228.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+230.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+232.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+234.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+236.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+238.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 2
+240.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 3
+242.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+244.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+  -- traffic moving 34
+246.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+248.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 2
+250.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 3
+252.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+254.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+256.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+258.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+260.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+262.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+264.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+266.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 2
+268.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+270.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+272.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+274.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+  -- traffic moving 44
+276.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+278.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+280.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 gap 2
+282.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+284.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+286.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+288.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+290.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+292.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+294.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+296.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+298.5  -237.1   -61.1    0.0  yes           2.9         32           0  Stopped behind Car at 0.0 m [Parked car] | route 32 m left, lane err -1.0 m | no pass: +1.8 oncoming
+RESULT: did NOT reach B within 300 s (32 m left).
+Scenario director staged 5 event(s):
+  63s Bike overtaking from the left: TwoWheeler (North-east block #1)
+  121s Bike overtaking from the left: TwoWheeler (South-west block #3)
+  129s Bike overtaking from the left: TwoWheeler (Outer ring anticlockwise #3)
+  154s Bike overtaking from the left: TwoWheeler (West half #4)
+  183s Bike overtaking from the left: TwoWheeler (West half #7)
+Traffic agents: 56; stopped > 60 s: 7 TwoWheeler (West half #5), Truck (Outer ring clockwise #1), Bus (Middle eastbound #8), Car (Residential #2), AutoRickshaw (Residential #1), AutoRickshaw (Residential #4), AutoRickshaw (Residential #3)
+Agent overlap samples: 0 (0 pairs) 

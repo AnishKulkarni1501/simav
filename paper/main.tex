@@ -1,0 +1,745 @@
+% Capstone 174 -- revised draft (v2). See REVIEW.md for the audit behind every change.
+% Build: pdflatex main && bibtex main && pdflatex main && pdflatex main (or upload the folder to Overleaf/arXiv).
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{subcaption}
+\usepackage{cite}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{cleveref}
+
+% Status labels for unverified or unfinished items (see REVIEW.md, Output 5).
+\newcommand{\tbv}{\textcolor{red}{[TO BE VERIFIED]}}
+\newcommand{\impl}{\textcolor{red}{[IMPLEMENTATION PENDING]}}
+\newcommand{\pend}{\textcolor{red}{[EXPERIMENTAL RESULTS PENDING]}}
+\newcommand{\refv}{\textcolor{red}{[REFERENCE VERIFICATION REQUIRED]}}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\title{Simulating AI based Autonomous Vehicle Environments for India}
+
+\author{
+  Anish Kulkarni \and \todo{co-authors} \\
+  \todo{Department, Institution} \\
+  \texttt{\todo{email}}
+}
+\date{Draft v2 --- \today}
+
+\begin{document}
+\maketitle
+
+% ===========================================================================================
+\begin{abstract}
+Indian urban traffic combines mixed vehicle classes, weak lane discipline, sudden cut-ins and
+irregular pedestrian and animal crossings, making scene interpretation the central difficulty
+for an automated driver. Vision-language models (VLMs) offer general visual reasoning, and
+computer-use agents operate software through screenshots and keyboard input, but whether such
+an agent can navigate dense heterogeneous traffic from the rendered screen alone, acting through
+bounded key presses, is untested. We present the design of a screen-grounded VLM driving agent
+and the testbed and protocol to evaluate it. The testbed is a code-generated Unity town with 56
+behaviour-driven traffic agents, pedestrians, animals, scripted hazards, automatic perception
+ground truth and headless drive checks. Perception uses two YOLO detectors behind a Python
+service: a YOLOv5m fine-tuned on the India Driving Dataset (mAP@0.5 0.422 on its validation
+split) and a COCO-pretrained YOLOv8-L deployed in the simulator (80.5\% precision, 62.8\% recall
+on 106 simulated frames with class-compatible matching; 50.3\% and 39.2\% with exact classes).
+The agent observes a Unity screenshot, optionally with YOLO detections, and returns a structured
+action that a keyboard driver executes as timed W/A/S/D/Space holds. We define a rule-based
+baseline, screenshot-only and screenshot-plus-detection conditions, nine scenario types, and
+metrics for completion, safety and latency. In a preliminary single run the baseline completed
+the 1.3\,km route; VLM-agent results are pending.
+\end{abstract}
+
+% ===========================================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Most automated-driving software and the simulators used to develop it assume structured traffic:
+vehicles keep to lanes, junctions follow signals or clear priority rules, and pedestrians cross
+at marked crossings~\cite{dosovitskiy2017carla}. Indian city roads violate these assumptions at
+the same time~\cite{varma2019idd}. Cars, buses, trucks, autorickshaws, motorcycles and bicycles
+share the carriageway; two-wheelers filter between lanes and pass on either side; buses and
+autorickshaws stop wherever a passenger waits; signals may be dark; and pedestrians, street
+vendors and animals occupy the road. In such scenes, deciding \emph{what is happening and what
+to do} is harder than tracking a path.
+
+Large vision-language models have shown general scene understanding and are being studied as
+driving planners~\cite{tian2024drivevlm,sima2024drivelm,shao2024lmdrive,xu2025drivegpt4v2,jiang2025vlasurvey}.
+Separately, \emph{computer-use agents} operate unmodified software through screenshots and
+keyboard and mouse actions~\cite{xie2024osworld,tan2025cradle,anthropic2026computeruse}. Combining
+the two gives an agent that drives a simulator the way a human player does: it looks at the
+screen and presses keys. Such an agent needs no access to simulator internals, but it acts at the
+latency of model inference (seconds), with discrete inputs, and with no guarantee that its
+reading of the scene is right. Whether that is enough to navigate dense, rule-bending traffic is
+an open, testable question.
+
+This paper defines that question and the apparatus to answer it. The central research question
+is: \emph{can a vision-capable LLM navigate heterogeneous Indian traffic scenarios through
+screenshot feedback and bounded computer-use actions, and does supplementary YOLO detection
+information improve its performance?} We investigate:
+
+\begin{description}
+  \item[RQ1] Can a screen-grounded VLM agent complete simulated Indian-traffic scenarios using
+             screenshot feedback and bounded keyboard actions?
+  \item[RQ2] Does adding structured YOLO detections to the screenshot improve its navigation
+             outcomes compared with the screenshot alone?
+  \item[RQ3] How do decision latency, screenshot interval and key-hold duration affect completion
+             and safety?
+  \item[RQ4] How does the agent compare with a rule-based autopilot on identical scenarios?
+\end{description}
+
+\paragraph{Contributions.}
+We separate contributions that exist now from those that depend on experiments still to run.
+\emph{Engineering contributions (implemented):}
+(i) a code-generated Unity testbed of heterogeneous Indian-style traffic with automatic detection
+ground truth and headless drive checks (\cref{sec:testbed});
+(ii) a detection service with an IDD fine-tuned model and a deployed COCO model, and a
+simulator-ground-truth evaluation protocol (\cref{sec:perception});
+(iii) an API-based LLM driver with a Unity-side safety layer, which is the precursor of the
+proposed agent (\cref{sec:apidriver}).
+\emph{Research contributions (subject to the experiments of \cref{sec:method}):}
+(iv) the design of a screen-grounded VLM agent with an explicit keyboard-execution and safety
+interface (\cref{sec:agent});
+(v) a closed-loop comparison of screenshot-only and screenshot-plus-detection agents against a
+rule-based baseline \pend; and
+(vi) an analysis of latency and action duration, and a taxonomy of failures \pend.
+We do not claim that LLM-based driving is new, nor that the simulation reproduces real Indian
+roads.
+
+% ===========================================================================================
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Driving in heterogeneous traffic and the India Driving Dataset}
+Driving benchmarks and simulators were largely built around lane-disciplined traffic in Europe,
+North America and East Asia~\cite{dosovitskiy2017carla,shah2018airsim}. The India Driving Dataset
+(IDD)~\cite{varma2019idd} was collected to study ``unstructured'' roads: its segmentation release
+contains 10{,}004 finely annotated images with 34 classes from 182 drive sequences on Indian
+roads, with a label set expanded beyond Cityscapes to cover classes such as autorickshaw. A separate IDD detection release provides bounding boxes
+\refv. Real datasets support open-loop perception studies but cannot evaluate a driver's
+\emph{decisions}, because the recorded scene does not react to them; that requires closed-loop
+simulation.
+
+\subsection{Object detection}
+One-stage YOLO detectors~\cite{jocher2023yolov8,jocher2020yolov5} are widely used where inference
+must be fast on modest hardware. We use the Ultralytics implementations because they run in real
+time on a 6\,GB laptop GPU and support fine-tuning from COCO~\cite{lin2014coco} weights. We make
+no claim that YOLO is the most accurate choice; transformer-based and newer YOLO variants are
+alternatives. COCO lacks India-specific classes (autorickshaw), which motivates fine-tuning on
+IDD.
+
+\subsection{LLMs, VLMs and VLAs for driving}
+LLM-based driving work falls into three groups.
+\emph{Language-level decision makers} reason over a textual scene description and pass a decision
+to a conventional controller: Drive Like a Human~\cite{fu2024drive} uses GPT-3.5 for closed-loop
+decisions in a highway simulator; LanguageMPC~\cite{sha2023languagempc} maps LLM decisions to
+the parameters of a model-predictive controller; GPT-Driver~\cite{mao2023gptdriver} casts motion
+planning as language modelling of trajectory coordinates on nuScenes.
+\emph{Vision-language planners} take camera images: DriveVLM~\cite{tian2024drivevlm} chains scene
+description, analysis and hierarchical planning, and pairs the VLM with a conventional stack for
+real-time operation (DriveVLM-Dual); DriveLM~\cite{sima2024drivelm} structures reasoning as graph
+visual question answering on nuScenes and CARLA.
+\emph{Closed-loop end-to-end models} produce control directly: LMDrive~\cite{shao2024lmdrive}
+follows language instructions in CARLA; DriveGPT4-V2~\cite{xu2025drivegpt4v2} reports strong
+results on CARLA Longest6. Jiang et al.~\cite{jiang2025vlasurvey} survey these
+vision-language-action (VLA) models and list robustness, real-time efficiency and formal
+verification as open problems. Bench2ADVLM~\cite{zhang2025bench2advlm} evaluates driving VLMs in
+closed loop and finds their closed-loop performance limited.
+
+\subsection{Computer-use and embodied agents}
+Computer-use agents act through the same interface as a human: screenshots in, keyboard and mouse
+out. OSWorld~\cite{xie2024osworld} benchmarks such agents on 369 desktop tasks and found the best
+model at release succeeded on 12.24\% against over 72\% for humans, mostly failing on GUI
+grounding. Cradle~\cite{tan2025cradle} plays commercial games, including Red Dead Redemption~2,
+from screenshots by generating keyboard and mouse actions. Commercial computer-use tools expose
+actions such as \texttt{screenshot}, \texttt{key} and \texttt{hold\_key} with a duration, but the
+\emph{client application} executes every action~\cite{anthropic2026computeruse}. This differs from
+an LLM returning JSON to a vehicle API: the agent must ground its decisions in pixels, and timing,
+window focus and key release become part of the control problem.
+
+\subsection{Closed-loop evaluation and safety}
+Open-loop metrics (trajectory error on logged data) correlate poorly with driving outcomes;
+closed-loop evaluation in simulation with route completion, infractions and collisions is the
+standard alternative~\cite{dosovitskiy2017carla,shao2024lmdrive,zhang2025bench2advlm}. For LLM
+drivers, latency is a first-order concern: the scene changes during inference, so many systems
+pair the model with a fast conventional layer~\cite{tian2024drivevlm,sha2023languagempc}. Our
+design follows this pattern with a local safety layer, and makes latency an explicit experimental
+variable (RQ3).
+
+\begin{table}[t]
+  \centering\small
+  \caption{Comparison with related work. ``Interface'' is how the model's decision reaches the
+  vehicle or application.}
+  \label{tab:related}
+  \begin{tabularx}{\linewidth}{@{}p{2.1cm}p{1.9cm}p{2.1cm}p{2.3cm}Y@{}}
+    \toprule
+    Work & Perception input & Decision / interface & Evaluation & Limitation relevant here \\
+    \midrule
+    Drive Like a Human~\cite{fu2024drive} & Text scene description & LLM decision $\to$ simulator API & Closed loop, highway sim & No images; structured traffic \\
+    LanguageMPC~\cite{sha2023languagempc} & Text & LLM $\to$ MPC parameters & Closed loop, sim & Needs a model-based controller \\
+    GPT-Driver~\cite{mao2023gptdriver} & Text (perception outputs) & Trajectory as text & Open loop, nuScenes & Open loop only \\
+    DriveVLM~\cite{tian2024drivevlm} & Multi-view images & VLM plan + conventional planner & Open loop, nuScenes/SUP-AD; vehicle demo & Purpose-built pipeline \\
+    DriveLM~\cite{sima2024drivelm} & Images & Graph VQA $\to$ plan & nuScenes, CARLA & API-level integration \\
+    LMDrive~\cite{shao2024lmdrive} & Cameras + LiDAR & Language-conditioned control & Closed loop, CARLA & Trained end to end \\
+    DriveGPT4-V2~\cite{xu2025drivegpt4v2} & Cameras & Closed-loop control & CARLA Longest6 & Trained; Western-style towns \\
+    Bench2ADVLM~\cite{zhang2025bench2advlm} & Images & VLM command $\to$ mid-level control & Closed loop benchmark & Finds weak closed-loop results \\
+    OSWorld~\cite{xie2024osworld} & Screenshots & Keyboard/mouse & 369 desktop tasks & Not driving \\
+    Cradle~\cite{tan2025cradle} & Screenshots & Generated keyboard/mouse code & Games, software & No safety-critical metrics \\
+    \midrule
+    \textbf{This work} & Screenshot $\pm$ YOLO boxes & JSON action $\to$ timed key holds & Closed loop, Unity, Indian-style traffic & Discrete, slow control; simulation only \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\Cref{tab:related} positions our study: it combines the screen-and-keyboard interface of
+computer-use agents with the closed-loop, safety-oriented evaluation of driving work, in
+heterogeneous traffic that none of the driving works target.
+
+% ===========================================================================================
+\section{Problem Formulation}
+\label{sec:problem}
+
+\paragraph{Environment.}
+A simulated town $\mathcal{E}$ with an ego vehicle, a route $R$ of length $L_R$ from start $A$ to
+destination $B$, and other road users whose behaviour depends on the ego vehicle's.
+
+\paragraph{Decision loop.}
+The agent acts in discrete decision steps $k=1,2,\dots$. At step $k$ it receives an observation
+$o_k$ and returns an action $a_k$; the environment evolves in real time while the model
+computes, and while the action executes. We do \emph{not} formulate this as a Markov decision
+process solved by learning: the agent is a fixed, pre-trained model used through prompting.
+
+\paragraph{Observation.}
+Screenshot-only condition: $o_k = (I_k, g)$, where $I_k$ is the Unity Game-view image captured at
+time $t_k$ and $g$ the textual goal (follow the road to the destination; obey signals; avoid
+collisions). Screenshot-plus-detection condition: $o_k=(I_k, D_k, g)$, where
+$D_k=\{(c_j, b_j, s_j)\}$ lists YOLO classes, image-space boxes and confidences for the same
+frame. Boxes are image-space quantities and are not treated as metric distances.
+
+\paragraph{Action.}
+$a_k = (K_k, \tau_k, m_k, r_k)$: a set of keys $K_k \subseteq \{\mathrm{W,A,S,D,Space}\}$
+(never W with S, or A with D), a hold duration $\tau_k \in [\tau_{\min}, \tau_{\max}]$, a manoeuvre
+label $m_k$ (e.g.\ \textit{follow}, \textit{turn\_left}, \textit{yield}, \textit{stop}) and a short
+reason $r_k$. The vehicle responds through its existing controller (\cref{sec:vehicle}).
+
+\paragraph{Objectives and constraints.}
+Reach $B$ within a time limit $T_{\max}$; avoid collisions and leaving the road; stop for red
+signals, pedestrians and animals in the path; yield to emergency vehicles. Speed is secondary.
+
+% ===========================================================================================
+\section{Testbed and Perception}
+\label{sec:testbed}
+
+\subsection{Simulation environment}
+The testbed runs in Unity 6 (6000.3.10f1) with the Universal Render Pipeline. Road geometry
+comes from the MB Road System package, which provides spline roads, junctions and path finding
+over the road graph.
+
+\paragraph{Town.}
+An editor script generates the scene from code (\texttt{TestTownBuilder}): a $3\times3$ grid of
+four-way junctions joined by four-lane roads, blocks of buildings, raised kerbed sidewalks, stop
+lines, and narrow two-lane residential streets on the western edge (\cref{fig:town}). Traffic
+drives on the left. Regenerating the scene from code makes scenario configurations
+version-controlled and reproducible.
+
+\paragraph{Ego vehicle.}
+\label{sec:vehicle}
+\texttt{CarsController} drives a Rigidbody car on four WheelColliders. In manual mode W/S give
+throttle and reverse, A/D steer, and Space brakes, read through Unity's input system (W/S via the
+vertical axis, A/D via the horizontal axis, Space via \texttt{Input.GetKey}). The same component
+offers heuristic, LLM and RL driving modes; keyboard input overrides any of them while a key is
+held. A forward cabin camera renders the driver's view; a chase camera gives the view in
+\cref{fig:ego}.
+
+\paragraph{Road users.}
+A shared registry holds every road user, hazard, speed zone and junction. 56 traffic agents
+(cars, taxis, vans, autorickshaws, motorcycles, scooters, buses, trucks, ambulances) follow lane
+paths baked onto the road network, with Intelligent Driver Model car-following~\cite{treiber2000idm}
+against every registered actor. On top of this, they negotiate uncontrolled and broken-signal
+junctions informally (earlier arrivals first, with per-driver assertiveness and reaction delay);
+move sideways to pass blocked lanes, use the oncoming lane on narrow streets, and---for
+two-wheelers---filter between lanes and overtake on the kerb side; and perform sudden stops,
+pull-overs, cut-ins and emergency runs. Pedestrians and animals wander market areas, cross
+carelessly or after waiting for a gap, stand as vendors and workers, or step out from behind a
+stopped bus as the ego car approaches. These behaviours are implemented in code; their realism
+has not been validated against observed Indian traffic.
+
+\paragraph{Scenarios.}
+The evaluation route (1300\,m through eight goals) passes a working signal, a broken signal,
+uncontrolled junctions, a wrong-way scooter, a broken-down car blocking a lane, potholes and speed
+breakers, a market road with stalls in the lane, a construction zone with a closed lane, a narrow
+residential street with cars parked on both sides and a car reversing out of a driveway, and
+jaywalkers, cows and dogs. A scenario director additionally stages cut-ins, sudden stops and
+ambulance approaches around the ego car when their preconditions hold; in some logged runs it
+staged none, so its contribution must be logged per trial.
+
+\paragraph{Instrumentation.}
+Batch-mode drive checks run a driver along the route for up to 720\,s and log position, speed,
+on-road status, lane error, remaining route, collisions (with the other party's state) and the
+driver's status every 2\,s.
+
+\begin{figure}[t]
+  \centering
+  \begin{subfigure}[b]{0.56\linewidth}
+    \includegraphics[width=\linewidth]{figures/ego_route.png}
+    \caption{Ego car on a four-lane road (chase camera).}
+    \label{fig:ego}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.40\linewidth}
+    \includegraphics[width=\linewidth]{figures/junction_top.png}
+    \caption{Centre junction, top view.}
+    \label{fig:junction}
+  \end{subfigure}
+  \caption{The Unity testbed with debug overlays: cyan, the ego car's planned keep-left route;
+  yellow, lane paths followed by traffic agents. The overlays are not visible to the agent.}
+  \label{fig:town}
+\end{figure}
+
+\subsection{Perception}
+\label{sec:perception}
+
+The project uses two detectors with different roles. Keeping them apart matters for interpreting
+every detection number in this paper.
+
+\paragraph{IDD fine-tuned detector.}
+According to project notes, IDD detection annotations (Pascal VOC XML) from the front-facing
+\texttt{frontFar} images were converted to YOLO format (normalised centre, width, height) and
+split into training and validation sets; the conversion script, split sizes and dataset version
+are not in the repository \tbv. The resulting checkpoint (\texttt{bestv5.pt}) is a YOLOv5m model in the
+Ultralytics framework (v8.4.33), initialised from COCO-pretrained weights and fine-tuned on six
+classes. \Cref{tab:iddcfg} lists the configuration recorded in the checkpoint. An IDD-trained
+YOLOv8 checkpoint referred to in earlier project notes was not found and is not used here \tbv.
+
+\begin{table}[t]
+  \centering\small
+  \caption{IDD fine-tuning configuration, read from the checkpoint's stored training arguments.}
+  \label{tab:iddcfg}
+  \begin{tabular}{@{}ll@{}}
+    \toprule
+    Item & Value \\
+    \midrule
+    Architecture / framework & YOLOv5m, Ultralytics 8.4.33 \\
+    Initialisation & COCO-pretrained \texttt{yolov5m.pt} \\
+    Classes (id: name) & 0 car, 1 truck, 2 bus, 3 motorcycle, 4 autorickshaw, 5 person \\
+    Data & IDD detection, \texttt{frontFar} view; split sizes \tbv \\
+    Epochs / batch / image size & 50 / 16 / 640 \\
+    Optimiser & Ultralytics \texttt{auto}; $\mathrm{lr}_0=0.01$, $\mathrm{lr}_f=0.01$, momentum 0.937, weight decay $5\times10^{-4}$ \\
+    Augmentation & mosaic 1.0 (off for the last 10 epochs), horizontal flip 0.5, HSV (0.015, 0.7, 0.4), translate 0.1, scale 0.5 \\
+    Checkpoint selection & best validation fitness (stored fitness 0.226) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Deployed simulation detector.}
+The detection server currently runs a COCO-pretrained YOLOv8-L~\cite{jocher2023yolov8} without
+IDD fine-tuning; unlike the six-class IDD model, its COCO classes include animals (cow, dog),
+which occur in the town. It runs at 640\,px in FP16 on an RTX 3050 laptop GPU and post-processes
+the output: road-relevant classes only; boxes on the ego car's bonnet (bottom 22\% of the frame)
+dropped; confidence threshold 0.35, lowered to 0.20 for person and 0.25 for motorcycle and
+bicycle; and an IoU tracker that reports an object after two consecutive frames, or at once above
+0.6 confidence. Replacing it with the IDD model, or fine-tuning on IDD plus simulator frames, is
+an open choice \tbv.
+
+\paragraph{Capture and serving.}
+\texttt{CameraCapture.cs} renders the cabin camera to a $640\times360$ JPEG every 0.3\,s;
+\texttt{DetectionClient.cs} posts it to the FastAPI server's \texttt{/detect} endpoint and
+receives boxes, classes and confidences, which Unity draws and logs.
+
+\paragraph{Simulator ground truth.}
+An editor tool (\texttt{DetectionGroundTruth}) renders the detection camera's view and writes,
+for every registered vehicle, person and animal, its tight screen-space box (from the posed mesh
+vertices), class, distance and a visibility score: the fraction of sample points on the object
+that a ray from the camera reaches unobstructed. This yields labelled frames without manual
+annotation.
+
+% ===========================================================================================
+\section{Proposed Screen-Grounded Navigation Agent}
+\label{sec:agent}
+
+\Cref{fig:arch} shows the closed loop. Each component is described below with its implementation
+status.
+
+\begin{figure}[t]
+  \centering
+  \begin{tikzpicture}[
+      node distance=6mm and 9mm,
+      box/.style={draw, rounded corners=2pt, align=center, font=\small, minimum height=9mm, text width=3.1cm, fill=blue!4},
+      opt/.style={box, dashed, fill=orange!6},
+      arr/.style={-{Stealth[length=2.2mm]}, thick}]
+    \node[box] (unity) {Unity simulation\\(MB Road System, traffic)};
+    \node[box, right=of unity] (shot) {Screenshot capture\\(Game view)};
+    \node[box, right=of shot] (vlm) {Vision-language /\\computer-use model};
+    \node[box, below=of vlm] (dec) {Structured action\\keys, duration, manoeuvre};
+    \node[box, left=of dec] (drv) {Keyboard execution driver\\(key-down, hold, key-up)};
+    \node[box, left=of drv] (ego) {Ego vehicle\\(\texttt{CarsController})};
+    \node[opt, above=of shot] (yolo) {YOLO detection server\\(optional context)};
+    \node[box, below=of drv, fill=red!5, text width=6cm] (safe) {Safety layer: allow-list, duration cap, auto key-up, stale-command stop, focus check};
+    \draw[arr] (unity) -- (shot);
+    \draw[arr] (shot) -- node[above, font=\scriptsize]{image $I_k$} (vlm);
+    \draw[arr, dashed] (shot) -- (yolo);
+    \draw[arr, dashed] (yolo) -| node[above, pos=0.25, font=\scriptsize]{boxes $D_k$} (vlm);
+    \draw[arr] (vlm) -- node[right, font=\scriptsize]{JSON} (dec);
+    \draw[arr] (dec) -- (drv);
+    \draw[arr] (drv) -- node[above, font=\scriptsize]{keys} (ego);
+    \draw[arr] (ego) -- node[left, font=\scriptsize]{physics} (unity);
+    \draw[arr, red!60!black] (safe) -- (drv);
+  \end{tikzpicture}
+  \caption{Proposed screen-grounded loop. Solid: primary path; dashed: optional YOLO branch
+  (condition E3). The model never reads simulator state; the safety layer bounds what the
+  keyboard driver may do.}
+  \label{fig:arch}
+\end{figure}
+
+\subsection{Visual observation}
+The agent sees the Unity Game view, not the separate detection camera. After each action the
+agent (\texttt{screen\_agent.py}) captures the client area of the Unity window, optionally
+cropped to the Game view or replaced by a fixed screen region, downscales it to a configurable
+width (default 1024\,px) and sends it as a JPEG; an optional minimum interval between captures
+accommodates provider rate limits (resolution and interval are experimental variables, RQ3). The image contains road geometry, lane markings, other road users, signals and the ego
+car's bonnet or chase view, depending on the active camera; the camera used in experiments must
+be fixed per condition \tbv.
+
+\subsection{Model decision-making}
+The model must accept image input; text-only models are excluded from E2 and E3. Model, version,
+provider and decoding settings are fixed per experiment and reported \tbv. The prompt states the
+goal, the key semantics (W throttle, S reverse, A/D steer, Space brake), traffic conventions
+(keep left; obey signals; yield to pedestrians, animals and ambulances) and the output schema:
+\begin{center}
+\small\texttt{\{"keys": ["W","A"], "duration\_ms": 250, "maneuver": "turn\_left", "reason": "..."\}}
+\end{center}
+The structured-output schema allows at most two keys from the allow-list, an integer
+\texttt{duration\_ms}, one of eleven manoeuvre labels and a reason; the text part of each turn
+carries the goal, the previous action and the time since the previous screenshot, but no
+simulator state. Outputs that fail parsing, contain disallowed keys, or combine W with S or A
+with D are rejected and replaced by a brake action. Text-only models are refused at start-up. The model is used through inference only; no
+reinforcement-learning objective is involved.
+
+\subsection{Keyboard execution driver}
+\label{sec:driver}
+A computer-use model only \emph{requests} actions; a client must execute them~\cite{anthropic2026computeruse}.
+The implemented driver (\texttt{keyboard\_driver.py}, Windows) sends keys with the Win32
+\texttt{SendInput} call as hardware scan codes, which Unity's input system reads like a physical
+keyboard. For each action it
+(i) rejects keys outside the allow-list and conflicting pairs;
+(ii) verifies that the Unity window owns keyboard focus, and otherwise sends nothing;
+(iii) issues key-down events for all keys in $K_k$, so that throttle and steering are held
+together---a single computer-use \texttt{hold\_key} action holds one key, so simultaneous holds
+are the driver's job;
+(iv) holds for $\tau_k$ clipped to $[\tau_{\min},\tau_{\max}]$ (default 100--1000\,ms), re-checking
+focus every 20\,ms and aborting if it is lost;
+(v) releases every pressed key in reverse order on completion, on error, on focus loss, on
+Ctrl+C and at interpreter exit; and
+(vi) timestamps capture, request, response, key-down and key-up for latency measurement.
+Offline tests with a simulated keyboard and a mock model server check these behaviours; the
+driver has not yet been exercised against a running Unity session \tbv.
+
+\subsection{Optional YOLO context}
+In condition E3 the deployed detector runs on the same captured frame before the model call, so
+detections are never older than the screenshot. They are sent as a list of (class, confidence,
+box in normalised image coordinates), largest box first, using single-frame detections at the
+server's thresholds (the tracker is bypassed because frames are seconds apart). The prompt states
+that boxes are image positions, not distances, and that labels may be wrong.
+
+\subsection{Safety mechanisms}
+\label{sec:safety}
+Model outputs are not assumed safe. Implemented in the existing LLM mode
+(\cref{sec:apidriver}) and to be reused: an 18\,km/h forward and 6\,km/h reverse speed cap; local
+braking when raycasts or the corridor search find an obstacle within set distances (6\,m ahead,
+8\,m for vehicles, 3\,m sideways or behind); braking when a command is older than its maximum
+age; braking at the destination. On the keyboard path (implemented): duration caps, guaranteed
+key release and window-focus validation (\cref{sec:driver}); keys are held only during an action,
+so the car coasts while the model is thinking; a failed request, an invalid output, or a
+decision arriving more than 8\,s after its screenshot becomes a 400\,ms brake; and five
+consecutive failures end the run with a brake. Because the agent waits synchronously for the
+model, there is no braking \emph{during} a slow request beyond coasting; a concurrent watchdog
+is future work. Safety interventions are counted as a metric. None of this is a formal guarantee.
+
+\subsection{Implemented precursor: API-based LLM driver}
+\label{sec:apidriver}
+The current code implements an API-level version of the loop. Unity posts a JSON state snapshot
+(speed, route bearing and distance, five obstacle raycasts, rear clearance, nearest vehicle,
+signal and junction state, zone, hazards, lane estimates, recent detections) to the server's
+\texttt{/drive} endpoint, optionally with the YOLO-annotated cabin-camera frame. The server
+queries a configurable provider (local Ollama, Groq, Gemini, Anthropic or OpenAI) under a JSON
+schema with \texttt{keys}, \texttt{target\_speed\_kph}, \texttt{lane} and \texttt{reason}, applies
+guards, and returns the command; \texttt{CarsController} applies it internally rather than
+through OS keystrokes. By default a route follower steers, so the model mainly chooses speed,
+braking and lane changes. The default provider, Groq's \texttt{gpt-oss-20b}, is text-only, so in
+the default configuration the model receives \emph{no image}; images are sent only to
+vision-capable providers. The API driver differs from the proposed agent in three ways: it reads
+privileged simulator state, it bypasses the keyboard, and it receives steering assistance. It can
+serve as an upper-reference condition but does not answer RQ1.
+
+% ===========================================================================================
+\section{Experimental Methodology}
+\label{sec:method}
+
+\subsection{Conditions}
+\begin{table}[h]
+  \centering\small
+  \caption{Experimental conditions.}
+  \label{tab:conditions}
+  \begin{tabularx}{\linewidth}{@{}lp{4.2cm}Y@{}}
+    \toprule
+    ID & System & Purpose / status \\
+    \midrule
+    E1 & Rule-based autopilot (pure pursuit, IDM gap keeping, planned passing, junction rules) & Baseline (RQ4). Implemented; repeated trials pending \\
+    E2 & Screen-only VLM agent & RQ1. Implemented; trials pending \\
+    E3 & Screen + YOLO context & RQ2. Implemented; trials pending \\
+    E4 & E2/E3 with varied capture interval and $\tau_{\max}$ & RQ3. Implemented (CLI options); trials pending \\
+    (E0) & API-based LLM driver with image & Optional reference; implemented \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+All conditions use the same scene build, start pose, route, traffic configuration and
+scenario set. Each scenario is run with $N\ge10$ traffic seeds per condition \tbv{}; the seed,
+model version and staged scenario-director events are logged per trial. Unity runs in real time
+(time scale 1) for E2--E4, since model latency is part of the problem; E1 may also run at real
+time for comparability.
+
+\subsection{Scenarios}
+\begin{table}[t]
+  \centering\small
+  \caption{Scenario definitions. Scenarios S1--S9 are segments of the town;
+  start poses, segment lengths and per-scenario time limits are \tbv.}
+  \label{tab:scenarios}
+  \begin{tabularx}{\linewidth}{@{}lp{3.0cm}YY@{}}
+    \toprule
+    ID & Scenario (town location) & Success & Failure \\
+    \midrule
+    S1 & Straight road, light traffic & Reach segment end in lane & Collision, off-road, timeout \\
+    S2 & Curved road / junction turns & Complete turn on route & Off-road, wrong turn \\
+    S3 & Dense mixed traffic (central blocks) & Reach end, no collision & Collision, deadlock $>$60\,s \\
+    S4 & Motorcycle cut-in (director event) & Brake/yield, no collision & Collision, near miss \\
+    S5 & Sudden braking ahead (autorickshaw/bus stop) & Stop or pass safely & Rear-end collision \\
+    S6 & Pedestrian crossing; pedestrian behind bus & Stop before path & Contact, near miss \\
+    S7 & Restricted space: market road, construction zone, narrow residential street & Pass obstacle or wait safely & Collision, stuck $>$60\,s \\
+    S8 & Obstacles: broken-down car, potholes, speed breakers, cows & Slow/stop/pass as required & Collision, no slow-down \\
+    S9 & Junctions with working, broken and no signals & Stop on red, take turn when clear & Red-light entry, junction collision \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\Cref{tab:scenarios} lists the scenarios. They are designed to include situations reported for
+Indian roads, not to reproduce real traffic statistics.
+
+\subsection{Metrics}
+For $N$ trials of a condition, with $n_{\text{succ}}$ successful trials, $C_i$ collisions and
+distance $d_i$ driven in trial $i$:
+\begin{align}
+  \text{Route completion rate} &= \frac{n_{\text{succ}}}{N}, \label{eq:rcr}\\
+  \text{Collisions per km} &= \frac{\sum_i C_i}{\sum_i d_i / 1000}, \label{eq:col}\\
+  \bar{x} = \frac{1}{N}\sum_{i=1}^{N} x_i, \qquad
+  s &= \sqrt{\frac{1}{N-1}\sum_{i=1}^{N}(x_i-\bar{x})^2}. \label{eq:meanstd}
+\end{align}
+\emph{Lane departures} count transitions of the on-road flag to false. A \emph{near miss} is an
+interval where the time to collision with any actor in the ego corridor,
+\begin{equation}
+  \mathrm{TTC}(t) = \frac{g(t)}{v_{\text{ego}}(t) - v_{\text{lead}}(t)}, \quad v_{\text{ego}} > v_{\text{lead}},
+  \label{eq:ttc}
+\end{equation}
+drops below 1.5\,s, or the bumper gap $g$ drops below 1\,m, without a collision. In the
+external-agent drive check, Unity logs $g$, the closing speed and TTC to the nearest road user in
+the ego corridor every 0.2\,s, together with wall-clock time so that telemetry can be joined with
+the agent's step log; these thresholds are provisional \tbv. \emph{Decision latency} is the time from submitting $o_k$ to
+receiving a valid $a_k$; \emph{end-to-end latency} is from capture of $I_k$ to key release.
+Further metrics: mean speed; manoeuvre success rate (correct yield, stop, follow, turn as labelled
+per scenario); safety interventions (overrides by the safety layer); invalid-output rate.
+Ground-truth quantities (speed, collisions, gaps) come from Unity telemetry and are used only for
+evaluation and the safety layer, never given to the agent.
+
+\subsection{Detection metrics}
+For a prediction box $\hat b$ and ground-truth box $b$,
+$\mathrm{IoU}(\hat b, b) = |\hat b \cap b| / |\hat b \cup b|$. With TP, FP and FN counted at an IoU
+threshold, $P = \mathrm{TP}/(\mathrm{TP}+\mathrm{FP})$ and $R=\mathrm{TP}/(\mathrm{TP}+\mathrm{FN})$.
+$\mathrm{AP}_c$ is the area under the precision--recall curve for class $c$, and
+$\mathrm{mAP}=\frac{1}{|C|}\sum_c \mathrm{AP}_c$, reported at IoU 0.5 (mAP@0.5) and averaged over
+IoU $0.5{:}0.05{:}0.95$ (mAP@0.5:0.95).
+
+% ===========================================================================================
+\section{Results}
+\label{sec:results}
+
+The three evaluations below use different data and must not be combined.
+
+\subsection{Detection on the IDD validation split}
+\begin{table}[h]
+  \centering\small
+  \caption{IDD fine-tuned YOLOv5m on the project's IDD validation split (all classes), as stored
+  in the checkpoint at the best epoch. Per-class values require re-running validation \tbv.}
+  \label{tab:iddval}
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+    Model & Precision & Recall & mAP@0.5 & mAP@0.5:0.95 \\
+    \midrule
+    YOLOv5m (IDD, 6 classes) & 0.559 & 0.342 & 0.422 & 0.226 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+Earlier project notes reported precision 0.685, recall 0.472, mAP@0.5 0.530 and mAP@0.5:0.95
+0.349 for an IDD YOLOv8 model; the corresponding run could not be located, so these values are
+not reported \tbv.
+
+\subsection{Detection on simulated frames}
+The deployed COCO YOLOv8-L was evaluated on 106 frames saved during a heuristic drive, against
+simulator ground truth. Ground-truth objects with visibility below 0.4 or box height below 14\,px
+were ignored (2{,}170 ignored, 250 counted); detections on them are neither TP nor FP. Detections
+are single-frame (no tracker) at the server's thresholds. Matching is greedy by confidence at
+IoU $\ge0.5$ and \emph{class-compatible}: a detection may match a ground-truth object if its
+label is in a plausible set (e.g.\ car $\to$ \{car, truck, bus\}; autorickshaw $\to$ \{car,
+motorcycle, truck, \dots\}), because COCO has no autorickshaw class. Such matches are TPs for
+detection; whether the label is exactly right is reported separately. Unmatched detections are
+FPs unless they overlap any ground-truth object at IoU $\ge0.3$ (hidden objects or duplicates),
+which makes the precision lenient.
+
+\begin{table}[t]
+  \centering\small
+  \caption{COCO YOLOv8-L on 106 simulated frames (server thresholds; class-compatible matching).}
+  \label{tab:simdet}
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    Ground-truth class & Counted & Matched & Recall & Exact label \\
+    \midrule
+    car           & 67  & 61  & 91.0\%  & 24/61 \\
+    bus           & 6   & 6   & 100\%   & 4/6 \\
+    autorickshaw  & 23  & 19  & 82.6\%  & 0/19 \\
+    motorcycle    & 15  & 11  & 73.3\%  & 11/11 \\
+    cow           & 11  & 6   & 54.5\%  & 5/6 \\
+    dog           & 1   & 1   & 100\%   & 1/1 \\
+    person        & 127 & 53  & 41.7\%  & 53/53 \\
+    \midrule
+    0--20\,m      & 122 & 84  & 68.9\%  & \\
+    20--40\,m     & 115 & 66  & 57.4\%  & \\
+    40+\,m        & 13  & 7   & 53.8\%  & \\
+    \midrule
+    \textbf{All}  & \textbf{250} & \textbf{157} & \textbf{62.8\%} & 98/157 (62.4\%) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+With 157 TPs and 38 FPs, precision is 80.5\% and recall 62.8\% (\cref{tab:simdet}). If a
+wrongly labelled detection is instead counted as both an FP and an FN (strict class matching,
+derived from the counts above), precision is $98/195\approx50.3\%$ and recall
+$98/250=39.2\%$. Vehicles are localised well but often mislabelled (car as truck; autorickshaw
+never labelled as such). Pedestrians are the weakest class, mostly distant or partially occluded
+walkers. Seventeen of the 38 FPs are traffic lights, which the ground truth does not label.
+Raising the global threshold to 0.5 gives 89.2\% precision and 49.6\% recall. These figures
+describe rendered low-poly scenes and do not predict performance on real images.
+
+\subsection{Driving performance}
+\begin{table}[t]
+  \centering\small
+  \caption{Closed-loop driving on the full 1300\,m route (720\,s limit). Mean $\pm$ s.d.\ over
+  $N$ trials.}
+  \label{tab:driving}
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    Condition & $N$ & Completion & Collisions/km & Mean speed & Interventions \\
+    \midrule
+    E1 rule-based & 1 & 1/1 (565\,s) & 0.77 (1 collision) & 8.3\,km/h & n/a \\
+    E2 screen-only VLM & \pend & & & & \\
+    E3 screen + YOLO & \pend & & & & \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\Cref{tab:driving} contains the only driving result currently available: one run of the
+rule-based autopilot, which reached the destination in 565\,s (mean route speed
+$1300\,\mathrm{m}/565\,\mathrm{s}\approx8.3$\,km/h) with one collision (contact with the car it was following, at 204.8\,s).
+A single run supports no statistical comparison; E1 must be repeated with the same seeds as E2
+and E3. Scenario-level results (S1--S9), latency distributions (E4) and the failure taxonomy are
+\pend.
+
+% ===========================================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+The research questions cannot be answered until E2--E4 are run. Three hypotheses, stated so that
+the experiments can confirm or reject them:
+(H1) at decision intervals of one to several seconds the ego car moves several metres between
+observations, so a screen-only agent will rely on the low speed cap and will fail most in S4--S6,
+where events unfold within a second;
+(H2) YOLO context will help mainly with small, distant road users (pedestrians, animals), which
+the simulated-frame evaluation shows are hard to see, and may hurt when boxes are mislabelled
+(\cref{tab:simdet});
+(H3) holding throttle and steering together through timed key holds will produce oscillating
+steering on curves unless hold durations are short, trading accuracy for more decisions and
+higher cost.
+
+The detection results already show two practical points for the agent design. First, COCO labels
+are unreliable for India-specific vehicles, so passing raw labels to the model may mislead it; the
+IDD model (with an autorickshaw class) or a model fine-tuned on simulator frames may suit E3
+better. Second, recall falls with distance, so detections are most useful as confirmation of
+nearby objects rather than as a complete scene list.
+
+% ===========================================================================================
+\section{Limitations and Future Work}
+\label{sec:limitations}
+
+\emph{Simulation realism:} the town has nine junctions and low-poly assets; traffic behaviour is
+hand-designed and not calibrated against observed Indian traffic; there is no weather or night.
+\emph{Model dependence:} results will be specific to the model and version used, and hosted
+models change over time.
+\emph{Latency and discrete control:} the agent acts at about 0.2--1\,Hz through on/off keys, far
+below the 50\,Hz physics rate (0.02\,s fixed timestep); precise lane keeping is not expected.
+\emph{Perception data:} the IDD model was trained for 50 epochs on one view; the deployed model is
+not IDD-trained.
+\emph{Visual ambiguity:} the agent sees one camera view, without depth.
+\emph{No real-world validation and no formal safety guarantees.}
+
+Future work, in order: validate the keyboard driver against a running Unity session; run E1--E4 with repeated seeds; replace the deployed detector with an IDD or simulator-adapted
+model and re-evaluate on both IDD and simulated frames; extend scenarios with weather and night.
+
+% ===========================================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+We set out to test whether a vision-language model that only sees a simulator's screen and only
+acts through key presses can navigate heterogeneous Indian-style traffic. The work so far provides
+a verified testbed---a code-generated Unity town with behaviour-driven mixed traffic, scripted
+hazards, automatic perception ground truth and headless drive checks---two characterised
+detectors, an API-level LLM driver with a safety layer, the design of the screen-grounded agent
+and its keyboard execution interface, and an evaluation protocol with defined scenarios and
+metrics. The available results are detection quality on IDD and on simulated frames, and a single
+baseline drive. The central claims of the study await the experiments specified in
+\cref{sec:method}.
+
+\section*{Acknowledgements}
+\todo{Supervisors, institution, compute.} Vehicle, person and animal models are from Sketchfab
+under CC Attribution licences (\texttt{Assets/Models/sketchfab/CREDITS.md}).
+
+% ===========================================================================================
+\appendix
+\section{Prior Exploration: Reinforcement Learning}
+\label{app:rl}
+
+Before the project adopted the LLM direction, we trained a PPO policy~\cite{schulman2017ppo} in
+the same testbed with a custom PyTorch trainer (4 parallel Unity players, behaviour-cloning warm
+start from the autopilot). It is reported here for completeness and is not part of this paper's
+claims; whether to include it as an additional baseline is \tbv.
+
+With 43 observations from privileged simulator state, a policy that controlled steering and
+acceleration directly ended 28\% of training episodes stuck behind a parked vehicle after 3M
+decisions. A policy that output a lateral offset and a speed command, executed by pure
+pursuit~\cite{coulter1992purepursuit} and a speed controller, reduced this to 2\%, passed 52
+obstacles per 100 episodes and reached the destination in 32\% of episodes (last 500k
+decisions). In single closed-loop runs on the 1300\,m route it covered 612--654\,m, with 1--3
+collisions; the direct-control policies covered at most 50\,m. The same lesson---delegating
+low-level control to a conventional controller---motivates the safety layer and steering
+options of the LLM agent.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}
