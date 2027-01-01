@@ -1,0 +1,9 @@
+0,7200000,seen,system,random,315,0,122,82,reached_B,86.9,5,0,0,,0,,0,2,0,0
+1,7200001,seen,system,random,208,1,88,-2,timeout,109.3,50,5,2,struck:hit_pedestrian@76;hit_scenery@77;hit_scenery@78;hit_scenery@78;struck:hit_animal@89;hit_scenery@89;hit_pedestrian@96,0,,1,7,0,1
+2,7200002,seen,system,random,311,0,-2,42,reached_B,102.4,3,0,0,,0,,0,1,0,0
+3,7200003,seen,system,atob,450,0,-238,91,reached_B,124.9,4,0,0,,0,,1,0,0,1
+4,7200004,seen,system,random,273,2,-118,40,timeout,130.9,23,0,0,,5,AutoRickshaw (West half #2),3,4,0,0
+5,7200005,seen,system,atob,201,1,-2,98,reached_B,45.0,3,0,0,,0,,0,0,0,0
+6,7200006,seen,system,atob,361,2,-75,-118,timeout,160.3,103,0,0,,8,AutoRickshaw (Middle eastbound #5),2,5,0,1
+7,7200007,seen,system,random,189,2,118,44,timeout,103.1,97,0,0,,67,RL random Parked car,0,1,0,0
+8,7200008,seen,system,random,90,0,2,90,timeout,70.0,26,0,0,,0,AutoRickshaw (West half #2),0,5,0,0

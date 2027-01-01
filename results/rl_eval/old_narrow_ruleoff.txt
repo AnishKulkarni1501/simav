@@ -1,0 +1,176 @@
+RL (no overtaking rule), narrow street drive check in Assets/Scenes/TestTown.unity; route: Road route 204 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5  -238.0   104.0    0.0  yes           2.0        204           0  Manual controls || 
+  2.5  -237.7    98.8   15.6  yes           2.3        198           0  RL policy | offset -0.6 m, 18 km/h || steer -0.46 accel +0.82 | leader Car gap 38.1 side +2.0 | kerb 0.6 centre 1.4 | L gap 0 busy | R gap 16 clear
+  4.5  -237.4    89.5   17.8  yes           2.6        190           0  RL policy | offset -0.6 m, 19 km/h || steer -0.44 accel +0.88 | leader Car gap 28.9 side +0.4 | kerb 0.3 centre 1.6 | L gap 0 busy | R gap 7 clear
+  -- traffic moving 47
+  6.5  -237.4    79.9   16.1  yes           2.6        180           0  RL policy | offset -0.6 m, 17 km/h || steer -0.53 accel +0.77 | leader Car gap 19.4 side -0.1 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 0 busy
+  8.5  -237.4    71.9   11.2  yes           2.6        172           0  RL policy | offset -0.6 m, 10 km/h || steer -0.30 accel +0.47 | leader Car gap 11.3 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 0 busy
+ 10.5  -237.4    68.6    3.9  yes           2.6        168           0  RL policy | offset -0.6 m, 4 km/h || steer -0.21 accel +0.18 | leader Car gap 8.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 31 busy
+ 12.5  -237.4    66.5    3.7  yes           2.6        166           0  RL policy | offset -0.6 m, 4 km/h || steer -0.17 accel +0.17 | leader Car gap 5.9 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 29 clear
+ 14.5  -237.4    65.4    2.4  yes           2.6        166           0  RL policy | offset -0.6 m, 2 km/h || steer -0.16 accel +0.11 | leader Car gap 4.8 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 16.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 18.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 20.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 22.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.16 accel +0.09 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 24.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 26.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 28.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.20 accel -0.02 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+ 30.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 32.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 34.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+  -- traffic moving 44
+ 36.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 38.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 40.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 42.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 44.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.15 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 26 clear
+ 46.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.16 accel +0.18 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 17 clear
+ 48.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.18 accel +0.16 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 12 clear
+ 50.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.35 accel +0.03 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 6 clear
+ 52.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.31 accel +0.13 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 0 busy
+ 54.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+ 56.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+ 58.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 60.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 62.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 64.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+  -- traffic moving 42
+ 66.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 68.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 70.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 72.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 74.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 76.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 78.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 80.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 82.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 84.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 86.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 88.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 90.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 92.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+ 94.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+  -- traffic moving 36
+     stuck 24s Ambulance (Middle eastbound #1): Normal v=0 lat=+0.0 leader=Jaywalker(Pedestrian) gap=20.9 junction-stop=1.7 at=(15,114)
+     stuck 24s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 56s Bus (Middle eastbound #8): Normal v=0 lat=+0.0 leader=Hand cart(Static) gap=0.0 at=(-45,6)
+     stuck 28s AutoRickshaw (Middle eastbound #6): Normal v=0 lat=+1.2 leader=Stray cow(Animal) gap=1.0 at=(-56,5)
+ 96.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.19 accel +0.16 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 15 clear
+ 98.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.18 accel +0.16 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 11 clear
+100.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.36 accel +0.04 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 4 clear
+102.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.24 accel +0.14 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 0 busy
+104.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+106.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.16 accel +0.17 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 16 clear
+108.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.18 accel +0.16 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 12 clear
+110.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.36 accel +0.03 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 5 clear
+112.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.40 accel +0.04 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 0 busy
+114.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+116.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+118.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+120.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+122.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+124.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+  -- traffic moving 35
+126.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+128.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+130.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+132.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.14 accel -0.05 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+134.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+136.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+138.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+140.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+142.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+144.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+146.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.17 accel +0.16 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 13 clear
+148.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.33 accel +0.02 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 9 clear
+150.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.41 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 0 busy
+152.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.19 accel -0.03 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+154.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+  -- traffic moving 38
+156.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+158.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+160.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+162.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+164.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+166.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+168.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+170.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+172.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+174.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+176.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+178.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+180.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+182.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+184.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+  -- traffic moving 36
+186.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.02 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+188.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+190.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+192.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+194.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+196.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+198.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+200.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+202.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+204.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+206.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+208.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+210.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+212.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+214.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+  -- traffic moving 41
+     stuck 46s Car (Middle eastbound #2): Normal v=0 lat=+1.5 leader=Stray cow(Animal) gap=0.0 at=(-55,4)
+     stuck 48s TwoWheeler (South-west block #2): Normal v=0 lat=+0.0 leader=Car (North-east block #2)(Car) gap=32.6 junction-stop=1.0 at=(-14,2)
+     stuck 26s AutoRickshaw (Middle eastbound #5): Normal v=2 lat=+0.6 leader=Closed lane(Static) gap=8.5 at=(23,5)
+     stuck 26s Car (Middle eastbound #3): Normal passing v=0 lat=+3.3 leader=Closed lane(Static) gap=2.2 at=(29,3)
+     stuck 176s Bus (Middle eastbound #8): PullOver v=0 lat=-0.5 leader=Hand cart(Static) gap=0.0 at=(-45,7)
+216.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+218.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+220.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+222.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.16 accel +0.18 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 15 clear
+224.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.18 accel +0.16 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 11 clear
+226.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.40 accel -0.01 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 3 busy
+228.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.23 accel +0.13 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 0 busy
+230.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+232.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+234.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+236.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.20 accel +0.01 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+238.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+240.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+242.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+244.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+  -- traffic moving 41
+246.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+248.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+250.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+252.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+254.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+256.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+258.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+260.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+262.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+264.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+266.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+268.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+270.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+272.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.16 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 26 clear
+274.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.16 accel +0.18 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 16 clear
+  -- traffic moving 37
+276.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.18 accel +0.16 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 12 clear
+278.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.35 accel +0.03 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 6 clear
+280.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.31 accel +0.13 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 0 busy
+282.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.11 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 18 busy
+284.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.23 accel +0.07 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 13 busy
+286.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.34 accel +0.03 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 8 clear
+288.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.30 accel +0.12 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 0 busy
+290.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.19 accel -0.03 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+292.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.21 accel +0.00 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 busy
+294.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+296.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+298.5  -237.4    64.6    0.0  yes           2.6        164           0  RL safety shield: Car in path at 4.0 m || steer -0.12 accel +0.10 | leader Car gap 4.0 side -0.2 | kerb 0.3 centre 1.7 | L gap 0 busy | R gap 27 clear
+RESULT: did NOT reach B within 300 s (164 m left).
+Scenario director staged 0 event(s):
+Traffic agents: 56; stopped > 60 s: 3 Bus (Middle eastbound #8), Car (East half #7), Car (East half #6)
+Agent overlap samples: 0 (0 pairs) 
+RL overtaking rule: took over from the policy 0 time(s)

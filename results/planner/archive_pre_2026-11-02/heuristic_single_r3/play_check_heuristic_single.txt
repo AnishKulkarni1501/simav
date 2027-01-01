@@ -1,0 +1,409 @@
+Heuristic, single road drive check in Assets/Scenes/TestTown.unity; route: Road route 166 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0        166           0  Manual controls
+  2.5   -91.7  -118.0   11.6  yes           2.0        162           0  Following road route | route 162 m left, lane err +0.0 m
+  4.5   -83.2  -118.1   13.4  yes           1.9        154           0  Pothole in lane in 13 m | route 154 m left, lane err +0.1 m | offset +0.8 m
+  -- traffic moving 46
+  6.5   -76.8  -118.5   11.7  yes           1.5        148           0  Pothole in lane in 7 m | route 148 m left, lane err +0.5 m | offset +0.8 m
+  8.5   -70.4  -118.6   11.3  yes           1.4        142           0  Pothole in lane in 0 m | route 142 m left, lane err +0.5 m | pass -3.9 round Broken-down car (blocking lane)
+ 10.5   -64.2  -118.1   11.1  yes           1.8        136           0  Following Car at 19.5 m [Broken-down car (blocking lane)] | route 136 m left, lane err +0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 12.5   -58.1  -117.9   10.6  yes           2.1        130           0  Following Car at 13.6 m [Broken-down car (blocking lane)] | route 130 m left, lane err -0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 14.5   -53.0  -117.2   12.2  yes           2.7        124           0  Following road route | route 124 m left, lane err -0.8 m | offset -2.4 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 16.5   -44.3  -115.3   19.2  yes           4.7        116           0  Approaching uncontrolled junction | route 116 m left, lane err -2.7 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 18.5   -34.3  -114.2   15.9  yes           5.8        106           0  Following Car at 14.2 m [Car (Middle westbound #4)] | route 106 m left, lane err -3.8 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 20.5   -27.2  -114.3    9.0  yes           5.8         98           0  Following Car at 7.0 m [Car (Middle westbound #4)] | route 98 m left, lane err -3.8 m | offset -2.1 m
+ 22.5   -22.8  -115.1    9.8  yes           4.9         94           0  Yielding at uncontrolled junction (13 m) | route 94 m left, lane err -2.9 m
+ 24.5   -19.0  -116.2    4.6  yes           3.8         90           0  Yielding at uncontrolled junction (9 m) | route 90 m left, lane err -1.8 m
+ 26.5   -17.5  -116.5    1.5  yes           3.5         88           0  Yielding at uncontrolled junction (7 m) | route 88 m left, lane err -1.4 m
+ 28.5   -16.7  -116.7    1.5  yes           3.3         88           0  Yielding at uncontrolled junction (7 m) | route 88 m left, lane err -1.3 m
+ 30.5   -16.2  -116.8    0.0  yes           3.2         86           0  Yielding at uncontrolled junction (5 m) | route 86 m left, lane err -1.1 m
+ 32.5   -16.2  -116.8    0.0  yes           3.2         86           0  Yielding at uncontrolled junction (5 m) | route 86 m left, lane err -1.1 m
+ 34.5   -16.2  -116.8    0.0  yes           3.2         86           0  Yielding at uncontrolled junction (5 m) | route 86 m left, lane err -1.1 m
+  -- traffic moving 42
+ 36.5   -16.2  -116.8    0.2  yes           3.2         86           0  Approaching uncontrolled junction | route 86 m left, lane err -1.1 m
+ 38.5   -13.1  -117.1    9.2  yes           2.9         85           0  Approaching uncontrolled junction | route 85 m left, lane err -0.6 m
+ 40.5    -9.0  -116.6    0.2  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 42.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 44.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 46.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 48.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 50.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 52.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 54.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 56.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 58.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 60.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 62.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 64.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 39
+ 66.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 68.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 70.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 72.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 74.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 76.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 78.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 80.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 82.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 84.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 86.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 88.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 90.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 92.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 94.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 28
+     stuck 52s Car (East half #6): Normal v=0 lat=+0.0 junction-stop=1.7 at=(15,-122)
+     stuck 54s Car (Middle westbound #4): Normal v=0 lat=-0.1 leader=EgoCar(Ego) gap=0.0 at=(-10,-114)
+     stuck 20s Car (Middle westbound #2): Normal v=0 lat=+0.0 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.0 at=(-26,-114)
+     stuck 88s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 34s Car (Outer ring clockwise #3): Normal v=0 lat=+0.0 leader=AutoRickshaw (Outer ring clockwise #4)(AutoRickshaw) gap=2.2 at=(26,-126)
+     stuck 20s AutoRickshaw (West half #3): Normal v=0 lat=+0.0 leader=Jaywalker(Pedestrian) gap=3.7 junction-stop=1.9 at=(-16,122)
+     stuck 46s Car (East half #4): Normal v=0 lat=+0.0 leader=Car (East half #6)(Car) gap=2.2 junction-stop=8.4 at=(22,-122)
+     stuck 54s TwoWheeler (South-west block #2): Normal v=0 lat=+0.0 junction-stop=1.0 at=(2,-105)
+     stuck 52s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=Car (Middle westbound #4)(Car) gap=1.2 junction-stop=1.0 at=(-14,-114)
+     stuck 44s AutoRickshaw (Outer ring clockwise #4): Normal v=0 lat=+0.0 leader=AutoRickshaw (East half #5)(AutoRickshaw) gap=1.9 junction-stop=6.7 at=(20,-126)
+     stuck 40s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 junction-stop=6.2 at=(-20,-114)
+     stuck 50s AutoRickshaw (East half #5): Normal v=0 lat=-3.3 junction-stop=1.9 at=(15,-125)
+     stuck 40s Car (East half #3): Normal v=0 lat=+0.0 leader=Car (East half #4)(Car) gap=2.0 at=(29,-122)
+ 96.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+ 98.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+100.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+102.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+104.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+106.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+108.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+110.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+112.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+114.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+116.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+118.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+120.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+122.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+124.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 26
+126.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+128.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+130.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+132.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+134.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+136.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+138.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+140.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+142.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+144.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+146.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+148.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+150.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+152.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+154.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 29
+156.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+158.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+160.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+162.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+164.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+166.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+168.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+170.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+172.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+174.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+176.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+178.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+180.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+182.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+184.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 32
+186.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+188.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+190.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+192.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+194.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+196.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+198.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+200.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+202.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+204.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+206.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+208.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+210.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+212.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+214.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 32
+     stuck 80s Car (Middle westbound #7): Normal v=0 lat=+3.3 leader=Car (Middle westbound #1)(Car) gap=1.7 at=(-51,-117)
+     stuck 94s Car (Middle westbound #1): Normal v=0 lat=+3.5 leader=Broken-down car (blocking lane)(Car) gap=2.1 at=(-46,-118)
+     stuck 174s Car (Middle westbound #4): Normal v=0 lat=-0.1 leader=EgoCar(Ego) gap=0.0 at=(-10,-114)
+     stuck 122s Bus (Outer ring anticlockwise #5): Normal v=0 lat=+0.0 leader=Car (Middle westbound #2)(Car) gap=2.1 at=(-36,-114)
+     stuck 88s AutoRickshaw (Middle westbound #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #2)(TwoWheeler) gap=0.0 at=(-51,-114)
+     stuck 76s AutoRickshaw (Middle westbound #5): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #6)(AutoRickshaw) gap=1.8 at=(-56,-114)
+     stuck 140s Car (Middle westbound #2): Normal v=0 lat=+0.0 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.0 at=(-26,-114)
+     stuck 208s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 38s Ambulance (East half #1): Normal v=0 lat=+0.0 leader=AutoRickshaw (East half #2)(AutoRickshaw) gap=1.7 junction-stop=7.7 at=(-2,-21)
+     stuck 40s AutoRickshaw (East half #2): Normal v=0 lat=+0.0 junction-stop=1.8 at=(-2,-15)
+     stuck 38s Car (Outer ring anticlockwise #1): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #5)(AutoRickshaw) gap=2.1 at=(-61,-114)
+     stuck 24s TwoWheeler (South-west block #2): Normal v=0 lat=-3.6 leader=Shopper (crossing)(Pedestrian) gap=8.2 at=(-57,6)
+     stuck 20s Car (East half #7): Normal v=0 lat=+0.0 leader=TwoWheeler (East half #8)(TwoWheeler) gap=2.3 junction-stop=18.0 at=(-2,-31)
+     stuck 172s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=Car (Middle westbound #4)(Car) gap=1.2 junction-stop=1.0 at=(-14,-114)
+     stuck 80s TwoWheeler (Outer ring anticlockwise #3): Normal v=0 lat=+2.7 leader=Car (Middle westbound #7)(Car) gap=1.0 at=(-56,-117)
+     stuck 160s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 junction-stop=6.2 at=(-20,-114)
+     stuck 36s TwoWheeler (East half #8): Normal v=0 lat=+0.0 leader=Ambulance (East half #1)(Emergency) gap=1.0 junction-stop=12.5 at=(-2,-26)
+     stuck 104s Car (Outer ring anticlockwise #4): Normal v=0 lat=+0.0 leader=Bus (Outer ring anticlockwise #5)(Bus) gap=2.0 at=(-46,-114)
+     stuck 80s TwoWheeler (Outer ring anticlockwise #2): Normal v=0 lat=-1.4 leader=Car (Outer ring anticlockwise #4)(Car) gap=1.0 at=(-50,-113)
+216.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+218.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+220.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+222.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+224.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+226.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+228.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+230.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+232.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+234.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+236.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+238.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+240.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+242.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+244.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 29
+246.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+248.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+250.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+252.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+254.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+256.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+258.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+260.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+262.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+264.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+266.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+268.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+270.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+272.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+274.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 29
+276.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+278.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+280.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+282.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+284.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+286.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+288.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+290.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+292.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+294.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+296.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+298.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+300.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+302.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+304.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 34
+306.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+308.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+310.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+312.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+314.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+316.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+318.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+320.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+322.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+324.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+326.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+328.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+330.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+332.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+334.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 31
+     stuck 200s Car (Middle westbound #7): Normal v=0 lat=+3.3 leader=Car (Middle westbound #1)(Car) gap=1.7 at=(-51,-117)
+     stuck 214s Car (Middle westbound #1): Normal v=0 lat=+3.5 leader=Broken-down car (blocking lane)(Car) gap=2.1 at=(-46,-118)
+     stuck 294s Car (Middle westbound #4): Normal v=0 lat=-0.1 leader=EgoCar(Ego) gap=0.0 at=(-10,-114)
+     stuck 242s Bus (Outer ring anticlockwise #5): Normal v=0 lat=+0.0 leader=Car (Middle westbound #2)(Car) gap=2.1 at=(-36,-114)
+     stuck 208s AutoRickshaw (Middle westbound #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #2)(TwoWheeler) gap=0.0 at=(-51,-114)
+     stuck 196s AutoRickshaw (Middle westbound #5): Normal v=0 lat=-0.4 leader=AutoRickshaw (Middle westbound #6)(AutoRickshaw) gap=1.8 at=(-56,-114)
+     stuck 260s Car (Middle westbound #2): Normal v=0 lat=+0.0 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.0 at=(-26,-114)
+     stuck 20s TwoWheeler (West half #7): Normal v=0 lat=+0.0 leader=AutoRickshaw (West half #3)(AutoRickshaw) gap=1.0 junction-stop=11.6 at=(2,25)
+     stuck 22s AutoRickshaw (Middle eastbound #6): Normal v=0 lat=+0.0 leader=Car (Middle eastbound #7)(Car) gap=1.9 at=(-102,6)
+     stuck 328s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 158s Car (Outer ring anticlockwise #1): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #5)(AutoRickshaw) gap=2.1 at=(-61,-114)
+     stuck 22s AutoRickshaw (West half #3): Normal v=0 lat=+0.0 leader=Car (North-east block #4)(Car) gap=1.9 junction-stop=8.1 at=(2,22)
+     stuck 42s Car (North-east block #4): Normal v=0 lat=+0.0 junction-stop=2.0 at=(2,16)
+     stuck 292s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=Car (Middle westbound #4)(Car) gap=1.2 junction-stop=1.0 at=(-14,-114)
+     stuck 200s TwoWheeler (Outer ring anticlockwise #3): Normal v=0 lat=+2.2 leader=Car (Middle westbound #7)(Car) gap=1.0 at=(-56,-116)
+     stuck 24s Car (Middle eastbound #7): Normal passing v=0 lat=+1.1 leader=Table(Static) gap=2.1 at=(-96,5)
+     stuck 280s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 junction-stop=6.2 at=(-20,-114)
+     stuck 224s Car (Outer ring anticlockwise #4): Normal v=0 lat=+0.0 leader=Bus (Outer ring anticlockwise #5)(Bus) gap=2.0 at=(-46,-114)
+     stuck 200s TwoWheeler (Outer ring anticlockwise #2): Normal v=0 lat=-1.4 leader=Car (Outer ring anticlockwise #4)(Car) gap=1.0 at=(-50,-113)
+336.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+338.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+340.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+342.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+344.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+346.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+348.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+350.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+352.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+354.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+356.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+358.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+360.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+362.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+364.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 35
+366.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+368.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+370.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+372.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+374.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+376.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+378.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+380.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+382.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+384.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+386.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+388.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+390.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+392.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+394.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 28
+396.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+398.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+400.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+402.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+404.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+406.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+408.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+410.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+412.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+414.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+416.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+418.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+420.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+422.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+424.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 27
+426.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+428.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+430.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+432.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+434.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+436.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+438.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+440.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+442.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+444.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+446.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+448.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+450.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+452.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+454.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 31
+     stuck 320s Car (Middle westbound #7): Normal v=0 lat=+3.3 leader=Car (Middle westbound #1)(Car) gap=1.7 at=(-51,-117)
+     stuck 334s Car (Middle westbound #1): Normal v=0 lat=+3.5 leader=Broken-down car (blocking lane)(Car) gap=2.1 at=(-46,-118)
+     stuck 414s Car (Middle westbound #4): Normal v=0 lat=-0.1 leader=EgoCar(Ego) gap=0.0 at=(-10,-114)
+     stuck 362s Bus (Outer ring anticlockwise #5): Normal v=0 lat=+0.0 leader=Car (Middle westbound #2)(Car) gap=2.1 at=(-36,-114)
+     stuck 328s AutoRickshaw (Middle westbound #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #2)(TwoWheeler) gap=0.0 at=(-51,-114)
+     stuck 316s AutoRickshaw (Middle westbound #5): Normal v=0 lat=-0.4 leader=AutoRickshaw (Middle westbound #6)(AutoRickshaw) gap=1.8 at=(-56,-114)
+     stuck 380s Car (Middle westbound #2): Normal v=0 lat=+0.0 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.0 at=(-26,-114)
+     stuck 26s AutoRickshaw (Middle eastbound #6): Normal passing v=0 lat=+0.8 leader=Closed lane(Static) gap=1.9 at=(30,5)
+     stuck 448s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 278s Car (Outer ring anticlockwise #1): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #5)(AutoRickshaw) gap=2.1 at=(-61,-114)
+     stuck 48s Car (East half #7): Normal v=0 lat=+0.0 junction-stop=2.3 at=(-2,-16)
+     stuck 412s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=Car (Middle westbound #4)(Car) gap=1.2 junction-stop=1.0 at=(-14,-114)
+     stuck 320s TwoWheeler (Outer ring anticlockwise #3): Normal v=0 lat=+2.2 leader=Car (Middle westbound #7)(Car) gap=1.0 at=(-56,-116)
+     stuck 400s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 junction-stop=6.2 at=(-20,-114)
+     stuck 344s Car (Outer ring anticlockwise #4): Normal v=0 lat=+0.0 leader=Bus (Outer ring anticlockwise #5)(Bus) gap=2.0 at=(-46,-114)
+     stuck 320s TwoWheeler (Outer ring anticlockwise #2): Normal v=0 lat=-1.4 leader=Car (Outer ring anticlockwise #4)(Car) gap=1.0 at=(-50,-113)
+456.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+458.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+460.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+462.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+464.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+466.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+468.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+470.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+472.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+474.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+476.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+478.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+480.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+482.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+484.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 33
+486.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+488.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+490.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+492.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+494.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+496.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+498.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+500.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+502.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+504.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+506.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+508.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+510.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+512.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+514.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 31
+516.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+518.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+520.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+522.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+524.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+526.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+528.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+530.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+532.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+534.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+536.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+538.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+540.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+542.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+544.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 33
+546.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+548.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+550.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+552.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+554.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+556.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+558.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+560.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+562.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+564.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+566.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+568.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+570.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+572.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+574.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+  -- traffic moving 36
+     stuck 441s Car (Middle westbound #7): Normal v=0 lat=+3.3 leader=Car (Middle westbound #1)(Car) gap=1.7 at=(-51,-117)
+     stuck 454s Car (Middle westbound #1): Normal v=0 lat=+3.5 leader=Broken-down car (blocking lane)(Car) gap=2.1 at=(-46,-118)
+     stuck 534s Car (Middle westbound #4): Normal v=0 lat=-0.1 leader=EgoCar(Ego) gap=0.0 at=(-10,-114)
+     stuck 483s Bus (Outer ring anticlockwise #5): Normal v=0 lat=+0.0 leader=Car (Middle westbound #2)(Car) gap=2.1 at=(-36,-114)
+     stuck 449s AutoRickshaw (Middle westbound #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #2)(TwoWheeler) gap=0.0 at=(-51,-114)
+     stuck 437s AutoRickshaw (Middle westbound #5): Normal v=0 lat=-0.9 leader=AutoRickshaw (Middle westbound #6)(AutoRickshaw) gap=1.8 at=(-56,-113)
+     stuck 501s Car (Middle westbound #2): Normal v=0 lat=+0.0 leader=Car (Outer ring anticlockwise #6)(Car) gap=2.0 at=(-26,-114)
+     stuck 569s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 21s Ambulance (East half #1): Normal v=0 lat=+0.0 leader=AutoRickshaw (East half #2)(AutoRickshaw) gap=1.7 junction-stop=7.7 at=(-2,-21)
+     stuck 21s AutoRickshaw (East half #2): Normal v=0 lat=+0.0 junction-stop=1.8 at=(-2,-15)
+     stuck 399s Car (Outer ring anticlockwise #1): Normal v=0 lat=+0.0 leader=AutoRickshaw (Middle westbound #5)(AutoRickshaw) gap=2.1 at=(-61,-114)
+     stuck 532s TwoWheeler (Outer ring anticlockwise #7): Normal v=0 lat=+0.0 leader=Car (Middle westbound #4)(Car) gap=1.2 junction-stop=1.0 at=(-14,-114)
+     stuck 441s TwoWheeler (Outer ring anticlockwise #3): Normal v=0 lat=+1.8 leader=Car (Middle westbound #7)(Car) gap=1.0 at=(-56,-116)
+     stuck 521s Car (Outer ring anticlockwise #6): Normal v=0 lat=+0.0 leader=TwoWheeler (Outer ring anticlockwise #7)(TwoWheeler) gap=2.0 junction-stop=6.2 at=(-20,-114)
+     stuck 465s Car (Outer ring anticlockwise #4): Normal v=0 lat=+0.0 leader=Bus (Outer ring anticlockwise #5)(Bus) gap=2.0 at=(-46,-114)
+     stuck 441s TwoWheeler (Outer ring anticlockwise #2): Normal v=0 lat=-1.4 leader=Car (Outer ring anticlockwise #4)(Car) gap=1.0 at=(-50,-113)
+576.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+578.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+580.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+582.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+584.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+586.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+588.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+590.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+592.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+594.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+596.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+598.5    -9.0  -116.6    0.0  yes           4.0         80           0  Stopped behind Car at 0.0 m [Car (Middle westbound #4)] | route 80 m left, lane err -0.5 m
+RESULT: did NOT reach B within 600 s (80 m left).
+Scenario director staged 0 event(s):
+Traffic agents: 56; stopped > 60 s: 22 TwoWheeler (Wrong-way scooter #1), Car (Middle westbound #4), TwoWheeler (South-west block #2), Car (East half #6), TwoWheeler (Outer ring anticlockwise #7), AutoRickshaw (East half #5), Car (East half #4), AutoRickshaw (Outer ring clockwise #4), Car (Outer ring anticlockwise #6), Car (East half #3), Car (Outer ring clockwise #3), Car (Middle westbound #2), Bus (Outer ring anticlockwise #5), Car (Outer ring anticlockwise #4), Car (Middle westbound #1), AutoRickshaw (Middle westbound #6), Car (Middle westbound #7), TwoWheeler (Outer ring anticlockwise #3), TwoWheeler (Outer ring anticlockwise #2), AutoRickshaw (Middle westbound #5), Car (Outer ring anticlockwise #1), Bus (Middle eastbound #8)
+Agent overlap samples: 2 (2 pairs) TwoWheeler (South-west block #3) <> Car (South-west block #1); TwoWheeler (South-west block #3) <> Car (East half #3)

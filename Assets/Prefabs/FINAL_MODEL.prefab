@@ -874,6 +874,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6aefb9b2058b4e141bf3ac94d77a7103, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6091077930108869134}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6aefb9b2058b4e141bf3ac94d77a7103, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7041839206182734451}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6aefb9b2058b4e141bf3ac94d77a7103, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7041839206182734452}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6aefb9b2058b4e141bf3ac94d77a7103, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7041839206182734453}
   m_SourcePrefab: {fileID: 100100000, guid: 6aefb9b2058b4e141bf3ac94d77a7103, type: 3}
 --- !u!1 &1718578579645264546 stripped
 GameObject:
@@ -930,6 +939,68 @@ MonoBehaviour:
   motorTorque: 2000
   maxSteerAngle: 30
   brakeTorque: 100000
+--- !u!114 &7041839206182734451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1718578579645264546}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37a1b8c9d3e64f2db6a1c7e8f9024a61, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::CarRLAgent
+  waypoints: []
+  sensorRange: 35
+  targetSpeedKph: 45
+  episodeStepLimit: 2500
+--- !u!114 &7041839206182734452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1718578579645264546}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Policies.BehaviorParameters
+  m_BrainParameters:
+    VectorObservationSize: 43
+    NumStackedVectorObservations: 1
+    m_ActionSpec:
+      m_NumContinuousActions: 2
+      BranchSizes: []
+    VectorActionSize: 3
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 1
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 0
+  m_BehaviorType: 0
+  m_BehaviorName: CarDriving
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!114 &7041839206182734453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1718578579645264546}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.DecisionRequester
+  DecisionPeriod: 1
+  DecisionStep: 0
+  TakeActionsBetweenDecisions: 1
 --- !u!4 &2058794498639112216 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 6aefb9b2058b4e141bf3ac94d77a7103, type: 3}

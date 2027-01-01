@@ -1,0 +1,15 @@
+0,9100000,seen,autopilot,atob,216,3,-36,118,timeout,111.9,54,0,0,,44,Car (Outer ring clockwise #3),0,0,0,0
+1,9100001,seen,autopilot,random,94,1,2,94,reached_B,52.0,4,0,0,,0,,1,0,0,0
+2,9100002,seen,autopilot,atob,206,3,-2,40,timeout,108.6,156,1,0,hit_pedestrian@18,2,RL random Broken-down car (blocking lane),0,0,0,0
+3,9100003,seen,autopilot,random,102,0,122,-18,reached_B,19.7,4,0,0,,0,,0,0,0,0
+4,9100004,seen,autopilot,random,197,1,118,36,reached_B,71.6,3,0,0,,0,,0,0,0,0
+5,9100005,seen,autopilot,atob,154,2,20,2,reached_B,44.9,4,0,0,,0,,1,0,0,0
+6,9100006,seen,autopilot,random,186,0,122,66,reached_B,43.5,4,0,0,,0,,0,0,0,0
+7,9100007,seen,autopilot,atob,150,0,24,2,reached_B,40.2,4,0,0,,0,,0,0,0,0
+8,9100008,seen,autopilot,random,302,2,-182,122,reached_B,138.3,4,0,0,,0,,0,0,0,0
+9,9100009,seen,autopilot,atob,350,2,-170,118,reached_B,144.7,4,0,0,,0,,1,0,0,0
+10,9100010,seen,autopilot,atob,150,2,24,2,timeout,89.9,40,0,0,,0,RL random Broken-down car (blocking lane),1,0,0,0
+11,9100011,seen,autopilot,random,190,0,-70,-118,reached_B,63.9,4,0,0,,0,,1,0,1,0
+12,9100012,seen,autopilot,atob,202,2,-2,36,timeout,107.3,60,0,0,,1,Ambulance (Middle eastbound #1),1,0,0,0
+13,9100013,seen,autopilot,random,216,3,-216,122,timeout,112.0,106,0,0,,0,RL random Parked two-wheeler,1,0,0,0
+14,9100014,seen,autopilot,atob,374,1,-194,118,reached_B,109.0,4,0,0,,0,,0,0,0,0

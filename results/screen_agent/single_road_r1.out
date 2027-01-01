@@ -1,0 +1,12 @@
+Unity window brought to the front.
+Window: Capstone174 - TestTown - Windows, Mac, Linux - Unity 6.3 LTS (6000.3.10f1) <DX12>; capture box (1, 173, 1901, 989)
+Provider groq / qwen/qwen3.8-27b; logging to C:\Users\Anish Kulkarni\Capstone174\DetectionServer\..\results\screen_agent\single_road_r1
+   1  2.61s overtake_pull_out W:800                        Starting from standstill, need to move forward on clear road. | Car is stopped at 0 km/h in the left lane; road ahead is clear and straight with a motorcycle and a vehicle far ahead.
+   2  2.15s overtake_pull_out W:800                        Need to move forward to reach the stopped vehicle for overtaking. | Car is nearly stopped (0.2 km/h) in the left lane; an orange truck/van is stopped in the right lane ahead, and a motorcycle is further ahead in the distance.
+   3  rate limited: stopped, waiting 27 s
+   4  1.93s wait              -:1500                       Oncoming bus blocks overtaking lane; must wait for it to pass. | I am stopped (0 km/h) in the left lane; an oncoming yellow bus is approaching in the opposite lane, blocking my ability to pull out and overtake the broken-down car ahead.
+   5  rate limited: stopped, waiting 26 s
+   6  1.70s wait              -:800                        No game scene visible; do not accelerate blindly. | The screenshot shows a GitHub README page (AirSim), not the Unity driving scene, so I cannot see the road, my lane, or any vehicles. [window not focused]
+   7  rate limited: stopped, waiting 29 s
+   8  1.24s wait              -:800                        No game screenshot yet; hold position. | The screenshot shows a YouTube page, not the Unity driving simulation; no game scene is visible. [window not focused]
+   9  rate limited: stopped, waiting 27 s

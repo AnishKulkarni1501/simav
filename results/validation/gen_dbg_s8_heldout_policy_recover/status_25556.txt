@@ -1,0 +1,10 @@
+8300001 | timeout | still 15 | gap 6.1 | lane 1.5 | final: RL policy (training) | offset -0.2 m, 0 km/h || first over 3.5 m out:  || 72s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+8300002 | timeout | still 0 | gap 9.8 | lane 0.9 | final: RL recovery: backing off to get round || first over 3.5 m out:  || 93s RL policy (training) | offset # m, # km/h || 2s RL recovery: backing off to get round
+8300005 | timeout | still 0 | gap 7.9 | lane -0.7 | final: RL policy (training) | offset -0.6 m, 8 km/h || first over 3.5 m out:  || 84s RL policy (training) | offset # m, # km/h || 2s RL recovery: backing off to get round
+8300006 | timeout | still 4 | gap 10.3 | lane -0.7 | final: RL policy (training) | offset +0.2 m, 0 km/h || first over 3.5 m out:  || 84s RL policy (training) | offset # m, # km/h || 3s RL recovery: backing off to get round
+8300012 | timeout | still 2 | gap 3.4 | lane -0.3 | final: RL policy (training) | offset -0.5 m, 0 km/h || first over 3.5 m out:  || 85s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+8300018 | timeout | still 0 | gap 4.1 | lane 0.8 | final: RL recovery: backing off to get round || first over 3.5 m out:  || 73s RL policy (training) | offset # m, # km/h || 2s RL recovery: backing off to get round
+8300025 | timeout | still 13 | gap 2.7 | lane -0.6 | final: RL policy (training) | offset -0.6 m, 0 km/h || first over 3.5 m out:  || 102s RL policy (training) | offset # m, # km/h || 1s RL recovery: backing off to get round
+8300039 | timeout | still 73 | gap 0.6 | lane 1.2 | final: RL policy (training) | offset -0.6 m, 0 km/h || first over 3.5 m out:  || 99s RL policy (training) | offset # m, # km/h
+8300043 | timeout | still 99 | gap 2.5 | lane 0.4 | final: RL policy (training) | offset -0.1 m, 0 km/h || first over 3.5 m out:  || 102s RL policy (training) | offset # m, # km/h
+8300045 | timeout | still 30 | gap 5.6 | lane -0.2 | final: RL policy (training) | offset -0.6 m, 0 km/h || first over 3.5 m out:  || 99s RL policy (training) | offset # m, # km/h || 3s RL recovery: backing off to get round

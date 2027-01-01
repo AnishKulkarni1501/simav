@@ -1,0 +1,1 @@
+run ppo_tac_rec2 step 8800002 set heldout mode policy seed 7000000 players 4 per_player 50

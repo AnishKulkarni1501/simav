@@ -1,0 +1,58 @@
+hit_town_obstacle,904,random,-237.6,51.4,5.84,5.72,93.5,18.3,Parked car,,4.59,0.28,0.00,0.00,2.8,3.9,0,2.4,0
+hit_placed_obstacle,290,random,-239.2,72.7,5.11,4.97,21.4,12.4,RL random Parked car,,4.39,-2.15,0.00,0.00,2.2,3.9,0,0.8,0
+hit_town_obstacle,575,random,-242.3,37.9,5.77,5.79,58.2,70.5,Parked car,,3.94,0.37,0.00,0.00,2.8,3.9,0,2.3,0
+hit_placed_obstacle,727,random,-239.0,99.6,5.66,5.66,44.9,81.3,RL random Parked car,,4.62,-1.22,0.00,0.00,2.5,3.9,0,1.0,0
+hit_town_obstacle,529,random,-242.3,37.9,5.82,5.78,52.3,14.2,Parked car,,3.93,0.49,0.00,0.00,2.8,3.9,0,2.3,0
+hit_town_obstacle,610,random,-242.3,37.9,0.15,0.16,52.2,14.2,Parked car,,3.93,0.50,0.00,0.00,2.8,3.9,0,2.3,0
+hit_town_obstacle,680,random,-242.3,37.9,0.15,0.15,52.3,14.2,Parked car,,3.93,0.50,0.00,0.00,2.8,3.9,0,2.3,0
+hit_town_obstacle,757,random,-242.3,37.9,0.15,0.17,52.3,14.2,Parked car,,3.92,0.51,0.00,0.00,2.8,3.9,0,2.3,0
+hit_town_obstacle,1502,random,-242.4,37.9,5.86,5.73,106.6,70.6,Parked car,,3.93,0.38,0.00,0.00,2.8,3.9,0,2.4,0
+hit_town_obstacle,895,random,-241.4,82.5,5.78,5.73,56.1,81.4,Parked car,,4.68,0.81,0.00,0.00,2.8,3.9,0,1.4,0
+hit_town_obstacle,1427,random,-242.4,37.9,5.71,5.84,100.3,65.0,Parked car,,3.92,0.37,0.00,0.00,2.8,3.9,0,2.4,0
+hit_scenery,276,random,-240.1,-3.5,3.83,3.74,20.5,7.7,Car reversing out of driveway,,3.36,3.24,0.00,0.00,3.0,3.9,0,0.1,0
+hit_town_obstacle,1119,random,-241.7,38.0,5.77,5.68,84.1,96.9,Parked car,,3.91,1.24,0.00,0.00,2.8,3.9,0,1.7,0
+hit_town_obstacle,596,random,-241.0,82.5,5.75,5.77,38.6,24.1,Parked car,,4.69,1.06,0.00,0.00,2.8,3.9,0,1.0,0
+hit_town_obstacle,895,random,-238.3,60.7,5.74,5.62,33.3,68.1,Parked car,,4.51,-1.64,0.00,0.00,2.8,3.9,0,1.7,0
+hit_town_obstacle,569,random,-242.4,37.9,5.72,5.80,58.3,44.6,Parked car,,3.91,0.38,0.00,0.00,2.8,3.9,0,2.4,0
+hit_placed_obstacle,799,random,-239.0,100.9,5.65,5.61,53.8,61.8,RL random Parked car,,3.99,-0.90,0.00,0.00,2.2,3.9,0,1.0,0
+hit_town_obstacle,527,random,-241.7,38.0,5.86,5.81,50.2,17.6,Parked car,,3.89,1.34,0.00,0.00,2.8,3.9,0,1.7,0
+struck_while_stopped:hit_vehicle_other,433,random,-240.1,55.8,0.47,0.33,38.3,42.7,Car (Residential #2),Normal,4.66,1.55,0.00,0.00,2.3,3.9,0,0.1,0
+hit_town_obstacle,1512,random,-242.3,-9.4,5.80,5.76,129.4,93.1,Parked car,,4.57,0.43,0.00,0.00,2.8,3.9,0,2.3,0
+hit_town_obstacle,1644,random,-242.0,37.9,5.76,5.82,91.4,48.1,Parked car,,3.98,0.57,0.00,0.00,2.8,3.9,0,2.0,0
+struck_while_stopped:hit_vehicle_other,5778,random,-242.7,45.9,0.00,0.00,84.9,48.1,AutoRickshaw (Residential #4),Normal,3.88,-1.25,0.00,0.00,0.3,3.9,0,2.7,0
+hit_town_obstacle,1539,random,-241.8,37.9,5.76,5.79,110.3,66.4,Parked car,,4.00,0.65,0.00,0.00,2.8,3.9,0,1.8,0
+hit_vehicle_front,417,random,-239.9,54.1,4.20,4.09,40.0,10.4,AutoRickshaw (Residential #4),Normal,2.65,1.74,0.00,0.00,2.0,3.9,0,0.1,0
+hit_vehicle_front,409,random,-239.7,55.6,5.77,5.66,34.5,64.1,Car (Residential #2),Normal,2.92,2.00,0.00,0.00,2.0,3.9,0,0.3,0
+hit_town_obstacle,1294,random,-242.4,-9.4,5.85,5.65,99.5,64.1,Parked car,,4.58,0.40,0.00,0.00,2.8,3.9,0,2.4,0
+hit_town_obstacle,322,random,-241.7,38.0,5.75,5.74,28.3,40.2,Parked car,,3.92,1.27,0.00,0.00,2.8,3.9,0,1.7,0
+hit_vehicle_front,420,random,-240.2,53.6,4.25,4.18,40.4,8.2,AutoRickshaw (Residential #3),Normal,3.92,1.34,0.00,0.00,2.1,3.9,0,0.2,0
+hit_town_obstacle,531,random,-242.4,37.9,5.83,5.70,52.2,64.5,Parked car,,3.94,0.36,0.00,0.00,2.8,3.9,0,2.4,0
+hit_town_obstacle,1589,random,-242.4,37.9,5.64,5.82,112.1,57.8,Parked car,,3.93,0.38,0.00,0.00,2.8,3.9,0,2.4,0
+hit_town_obstacle,2630,random,-242.4,-9.4,5.73,5.83,149.6,65.0,Parked car,,4.58,0.34,0.00,0.00,2.8,3.9,0,2.4,0
+hit_town_obstacle,555,random,-242.4,37.9,5.83,5.83,56.2,25.7,Parked car,,3.94,0.35,0.00,0.00,2.8,3.9,0,2.4,0
+hit_town_obstacle,1069,random,-242.0,37.9,5.85,5.73,82.1,94.7,Parked car,,3.98,0.51,0.00,0.00,2.8,3.9,0,2.0,0
+hit_town_obstacle,5544,random,-242.2,-9.4,5.74,5.83,128.8,94.7,Parked car,,4.58,0.54,0.00,0.00,2.8,3.9,0,2.2,0
+hit_placed_obstacle,422,random,-239.3,108.8,5.14,5.11,19.6,46.4,RL random Broken-down car (blocking lane),,3.46,-2.36,0.00,0.00,2.5,3.9,0,0.7,0
+hit_town_obstacle,843,random,-240.7,81.3,5.64,5.75,41.2,46.4,Parked car,,3.37,1.99,0.00,0.00,2.8,3.9,0,0.7,0
+hit_town_obstacle,762,random,-242.3,37.9,5.77,5.79,54.2,32.3,Parked car,,3.94,0.37,0.00,0.00,2.8,3.9,0,2.3,0
+hit_town_obstacle,524,random,-242.4,37.9,5.81,1.43,50.3,62.1,Parked car,,3.93,0.38,0.00,0.00,2.8,3.9,0,2.4,0
+hit_placed_obstacle,298,random,-189.3,119.8,5.69,5.76,21.4,68.9,RL random Broken-down car (blocking lane),,4.46,-2.24,0.00,0.00,2.0,3.9,0,0.2,0
+hit_town_obstacle,1919,random,-239.5,55.9,2.44,2.46,94.7,68.9,Parked car,,0.16,-2.24,0.00,0.00,2.8,3.9,0,0.5,0
+hit_town_obstacle,2521,random,-242.3,-9.4,5.84,5.81,147.6,68.9,Parked car,,4.58,0.35,0.00,0.00,2.8,3.9,0,2.3,0
+hit_town_obstacle,1430,random,-242.4,37.9,5.71,5.79,100.3,82.3,Parked car,,3.92,0.38,0.00,0.00,2.8,3.9,0,2.4,0
+hit_town_obstacle,203,random,-238.8,60.7,4.73,4.75,7.4,20.1,Parked car,,4.42,-2.19,0.00,0.00,2.8,3.9,0,1.2,0
+hit_town_obstacle,1447,random,-242.2,37.9,5.78,5.75,101.4,73.1,Parked car,,3.91,0.68,0.00,0.00,2.8,3.9,0,2.2,0
+hit_vehicle_front,425,random,-241.4,56.4,5.69,5.82,37.8,59.9,Car (Residential #2),Normal,4.59,0.99,0.00,0.00,2.6,3.9,0,1.4,0
+struck_while_stopped:hit_vehicle_other,464,random,-241.4,56.4,0.05,0.06,37.8,59.9,Car (Residential #2),Normal,4.60,0.95,0.00,0.00,2.6,3.9,0,1.4,0
+struck_while_stopped:hit_vehicle_other,578,random,-241.4,56.4,0.29,0.30,37.8,59.9,Car (Residential #2),Normal,4.63,0.82,0.00,0.00,2.6,3.9,0,1.4,0
+struck_while_stopped:hit_vehicle_other,1729,random,-241.4,56.4,0.09,0.10,37.7,59.9,Car (Residential #2),Normal,4.64,0.81,0.00,0.00,2.6,3.9,0,1.4,0
+struck_while_stopped:hit_vehicle_other,5358,random,-241.4,56.4,0.01,0.01,37.7,59.9,Car (Residential #2),Normal,4.64,0.81,0.00,0.00,2.6,3.9,0,1.4,0
+struck_while_stopped:hit_vehicle_other,5360,random,-241.4,56.4,0.00,0.01,37.7,59.9,Car (Residential #2),Normal,4.63,0.81,0.00,0.00,2.6,3.9,0,1.4,0
+hit_town_obstacle,1214,random,-242.2,37.9,5.73,5.80,52.2,6.4,Parked car,,3.96,0.40,0.00,0.00,2.8,3.9,0,2.2,0
+hit_scenery,1439,random,-239.9,3.5,5.64,5.88,117.4,73.2,Car reversing out of driveway,,3.37,-3.11,0.00,0.00,3.0,3.9,0,0.1,0
+hit_placed_obstacle,389,random,-239.2,109.7,4.99,5.00,17.3,92.5,RL random Broken-down car (blocking lane),,4.34,-2.31,0.00,0.00,2.2,3.9,0,0.8,1
+hit_placed_obstacle,929,random,-239.3,109.7,3.59,3.63,17.4,92.5,RL random Broken-down car (blocking lane),,4.42,-2.17,0.00,0.00,2.2,3.9,0,0.7,1
+hit_town_obstacle,521,random,-242.4,37.9,5.90,5.71,52.3,4.9,Parked car,,3.93,0.34,0.00,0.00,2.8,3.9,0,2.4,0
+hit_vehicle_front,331,random,-240.3,60.2,4.98,5.00,29.8,64.1,AutoRickshaw (Residential #1),Normal,3.46,1.45,0.00,0.00,2.3,3.9,0,0.3,0
+hit_town_obstacle,963,random,-239.7,57.5,2.47,2.50,32.5,64.1,Parked car,,1.96,-2.10,0.00,0.00,2.8,3.9,0,0.3,0
+hit_town_obstacle,1693,random,-241.6,-9.4,5.77,5.86,99.5,64.1,Parked car,,4.65,0.69,0.00,0.00,2.8,3.9,0,1.6,0

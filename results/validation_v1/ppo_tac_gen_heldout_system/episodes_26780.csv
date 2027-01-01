@@ -1,0 +1,50 @@
+0,7300000,heldout,system,random,281,1,-194,118,reached_B,88.2,3,0,0,,0,,1,1
+1,7300001,heldout,system,random,188,1,-238,68,timeout,102.7,68,0,0,,51,RL random Parked two-wheeler,0,1
+2,7300002,heldout,system,random,277,0,-198,118,reached_B,87.9,3,0,0,,0,,1,1
+3,7300003,heldout,system,random,277,2,-198,118,timeout,132.3,251,0,0,,0,RL random Broken-down car (blocking lane),0,1
+4,7300004,heldout,system,random,265,1,-242,-24,reached_B,67.4,3,0,0,,0,,3,1
+5,7300005,heldout,system,random,317,1,-158,118,reached_B,81.5,3,0,0,,0,,2,2
+6,7300006,heldout,system,random,265,1,-242,-24,reached_B,65.7,3,0,0,,0,,3,2
+7,7300007,heldout,system,random,214,3,-238,94,timeout,111.3,196,0,0,,102,RL random Parked car,0,1
+8,7300008,heldout,system,random,214,1,-238,94,timeout,111.3,166,0,0,,0,,0,1
+9,7300009,heldout,system,random,212,3,-238,92,timeout,110.7,184,0,0,,95,Parked car,0,1
+10,7300010,heldout,system,random,210,2,-238,90,timeout,110.0,148,0,0,,88,RL random Parked two-wheeler,0,0
+11,7300011,heldout,system,random,267,1,-208,118,timeout,129.0,81,0,0,,0,RL random Broken-down car (blocking lane),0,1
+12,7300012,heldout,system,random,208,2,-238,88,reached_B,74.3,4,0,0,,0,,3,0
+13,7300013,heldout,system,random,208,0,-238,88,reached_B,66.9,4,0,0,,0,,1,1
+14,7300014,heldout,system,random,210,0,-238,90,reached_B,55.7,4,0,0,,0,,1,1
+15,7300015,heldout,system,random,186,0,-238,66,reached_B,57.0,4,0,0,,0,,1,1
+16,7300016,heldout,system,random,307,2,-168,118,timeout,142.3,197,0,0,,113,RL random Broken-down car (blocking lane),1,2
+17,7300017,heldout,system,random,267,1,-208,118,timeout,129.0,217,0,0,,111,RL random Parked car,0,1
+18,7300018,heldout,system,random,257,3,-218,118,timeout,125.6,183,0,0,,0,Parked car,1,3
+19,7300019,heldout,system,random,249,3,-226,118,timeout,123.0,231,0,0,,75,RL random Broken-down car (blocking lane),0,1
+20,7300020,heldout,system,random,311,2,-164,118,timeout,143.6,83,0,0,,0,RL random Broken-down car (blocking lane),1,2
+21,7300021,heldout,system,random,186,1,-238,66,timeout,102.0,92,0,0,,28,AutoRickshaw (Residential #4),0,0
+22,7300022,heldout,system,random,212,0,-238,92,reached_B,67.9,4,0,0,,0,,1,1
+23,7300023,heldout,system,random,214,1,-238,94,timeout,111.3,58,0,0,,56,Parked car,0,1
+24,7300024,heldout,system,random,208,3,-238,88,timeout,109.3,106,0,0,,74,RL random Parked car,1,0
+25,7300025,heldout,system,random,214,0,-238,94,timeout,111.3,178,0,0,,0,Parked car,0,1
+26,7300026,heldout,system,random,214,0,-238,94,reached_B,60.0,4,0,0,,0,,1,1
+27,7300027,heldout,system,random,315,0,-160,118,timeout,145.0,125,0,0,,62,Parked car,0,1
+28,7300028,heldout,system,random,212,1,-238,92,timeout,110.7,194,0,0,,102,RL random Parked two-wheeler,0,0
+29,7300029,heldout,system,random,287,2,-188,118,reached_B,79.4,3,0,0,,0,,2,1
+30,7300030,heldout,system,random,210,1,-238,90,reached_B,55.1,4,0,0,,0,,2,1
+31,7300031,heldout,system,random,283,2,-192,118,timeout,134.3,225,0,0,,42,,0,1
+32,7300032,heldout,system,random,249,0,-226,118,reached_B,110.6,3,0,0,,0,,1,2
+33,7300033,heldout,system,random,283,1,-242,-42,reached_B,70.8,3,0,0,,0,,3,2
+34,7300034,heldout,system,random,285,1,-190,118,timeout,135.0,95,0,0,,81,Parked car,0,1
+35,7300035,heldout,system,random,287,0,-188,118,reached_B,74.3,3,0,0,,0,,1,1
+36,7300036,heldout,system,random,305,3,-170,118,timeout,141.6,105,0,0,,22,RL random Parked car,2,2
+37,7300037,heldout,system,random,186,0,-238,66,timeout,102.0,78,0,0,,0,,0,0
+38,7300038,heldout,system,random,303,2,-172,118,reached_B,104.3,3,1,0,hit_vehicle_front@19,0,,2,2
+39,7300039,heldout,system,random,265,1,-242,-24,reached_B,65.7,3,0,0,,0,,3,2
+40,7300040,heldout,system,random,259,1,-216,118,timeout,126.3,223,0,0,,23,,0,1
+41,7300041,heldout,system,random,265,1,-242,-24,reached_B,70.9,3,0,0,,0,,3,1
+42,7300042,heldout,system,random,210,0,-238,90,reached_B,62.5,4,0,0,,0,,1,1
+43,7300043,heldout,system,random,188,0,-238,68,reached_B,63.1,4,0,0,,0,,1,1
+44,7300044,heldout,system,random,315,3,-160,118,timeout,145.0,123,0,0,,0,RL random Parked car,1,3
+45,7300045,heldout,system,random,283,1,-242,-42,timeout,134.4,163,0,0,,70,,1,2
+46,7300046,heldout,system,random,297,0,-178,118,reached_B,84.2,3,0,0,,0,,1,1
+47,7300047,heldout,system,random,267,0,-208,118,reached_B,87.5,3,0,0,,0,,1,2
+48,7300048,heldout,system,random,265,0,-210,118,reached_B,85.1,3,0,0,,0,,1,1
+49,7300049,heldout,system,random,261,1,-214,118,reached_B,95.0,3,0,0,,0,,2,1

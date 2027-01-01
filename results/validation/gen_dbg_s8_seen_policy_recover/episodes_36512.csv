@@ -1,0 +1,75 @@
+0,8000000,seen,policy,random,213,3,-2,26,timeout,111.2,125,0,0,,86,Car (West half #6),2,0,0,0
+1,8000001,seen,policy,atob,358,1,-178,118,reached_B,146.0,4,0,0,,0,,0,0,0,2
+2,8000002,seen,policy,random,178,3,-2,-58,reached_B,44.7,4,0,0,,0,,2,0,0,0
+3,8000003,seen,policy,random,315,3,-38,118,reached_B,64.6,3,0,0,,0,,2,0,0,0
+4,8000004,seen,policy,atob,150,0,24,2,reached_B,30.2,4,0,0,,0,,0,0,0,0
+5,8000005,seen,policy,random,283,1,-2,-50,reached_B,84.3,3,1,0,hit_vehicle_front@74,0,TwoWheeler (West half #7),1,0,0,1
+6,8000006,seen,policy,atob,230,0,-50,118,reached_B,100.9,4,0,0,,0,,0,0,0,2
+7,8000007,seen,policy,random,179,1,-122,60,reached_B,35.6,3,0,0,,0,,0,0,0,0
+8,8000008,seen,policy,random,404,1,-2,-58,reached_B,109.3,4,0,0,,0,,1,0,0,0
+9,8000009,seen,policy,atob,318,0,-122,-25,reached_B,133.4,4,0,0,,0,,2,0,0,1
+10,8000010,seen,policy,random,385,3,122,32,reached_B,127.6,5,2,0,hit_placed_obstacle@43;hit_placed_obstacle@103,0,,2,0,0,1
+11,8000011,seen,policy,atob,343,0,-57,-118,reached_B,87.2,3,0,0,,0,,2,0,0,0
+12,8000012,seen,policy,random,317,0,84,-2,reached_B,77.8,3,1,0,hit_vehicle_front@43,0,,0,0,0,1
+13,8000013,seen,policy,atob,158,1,16,2,reached_B,34.0,4,0,0,,0,,1,0,0,0
+14,8000014,seen,policy,atob,208,3,-28,118,timeout,109.3,208,1,0,hit_vehicle_front@101,1,,0,0,0,1
+15,8000015,seen,policy,random,208,2,88,118,reached_B,42.5,4,0,0,,0,,0,0,0,0
+16,8000016,seen,policy,atob,184,0,-2,18,reached_B,92.2,4,0,0,,0,,1,0,0,1
+17,8000017,seen,policy,random,210,3,-118,90,reached_B,38.2,4,0,0,,0,,1,0,0,0
+18,8000018,seen,policy,atob,150,2,24,2,reached_B,31.7,4,0,0,,0,,1,0,0,0
+19,8000019,seen,policy,random,102,1,-18,118,reached_B,62.5,4,0,0,,0,Car (West half #6),1,0,0,0
+20,8000020,seen,policy,random,201,3,-2,-88,reached_B,90.2,3,1,0,hit_pedestrian@46,0,,2,0,0,2
+21,8000021,seen,policy,atob,215,3,-2,-42,timeout,111.7,97,3,0,hit_placed_obstacle@36;hit_vehicle_front@81;hit_vehicle_front@89,23,Car (North-east block #4),1,0,0,3
+22,8000022,seen,policy,random,295,0,-176,122,reached_B,103.3,3,0,0,,0,AutoRickshaw (Outer ring clockwise #4),0,0,0,0
+23,8000023,seen,policy,atob,273,1,-2,-100,timeout,131.0,197,1,1,struck:hit_pedestrian@21;hit_vehicle_other@110,21,TwoWheeler (East half #8),0,0,0,0
+24,8000024,seen,policy,random,454,2,101,-2,reached_B,142.1,4,1,0,hit_pedestrian@70,0,,0,0,0,0
+25,8000025,seen,policy,random,533,2,-174,122,timeout,217.8,501,0,0,,186,Car (Residential #2),0,0,0,0
+26,8000026,seen,policy,random,213,2,26,2,reached_B,42.9,3,0,0,,0,,2,0,0,0
+27,8000027,seen,policy,random,267,3,-28,122,timeout,129.2,45,2,0,hit_placed_obstacle@47;hit_placed_obstacle@55,35,AutoRickshaw (East half #2),2,0,0,2
+28,8000028,seen,policy,atob,270,1,-90,118,reached_B,95.7,4,1,0,hit_vehicle_front@3,0,,0,0,0,2
+29,8000029,seen,policy,random,259,3,-2,94,reached_B,59.2,3,0,0,,0,,2,0,0,0
+30,8000030,seen,policy,atob,274,3,-100,2,timeout,131.2,120,0,0,,49,TwoWheeler (North-east block #3),2,0,0,0
+31,8000031,seen,policy,random,176,2,-122,-56,reached_B,32.0,4,0,0,,0,,0,0,0,0
+32,8000032,seen,policy,random,176,3,2,56,reached_B,63.3,4,0,0,,0,,0,0,0,0
+33,8000033,seen,policy,atob,217,3,-2,-44,reached_B,61.4,3,0,0,,0,,2,0,0,0
+34,8000034,seen,policy,random,277,2,-122,-44,timeout,132.2,105,1,0,hit_vehicle_front@72,52,Ambulance (East half #1),2,0,0,1
+35,8000035,seen,policy,atob,369,2,-83,-118,timeout,163.0,207,4,0,hit_placed_obstacle@41;hit_placed_obstacle@50;hit_placed_obstacle@60;hit_placed_obstacle@88,75,RL random Broken-down car (blocking lane),1,0,0,4
+36,8000036,seen,policy,random,283,1,-122,-50,reached_B,54.6,3,0,0,,0,,1,0,0,0
+37,8000037,seen,policy,random,378,2,-146,122,timeout,166.0,270,0,0,,34,AutoRickshaw (Residential #1),0,0,0,0
+38,8000038,seen,policy,atob,202,2,-2,36,timeout,107.3,102,2,0,hit_vehicle_front@70;hit_vehicle_front@84,0,,0,0,0,2
+39,8000039,seen,policy,random,208,3,-88,-118,timeout,109.3,126,0,0,,63,AutoRickshaw (West half #2),1,0,0,1
+40,8000040,seen,policy,atob,194,1,-20,2,reached_B,44.2,4,0,0,,0,,1,0,0,0
+41,8000041,seen,policy,random,195,3,-122,44,timeout,105.2,91,4,1,hit_pedestrian@45;hit_placed_obstacle@80;hit_pedestrian@86;hit_placed_obstacle@96;struck:hit_pedestrian@99,0,Jaywalker,0,0,0,3
+42,8000042,seen,policy,atob,198,0,-18,118,timeout,105.9,198,0,0,,90,AutoRickshaw (Outer ring clockwise #2),0,0,0,0
+43,8000043,seen,policy,random,304,3,-184,-118,reached_B,94.7,4,1,0,hit_placed_obstacle@48,0,,2,0,0,1
+44,8000044,seen,policy,random,210,0,-90,122,reached_B,38.8,4,0,0,,0,,0,0,0,0
+45,8000045,seen,policy,atob,452,2,-238,89,reached_B,172.2,4,0,0,,0,,0,0,0,3
+46,8000046,seen,policy,random,214,1,94,-2,reached_B,75.5,4,0,1,struck:hit_pedestrian@42,0,TwoWheeler (South-west block #3),1,0,0,0
+47,8000047,seen,policy,atob,150,1,24,2,reached_B,32.7,4,0,0,,0,,1,0,0,0
+48,8000048,seen,policy,random,184,1,-56,118,reached_B,63.9,4,1,0,hit_animal@32,0,,1,0,0,0
+49,8000049,seen,policy,random,191,0,-2,42,reached_B,42.9,3,0,0,,0,,0,0,0,0
+50,8000050,seen,policy,atob,199,3,-2,-26,timeout,106.3,85,0,0,,76,Car (North-east block #2),2,0,0,0
+51,8000051,seen,policy,random,181,1,-118,-58,reached_B,38.6,3,0,0,,0,,1,0,0,0
+52,8000052,seen,policy,atob,446,1,-238,95,reached_B,182.1,4,0,0,,0,,1,0,0,3
+53,8000053,seen,policy,random,169,2,-50,122,reached_B,37.9,3,0,0,,0,,0,0,0,0
+54,8000054,seen,policy,atob,438,3,-238,103,timeout,186.0,428,1,0,hit_vehicle_other@83,103,AutoRickshaw (Residential #3),1,0,0,3
+55,8000055,seen,policy,atob,150,2,24,2,reached_B,32.1,4,0,0,,0,,1,0,0,0
+56,8000056,seen,policy,random,253,1,-118,20,reached_B,114.6,5,1,0,hit_animal@37,0,,1,0,0,1
+57,8000057,seen,policy,atob,150,2,24,2,reached_B,33.0,4,0,0,,0,,2,0,0,0
+58,8000058,seen,policy,random,208,3,-88,122,reached_B,37.6,4,0,0,,0,,0,0,0,0
+59,8000059,seen,policy,atob,150,1,24,2,reached_B,43.6,4,1,0,hit_vehicle_front@20,0,,1,0,0,1
+60,8000060,seen,policy,random,380,3,-122,-28,timeout,166.6,226,2,0,hit_placed_obstacle@76;hit_vehicle_other@82,85,RL random Parked two-wheeler,1,0,0,1
+61,8000061,seen,policy,random,299,3,118,54,timeout,139.8,215,1,0,hit_placed_obstacle@19,34,RL random Parked car,0,0,0,1
+62,8000062,seen,policy,atob,150,2,24,2,reached_B,31.9,4,0,0,,0,,1,0,0,0
+63,8000063,seen,policy,random,189,2,-122,44,reached_B,48.0,3,2,0,hit_placed_obstacle@19;hit_placed_obstacle@29,0,,1,0,0,1
+64,8000064,seen,policy,atob,150,0,24,2,reached_B,30.3,4,0,0,,0,,0,0,0,0
+65,8000065,seen,policy,random,204,0,-118,84,reached_B,63.5,4,0,0,,0,,0,0,0,0
+66,8000066,seen,policy,random,200,0,-80,122,reached_B,39.0,4,0,0,,0,,0,0,0,0
+67,8000067,seen,policy,atob,152,2,22,2,reached_B,32.3,4,0,0,,0,,1,0,0,0
+68,8000068,seen,policy,random,190,0,118,-70,reached_B,33.4,4,0,0,,0,,0,0,0,0
+69,8000069,seen,policy,atob,473,1,-180,-118,reached_B,92.1,5,0,0,,0,,1,0,0,0
+70,8000070,seen,policy,random,275,1,122,42,timeout,131.6,39,3,0,hit_vehicle_front@63;hit_vehicle_front@64;hit_vehicle_front@74,23,TwoWheeler (West half #7),0,0,0,2
+71,8000071,seen,policy,atob,349,3,-63,-118,timeout,156.3,283,1,0,hit_vehicle_front@17,130,Car (East half #7),1,0,0,1
+72,8000072,seen,policy,random,257,0,-122,102,reached_B,59.0,3,0,0,,0,,0,0,0,0
+73,8000073,seen,policy,random,169,1,118,-56,reached_B,35.0,3,0,0,,0,,1,0,0,0
+74,8000074,seen,policy,atob,266,2,-86,118,timeout,128.6,112,0,0,,0,Car (East half #7),0,0,0,2

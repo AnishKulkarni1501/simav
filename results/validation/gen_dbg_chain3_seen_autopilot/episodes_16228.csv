@@ -1,0 +1,58 @@
+0,9300000,seen,autopilot,atob,282,0,-102,118,reached_B,111.8,4,0,0,,0,,0,0,0,0
+1,9300001,seen,autopilot,random,213,1,26,2,reached_B,56.8,3,0,0,,0,,0,0,0,0
+2,9300002,seen,autopilot,atob,360,1,-122,-67,timeout,159.9,152,0,0,,11,Car (Middle eastbound #3),1,0,0,0
+3,9300003,seen,autopilot,random,273,1,-122,86,reached_B,114.7,3,0,0,,0,,0,0,0,0
+4,9300004,seen,autopilot,atob,154,1,20,2,reached_B,40.8,4,0,0,,0,,0,0,0,0
+5,9300005,seen,autopilot,atob,150,2,24,2,timeout,89.9,84,0,0,,23,,0,0,0,0
+6,9300006,seen,autopilot,random,392,1,118,-46,reached_B,146.9,4,0,0,,0,,0,0,0,0
+7,9300007,seen,autopilot,random,372,3,-2,-26,timeout,164.0,262,0,0,,0,,1,0,0,0
+8,9300008,seen,autopilot,random,205,2,-2,-92,reached_B,88.2,3,0,0,,0,,2,0,0,0
+9,9300009,seen,autopilot,atob,154,0,20,2,reached_B,46.4,4,0,0,,0,,0,0,0,0
+10,9300010,seen,autopilot,random,285,0,122,52,reached_B,71.8,5,0,0,,0,,0,0,0,0
+11,9300011,seen,autopilot,random,211,0,28,122,reached_B,63.8,3,0,0,,0,,0,0,0,0
+12,9300012,seen,autopilot,random,215,0,24,2,reached_B,44.7,3,0,0,,0,,0,0,0,0
+13,9300013,seen,autopilot,random,261,1,118,92,reached_B,84.3,3,0,0,,0,,1,0,0,0
+14,9300014,seen,autopilot,atob,463,3,-170,-118,reached_B,160.9,5,0,0,,0,,2,0,0,0
+15,9300015,seen,autopilot,random,188,0,2,68,reached_B,41.6,4,0,0,,0,,0,0,0,0
+16,9300016,seen,autopilot,random,212,3,-212,122,reached_B,56.8,4,0,0,,0,,1,0,0,0
+17,9300017,seen,autopilot,atob,221,3,-2,78,reached_B,71.2,3,0,0,,0,,2,0,0,0
+18,9300018,seen,autopilot,random,280,1,40,-122,reached_B,60.9,4,0,0,,0,,1,0,0,0
+19,9300019,seen,autopilot,atob,436,2,-238,105,reached_B,119.7,4,0,0,,0,,3,0,0,0
+20,9300020,seen,autopilot,random,257,2,-122,-18,timeout,125.8,173,0,0,,4,Shopper (crossing),1,0,0,0
+21,9300021,seen,autopilot,atob,236,0,-56,118,reached_B,71.1,4,0,0,,0,,0,0,0,0
+22,9300022,seen,autopilot,atob,150,2,24,2,reached_B,48.8,4,0,0,,0,,0,0,0,0
+23,9300023,seen,autopilot,random,285,1,-166,122,reached_B,103.5,3,0,0,,0,,1,0,0,0
+24,9300024,seen,autopilot,random,280,3,-160,-118,timeout,133.3,144,0,0,,0,TwoWheeler (West half #5),1,0,1,0
+25,9300025,seen,autopilot,random,270,2,30,118,reached_B,87.8,4,0,0,,0,,2,0,0,0
+26,9300026,seen,autopilot,atob,220,1,-40,118,reached_B,70.7,4,0,0,,0,,0,0,0,0
+27,9300027,seen,autopilot,random,255,3,-2,-22,reached_B,119.0,3,0,0,,0,,1,0,0,0
+28,9300028,seen,autopilot,random,86,1,2,-34,reached_B,32.9,4,0,0,,0,,0,0,0,0
+29,9300029,seen,autopilot,atob,446,2,-238,95,reached_B,127.4,4,0,0,,0,,1,0,0,0
+30,9300030,seen,autopilot,random,187,1,-2,46,reached_B,67.9,3,0,0,,0,,1,0,0,0
+31,9300031,seen,autopilot,atob,242,2,-62,118,reached_B,61.8,4,0,0,,0,,2,0,0,0
+32,9300032,seen,autopilot,random,188,1,118,-68,reached_B,41.7,4,0,0,,0,,0,0,0,0
+33,9300033,seen,autopilot,atob,459,2,-166,-118,timeout,193.0,277,1,0,hit_placed_obstacle@56,40,,1,0,0,0
+34,9300034,seen,autopilot,atob,388,3,-122,-95,timeout,169.2,210,1,0,hit_placed_obstacle@19,16,Shopper (crossing),3,0,0,0
+35,9300035,seen,autopilot,random,208,3,-88,-118,reached_B,53.8,4,0,0,,0,,2,0,0,0
+36,9300036,seen,autopilot,random,165,0,-122,68,reached_B,55.1,3,0,0,,0,,0,0,0,0
+37,9300037,seen,autopilot,random,165,3,118,68,reached_B,75.3,3,0,0,,0,,1,0,0,0
+38,9300038,seen,autopilot,atob,150,1,24,2,reached_B,41.4,4,0,0,,0,,0,0,0,0
+39,9300039,seen,autopilot,random,207,1,-2,-88,timeout,109.2,67,0,0,,21,Car (North-east block #4),0,0,0,0
+40,9300040,seen,autopilot,random,394,0,-162,122,timeout,171.3,186,0,0,,11,Shopper (crossing),1,0,0,0
+41,9300041,seen,autopilot,atob,150,0,24,2,reached_B,33.3,4,0,0,,0,,0,0,0,0
+42,9300042,seen,autopilot,random,204,2,-2,-84,timeout,108.0,52,0,0,,35,Car (East half #3),0,0,0,0
+43,9300043,seen,autopilot,atob,394,2,-214,118,timeout,171.3,62,0,0,,81,AutoRickshaw (East half #5),1,0,0,0
+44,9300044,seen,autopilot,random,308,1,-188,-118,reached_B,84.3,4,0,0,,0,,2,0,0,0
+45,9300045,seen,autopilot,atob,542,1,-238,-1,timeout,220.6,542,0,0,,198,,0,0,0,0
+46,9300046,seen,autopilot,atob,194,2,-2,28,timeout,104.6,154,1,0,hit_pedestrian@8,35,RL random Parked car,0,0,0,0
+47,9300047,seen,autopilot,random,271,2,-122,88,reached_B,92.6,3,0,0,,0,,0,0,0,0
+48,9300048,seen,autopilot,random,216,1,-24,-122,reached_B,71.2,4,0,0,,0,,0,0,0,0
+49,9300049,seen,autopilot,random,303,2,-50,118,reached_B,125.4,3,0,0,,0,,1,0,0,0
+50,9300050,seen,autopilot,atob,213,3,-2,86,timeout,111.1,173,0,0,,83,AutoRickshaw (Outer ring clockwise #2),0,0,0,0
+51,9300051,seen,autopilot,random,308,0,68,-122,reached_B,63.9,4,0,0,,0,,0,0,0,0
+52,9300052,seen,autopilot,random,199,2,86,-2,reached_B,72.4,3,0,0,,0,,1,0,0,0
+53,9300053,seen,autopilot,random,424,3,-72,122,reached_B,113.3,4,0,0,,0,,3,0,0,0
+54,9300054,seen,autopilot,random,201,2,-2,38,reached_B,61.1,3,0,0,,0,,1,0,0,0
+55,9300055,seen,autopilot,atob,422,1,-136,-118,reached_B,178.1,4,0,0,,0,,2,0,0,0
+56,9300056,seen,autopilot,random,199,0,-2,-80,timeout,106.5,21,0,0,,0,,1,0,0,0
+57,9300057,seen,autopilot,atob,240,2,-60,118,timeout,119.9,200,0,0,,54,RL random Parked car,0,0,0,0

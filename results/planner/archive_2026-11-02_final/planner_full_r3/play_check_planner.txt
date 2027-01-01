@@ -1,0 +1,338 @@
+LLM planner drive check in Assets/Scenes/TestTown.unity; route: Road route 1317 m via 8 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0       1317           0  Manual controls
+  2.5   -91.7  -118.0   11.6  yes           2.0       1313           0  LLM plan: Follow | Following road route | route 1313 m left, lane err +0.0 m
+  4.5   -83.2  -118.1   13.4  yes           1.9       1305           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at speed.) | Pothole in lane in 13 m | route 1305 m left, lane err +0.1 m | offset +0.8 m
+  -- traffic moving 48
+  6.5   -76.8  -118.5   11.5  yes           1.5       1299           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at speed.) | Pothole in lane in 7 m | route 1299 m left, lane err +0.5 m | offset +0.8 m
+  8.5   -70.5  -118.7   11.3  yes           1.3       1293           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at speed.) | Pothole in lane in 0 m | route 1293 m left, lane err +0.7 m | offset +0.8 m
+ 10.5   -62.9  -118.6   15.8  yes           1.3       1285           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at speed.) | Following Car at 18.3 m [Broken-down car (blocking lane)] | route 1285 m left, lane err +0.6 m
+ 12.5   -56.0  -118.1    7.0  yes           1.9       1277           0  LLM plan: Overtake 15 km/h (Leader stationary with hazard lights; passing option available.) | Following road route | route 1277 m left, lane err +0.1 m | offset -1.0 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 14.5   -49.9  -116.6   13.7  yes           3.3       1271           0  LLM plan: Overtake 15 km/h (Leader stationary with hazard lights; passing option available.) | Approaching uncontrolled junction | route 1271 m left, lane err -1.4 m | offset -3.4 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 16.5   -42.3  -114.6   14.3  yes           5.3       1265           0  LLM plan: Overtake 15 km/h (Leader stationary with hazard lights; passing option available.) | Approaching uncontrolled junction | route 1265 m left, lane err -3.4 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 18.5   -34.9  -114.1    9.5  yes           5.9       1257           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction behind leader.) | Approaching uncontrolled junction | route 1257 m left, lane err -3.9 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 20.5   -29.6  -114.2    9.7  yes           5.9       1251           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction behind leader.) | Approaching uncontrolled junction | route 1251 m left, lane err -3.9 m | offset -2.7 m
+ 22.5   -24.4  -114.9    8.4  yes           5.1       1247           0  LLM plan: Follow 10 km/h (Following moving car and approaching uncontrolled junction) | Yielding at uncontrolled junction (14 m) | route 1247 m left, lane err -3.1 m | offset -0.3 m
+ 24.5   -20.5  -116.0    6.2  yes           4.0       1243           0  LLM plan: Follow 10 km/h (Following moving car and approaching uncontrolled junction) | Yielding at uncontrolled junction (10 m) | route 1243 m left, lane err -2.0 m
+ 26.5   -18.4  -116.6    3.4  yes           3.5       1241           0  LLM plan: Follow 10 km/h (Following moving car and approaching uncontrolled junction) | Yielding at uncontrolled junction (8 m) | route 1241 m left, lane err -1.5 m
+ 28.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 10 km/h (Following moving car and approaching uncontrolled junction) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+ 30.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 10 km/h (Following moving car and approaching uncontrolled junction) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+ 32.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction.) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+ 34.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction.) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+  -- traffic moving 34
+ 36.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction.) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+ 38.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction.) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+ 40.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction.) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+ 42.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction.) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+ 44.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 8 km/h (Yielding at uncontrolled junction ahead.) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+ 46.5   -17.9  -116.7    0.0  yes           3.3       1239           0  LLM plan: Follow 8 km/h (Yielding at uncontrolled junction ahead.) | Yielding at uncontrolled junction (6 m) | route 1239 m left, lane err -1.3 m
+ 48.5   -15.7  -117.2    7.5  yes           2.8       1237           0  LLM plan: Follow 8 km/h (Yielding at uncontrolled junction ahead.) | Approaching uncontrolled junction | route 1237 m left, lane err -0.9 m
+ 50.5   -11.5  -117.7    7.1  yes           2.3       1233           0  LLM plan: Follow 8 km/h (Yielding at uncontrolled junction ahead.) | Following TwoWheeler at 6.8 m [TwoWheeler (Outer ring anticlockwise #7)] | route 1233 m left, lane err -0.3 m
+ 52.5    -7.4  -117.2    7.7  yes           4.5       1229           0  LLM plan: Follow 8 km/h (Yielding at uncontrolled junction ahead.) | Following road route | route 1229 m left, lane err -0.8 m
+ 54.5    -4.0  -114.6    7.7  yes           7.0       1225           0  LLM plan: Follow 8 km/h (Yielding at uncontrolled junction ahead.) | Following road route | route 1225 m left, lane err -1.2 m
+ 56.5    -1.9  -109.5   14.3  yes           2.2       1219           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at limit.) | Following road route | route 1219 m left, lane err +0.1 m
+ 58.5    -1.6  -107.8    0.0  yes           1.6       1217           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at limit.) | Stopped behind Car at 2.3 m [Car (West half #6)] | route 1217 m left, lane err +0.4 m
+ 60.5    -2.0  -109.9    6.1  yes           2.2       1217           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at limit.) | Backing up to get round an obstacle
+ 62.5    -2.5  -113.3    6.1  yes           4.9       1217           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at limit.) | Backing up to get round an obstacle
+ 64.5    -2.7  -114.1    4.5  yes           5.9       1217           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at limit.) | Following road route | route 1217 m left, lane err -0.8 m
+  -- traffic moving 38
+ 66.5    -1.9  -110.2    4.7  yes           2.2       1217           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at limit.) | Following Car at 4.7 m [Car (West half #6)] | route 1217 m left, lane err +0.1 m
+ 68.5    -1.7  -107.6    8.6  yes           1.7       1217           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising safely.) | Following road route | route 1217 m left, lane err +0.3 m
+ 70.5    -1.6  -101.7    3.3  yes           1.6       1211           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising safely.) | Following Pedestrian at 4.1 m [Jaywalker] | route 1211 m left, lane err +0.4 m
+ 72.5    -1.6  -101.0    0.0  yes           1.6       1209           0  LLM plan: Wait 0 km/h (Pedestrian directly ahead in path.) | Stopped behind Pedestrian at 3.4 m [Jaywalker] | route 1209 m left, lane err +0.3 m
+ 74.5    -1.6  -101.0    0.0  yes           1.6       1209           0  LLM plan: Wait 0 km/h (Pedestrian directly ahead in path.) | Following road route | route 1209 m left, lane err +0.3 m
+ 76.5    -1.6  -101.0    0.0  yes           1.6       1209           0  LLM plan: Wait 0 km/h (Pedestrian directly ahead in path.) | Following road route | route 1209 m left, lane err +0.3 m
+ 78.5    -1.7   -98.3   10.2  yes           1.7       1207           0  LLM plan: Follow 15 km/h (Road is clear ahead, resuming normal driving.) | Following road route | route 1207 m left, lane err +0.3 m
+ 80.5    -1.9   -91.2   14.2  yes           1.9       1199           0  LLM plan: Follow 15 km/h (Road is clear ahead, resuming normal driving.) | Following road route | route 1199 m left, lane err +0.1 m
+ 82.5    -2.0   -83.2   14.5  yes           2.0       1191           0  LLM plan: Follow 15 km/h (Road is clear ahead, resuming normal driving.) | Following road route | route 1191 m left, lane err +0.0 m
+ 84.5    -2.0   -75.1   14.4  yes           2.0       1183           0  LLM plan: Follow 15 km/h (Road is clear ahead, resuming normal driving.) | Following road route | route 1183 m left, lane err +0.0 m
+ 86.5    -2.0   -67.2   14.2  yes           2.0       1175           0  LLM plan: Follow 15 km/h (Road is clear ahead, resuming normal driving.) | Following road route | route 1175 m left, lane err +0.0 m
+ 88.5    -2.0   -58.7   17.8  yes           2.0       1167           0  LLM plan: Follow 22 km/h (Road is clear ahead, continuing to cruise.) | Following road route | route 1167 m left, lane err +0.0 m
+ 90.5    -2.0   -55.4    0.0  yes           2.0       1165           0  LLM plan: Wait 0 km/h (Pedestrian directly ahead in path.) | Following road route | route 1165 m left, lane err +0.0 m
+ 92.5    -2.0   -55.4    0.0  yes           2.0       1165           0  LLM plan: Wait 0 km/h (Pedestrian directly ahead in path.) | Stopped behind Car at 15.6 m [Car (East half #4)] | route 1165 m left, lane err +0.0 m
+ 94.5    -2.0   -55.4    0.0  yes           2.0       1165           0  LLM plan: Wait 0 km/h (Pedestrian directly ahead in path.) | Stopped behind Pedestrian at 0.4 m [Jaywalker] | route 1165 m left, lane err +0.0 m
+  -- traffic moving 42
+     stuck 35s AutoRickshaw (West half #3): Normal v=0 lat=+0.0 leader=Car (East half #6)(Car) gap=17.7 junction-stop=1.9 at=(-16,122)
+     stuck 89s TwoWheeler (Wrong-way scooter #1): Normal v=0 lat=-6.1 leader=Broken-down car (blocking lane)(Car) gap=1.8 at=(-35,-119)
+     stuck 45s Bus (Middle eastbound #8): Normal v=0 lat=+0.0 leader=Closed lane(Static) gap=42.8 junction-stop=1.8 at=(-15,6)
+     stuck 29s Bus (Outer ring clockwise #8): Normal v=0 lat=+0.0 junction-stop=1.9 at=(-15,126)
+     stuck 51s Car (South-west block #1): Normal v=0 lat=+0.0 leader=TwoWheeler (North-east block #3)(TwoWheeler) gap=37.9 junction-stop=2.0 at=(-15,2)
+     stuck 37s Car (Middle eastbound #7): Normal v=0 lat=+0.0 leader=Hand cart(Static) gap=2.0 at=(-45,6)
+ 96.5    -2.0   -55.4    0.0  yes           2.0       1165           0  LLM plan: Wait 0 km/h (Pedestrian too close in front.) | Stopped behind Pedestrian at 0.1 m [Jaywalker] | route 1165 m left, lane err +0.0 m
+ 98.5    -2.0   -55.4    0.0  yes           2.0       1165           0  LLM plan: Wait 0 km/h (Pedestrian too close in front.) | Following road route | route 1165 m left, lane err +0.0 m
+100.5    -2.0   -55.4    0.0  yes           2.0       1165           0  LLM plan: Wait 0 km/h (Pedestrian too close in front.) | Following road route | route 1165 m left, lane err +0.0 m
+102.5    -2.0   -55.4    1.4  yes           2.0       1165           0  LLM plan: Overtake 15 km/h (Leader is nearly stationary, left lane available for passing.) | Following road route | route 1165 m left, lane err +0.0 m
+104.5    -2.0   -51.5   11.5  yes           2.0       1161           0  LLM plan: Overtake 15 km/h (Leader is nearly stationary, left lane available for passing.) | Following road route | route 1161 m left, lane err +0.0 m
+106.5    -2.0   -44.3   13.6  yes           2.0       1153           0  LLM plan: Overtake 15 km/h (Leader is nearly stationary, left lane available for passing.) | Waiting at red light (34 m) | route 1153 m left, lane err +0.0 m
+108.5    -2.0   -38.1    7.5  yes           2.0       1147           0  LLM plan: Follow 10 km/h (Approaching red light junction behind stopped car) | Waiting at red light (28 m) | route 1147 m left, lane err +0.0 m
+110.5    -2.0   -34.9    3.7  yes           2.0       1143           0  LLM plan: Follow 10 km/h (Approaching red light junction behind stopped car) | Waiting at red light (24 m) | route 1143 m left, lane err +0.0 m
+112.5    -2.0   -32.2    7.9  yes           2.0       1141           0  LLM plan: Follow 10 km/h (Approaching red light junction behind stopped car) | Waiting at red light (22 m) | route 1141 m left, lane err +0.0 m
+114.5    -2.0   -27.7    7.5  yes           2.0       1137           0  LLM plan: Follow 10 km/h (Approaching red light junction behind stopped car) | Following Car at 7.5 m [Car (East half #4)] | route 1137 m left, lane err +0.0 m
+116.5    -2.0   -24.2    6.1  yes           2.0       1133           0  LLM plan: Follow 10 km/h (Approaching red light junction behind stopped car) | Following Car at 5.5 m [Car (East half #4)] | route 1133 m left, lane err +0.0 m
+118.5    -2.0   -20.1    8.9  yes           2.0       1129           0  LLM plan: Follow 10 km/h (Approaching red light junction behind stopped car) | Following Car at 10.7 m [Car (East half #4)] | route 1129 m left, lane err +0.0 m
+120.5    -2.0   -15.3    7.8  yes           2.0       1123           0  LLM plan: Follow 8 km/h (Approaching junction with leader ahead.) | Following Car at 21.4 m [Car (East half #4)] | route 1123 m left, lane err +0.0 m
+122.5    -2.0   -10.9    7.9  yes           2.0       1119           0  LLM plan: Follow 8 km/h (Approaching junction with leader ahead.) | Following road route | route 1119 m left, lane err +0.0 m
+124.5    -2.0    -6.6    7.8  yes           4.8       1115           0  LLM plan: Follow 8 km/h (Approaching junction with leader ahead.) | Following road route | route 1115 m left, lane err +0.0 m
+  -- traffic moving 36
+126.5    -2.0    -2.2    7.9  yes           9.0       1111           0  LLM plan: Follow 8 km/h (Approaching junction with leader ahead.) | Following road route | route 1111 m left, lane err +0.0 m
+128.5    -2.0     2.1    7.7  yes           9.3       1107           0  LLM plan: Follow 8 km/h (Approaching junction with leader ahead.) | Following Pedestrian at 23.2 m [Jaywalker] | route 1107 m left, lane err +0.0 m
+130.5    -2.0     6.4    7.6  yes           5.2       1103           0  LLM plan: Follow 8 km/h (Approaching junction with leader ahead.) | Following Pedestrian at 19.0 m [Jaywalker] | route 1103 m left, lane err +0.0 m
+132.5    -2.0     9.8    4.9  yes           2.4       1099           0  LLM plan: Follow 5 km/h (Following pedestrian at low speed) | Following road route | route 1099 m left, lane err +0.0 m
+134.5    -2.0    12.5    5.0  yes           2.0       1097           0  LLM plan: Follow 5 km/h (Following pedestrian at low speed) | Following road route | route 1097 m left, lane err +0.0 m
+136.5    -2.0    15.3    5.0  yes           2.0       1093           0  LLM plan: Follow 5 km/h (Following pedestrian at low speed) | Following road route | route 1093 m left, lane err +0.0 m
+138.5    -2.0    18.0    4.9  yes           2.0       1091           0  LLM plan: Follow 5 km/h (Following pedestrian at low speed) | Following road route | route 1091 m left, lane err +0.0 m
+140.5    -2.0    20.7    5.0  yes           2.0       1087           0  LLM plan: Follow 5 km/h (Following pedestrian at low speed) | Following road route | route 1087 m left, lane err +0.0 m
+142.5    -2.0    23.5    4.9  yes           2.0       1085           0  LLM plan: Follow 5 km/h (Following pedestrian at low speed) | Following road route | route 1085 m left, lane err +0.0 m
+144.5    -2.0    28.3   11.2  yes           2.0       1081           0  LLM plan: Follow 12 km/h (Road is clear ahead, accelerating to cruise speed.) | Following road route | route 1081 m left, lane err +0.0 m
+146.5    -2.0    34.8   11.7  yes           2.0       1073           0  LLM plan: Follow 12 km/h (Road is clear ahead, accelerating to cruise speed.) | Following road route | route 1073 m left, lane err +0.0 m
+148.5    -2.0    41.2   11.4  yes           2.0       1067           0  LLM plan: Follow 12 km/h (Road is clear ahead, accelerating to cruise speed.) | Following Pedestrian at 24.5 m [Pedestrian hidden by bus] | route 1067 m left, lane err +0.0 m
+150.5    -2.0    47.4   11.0  yes           2.0       1061           0  LLM plan: Follow 12 km/h (Road is clear ahead, accelerating to cruise speed.) | Following Pedestrian at 18.3 m [Pedestrian hidden by bus] | route 1061 m left, lane err +0.0 m
+152.5    -2.0    52.7    5.9  yes           2.0       1057           0  LLM plan: Creep 6 km/h (Pedestrian ahead in lane) | Following road route | route 1057 m left, lane err +0.0 m
+154.5    -2.0    55.9    5.9  yes           2.0       1053           0  LLM plan: Creep 6 km/h (Pedestrian ahead in lane) | Following road route | route 1053 m left, lane err +0.0 m
+  -- traffic moving 39
+156.5    -2.0    59.2    5.9  yes           2.0       1049           0  LLM plan: Creep 6 km/h (Pedestrian ahead in lane) | Following road route | route 1049 m left, lane err +0.0 m
+158.5    -2.0    62.5    5.9  yes           2.0       1047           0  LLM plan: Creep 6 km/h (Pedestrian ahead in lane) | Following road route | route 1047 m left, lane err +0.0 m
+160.5    -2.0    65.8    5.9  yes           2.0       1043           0  LLM plan: Creep 6 km/h (Pedestrian ahead in lane) | Following road route | route 1043 m left, lane err +0.0 m
+162.5    -2.0    69.0    5.8  yes           2.0       1039           0  LLM plan: Creep 6 km/h (Pedestrian ahead in lane) | Following Pedestrian at 23.3 m [Jaywalker] | route 1039 m left, lane err +0.0 m
+164.5    -2.0    72.3    5.9  yes           2.0       1037           0  LLM plan: Creep 6 km/h (Following pedestrian slowly in a crowd.) | Approaching uncontrolled junction | route 1037 m left, lane err +0.0 m
+166.5    -2.0    75.6    5.9  yes           2.0       1033           0  LLM plan: Creep 6 km/h (Following pedestrian slowly in a crowd.) | Approaching uncontrolled junction | route 1033 m left, lane err +0.0 m
+168.5    -2.0    79.3    8.8  yes           2.0       1029           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, follow road safely.) | Approaching uncontrolled junction | route 1029 m left, lane err +0.0 m
+170.5    -2.0    84.6    9.8  yes           2.0       1025           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, follow road safely.) | Approaching uncontrolled junction | route 1025 m left, lane err +0.0 m
+172.5    -2.0    90.0    9.8  yes           2.0       1019           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, follow road safely.) | Approaching uncontrolled junction | route 1019 m left, lane err +0.0 m
+174.5    -2.0    95.4    9.8  yes           2.0       1013           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, follow road safely.) | Approaching uncontrolled junction | route 1013 m left, lane err +0.0 m
+176.5    -2.0   100.9    9.8  yes           2.0       1007           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, follow road safely.) | Approaching uncontrolled junction | route 1007 m left, lane err +0.0 m
+178.5    -2.0   106.3    9.8  yes           2.0       1003           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, follow road safely.) | Approaching uncontrolled junction | route 1003 m left, lane err +0.0 m
+180.5    -2.4   111.3    8.1  yes           3.3        997           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, cruising safely.) | Following Pedestrian at 8.9 m [Jaywalker] | route 997 m left, lane err -0.4 m
+182.5    -4.0   114.7    4.6  yes           6.8        993           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, cruising safely.) | Following Pedestrian at 4.9 m [Jaywalker] | route 993 m left, lane err -1.1 m
+184.5    -7.0   116.9    9.3  yes           5.3        989           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, cruising safely.) | Following road route | route 989 m left, lane err -1.0 m
+  -- traffic moving 37
+186.5   -12.2   118.3    9.8  yes           1.8        983           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, cruising safely.) | Following road route | route 983 m left, lane err +0.2 m
+188.5   -17.6   118.5    9.8  yes           1.5        977           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, cruising safely.) | Following road route | route 977 m left, lane err +0.4 m
+190.5   -23.0   118.3    9.8  yes           1.7        973           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, cruising safely.) | Following road route | route 973 m left, lane err +0.3 m
+192.5   -28.7   118.4   11.7  yes           1.6        967           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit.) | Pothole in lane in 13 m | route 967 m left, lane err +0.3 m | offset +0.8 m
+194.5   -35.1   118.7   11.5  yes           1.3        961           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit.) | Pothole in lane in 7 m | route 961 m left, lane err +0.6 m | offset +0.8 m
+196.5   -41.5   118.8   11.6  yes           1.2        953           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit.) | Pothole in lane in 1 m | route 953 m left, lane err +0.7 m | offset +0.8 m
+198.5   -49.6   118.6   18.0  yes           1.4        945           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit.) | Following road route | route 945 m left, lane err +0.6 m
+200.5   -60.4   118.2   20.6  yes           1.8        935           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit.) | Speed breaker in 15 m | route 935 m left, lane err +0.2 m
+202.5   -70.2   118.0   11.5  yes           2.0        925           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit.) | Speed breaker in 5 m | route 925 m left, lane err +0.0 m
+204.5   -74.9   118.0    7.9  yes           2.0        921           0  LLM plan: Follow 12 km/h (Approaching speed breaker, reducing speed.) | Speed breaker in 0 m | route 921 m left, lane err +0.0 m
+206.5   -80.2   118.0   11.2  yes           2.0        915           0  LLM plan: Follow 12 km/h (Approaching speed breaker, reducing speed.) | Approaching uncontrolled junction | route 915 m left, lane err +0.0 m
+208.5   -85.7   118.0    9.8  yes           2.0        909           0  LLM plan: Follow 10 km/h (Approaching junction behind moving truck.) | Approaching uncontrolled junction | route 909 m left, lane err +0.0 m
+210.5   -91.1   118.0    9.8  yes           2.0        905           0  LLM plan: Follow 10 km/h (Approaching junction behind moving truck.) | Approaching uncontrolled junction | route 905 m left, lane err +0.0 m
+212.5   -96.5   118.0    9.8  yes           2.0        899           0  LLM plan: Follow 10 km/h (Approaching junction behind moving truck.) | Approaching uncontrolled junction | route 899 m left, lane err +0.0 m
+214.5  -101.9   118.0    9.8  yes           2.0        893           0  LLM plan: Follow 10 km/h (Approaching junction behind moving truck.) | Approaching uncontrolled junction | route 893 m left, lane err +0.0 m
+  -- traffic moving 36
+     stuck 40s Car (North-east block #2): Normal v=0 lat=+0.0 leader=TwoWheeler (South-west block #3)(TwoWheeler) gap=29.6 junction-stop=2.3 at=(2,16)
+     stuck 26s Ambulance (Middle eastbound #1): Normal v=0 lat=+0.0 leader=Car (Middle eastbound #7)(Car) gap=27.4 junction-stop=1.7 at=(-15,6)
+     stuck 36s TwoWheeler (North-east block #1): Normal v=0 lat=+0.0 leader=Car (North-east block #2)(Car) gap=1.0 junction-stop=6.4 at=(2,20)
+     stuck 36s Car (Middle westbound #7): Normal v=0 lat=+0.0 leader=Table(Static) gap=45.5 junction-stop=1.7 at=(15,-6)
+     stuck 22s Car (West half #1): Normal v=0 lat=+0.0 junction-stop=2.2 at=(2,-104)
+     stuck 32s TwoWheeler (North-east block #3): Normal v=0 lat=+0.0 leader=TwoWheeler (North-east block #1)(TwoWheeler) gap=1.0 junction-stop=9.3 at=(2,23)
+     stuck 22s AutoRickshaw (West half #2): Normal v=0 lat=-3.3 junction-stop=1.6 at=(5,-105)
+216.5  -107.4   118.0    9.8  yes           2.0        889           0  LLM plan: Follow 10 km/h (Approaching junction behind moving truck.) | Approaching uncontrolled junction | route 889 m left, lane err +0.0 m
+218.5  -112.8   118.0    9.8  yes           4.1        883           0  LLM plan: Follow 10 km/h (Approaching junction behind moving truck.) | Following road route | route 883 m left, lane err +0.0 m
+220.5  -118.2   118.0    9.8  yes           9.3        877           0  LLM plan: Follow 10 km/h (Approaching junction behind moving truck.) | Following road route | route 877 m left, lane err +0.0 m
+222.5  -123.7   118.0    9.8  yes           7.7        871           0  LLM plan: Follow 10 km/h (Approaching junction behind moving truck.) | Following road route | route 871 m left, lane err +0.0 m
+224.5  -129.1   118.0    9.8  yes           3.0        867           0  LLM plan: Follow 10 km/h (Approaching junction behind moving truck.) | Following road route | route 867 m left, lane err +0.0 m
+226.5  -134.5   118.0    9.6  yes           2.0        861           0  LLM plan: Follow 10 km/h (approaching junction, no leader, safe speed) | Following road route | route 861 m left, lane err +0.0 m
+228.5  -139.8   118.0    9.6  yes           2.0        855           0  LLM plan: Follow 10 km/h (approaching junction, no leader, safe speed) | Following road route | route 855 m left, lane err +0.0 m
+230.5  -145.1   118.0    9.6  yes           2.0        851           0  LLM plan: Follow 10 km/h (approaching junction, no leader, safe speed) | Following road route | route 851 m left, lane err +0.0 m
+232.5  -150.5   118.0    9.6  yes           2.0        845           0  LLM plan: Follow 10 km/h (approaching junction, no leader, safe speed) | Following road route | route 845 m left, lane err +0.0 m
+234.5  -155.8   118.0    9.6  yes           2.0        839           0  LLM plan: Follow 10 km/h (approaching junction, no leader, safe speed) | Following road route | route 839 m left, lane err +0.0 m
+236.5  -161.1   118.0    9.6  yes           2.0        835           0  LLM plan: Follow 10 km/h (approaching junction, no leader, safe speed) | Following road route | route 835 m left, lane err +0.0 m
+238.5  -167.5   118.0   15.6  yes           2.0        827           0  LLM plan: Follow 22 km/h (Road is clear ahead, resuming cruise speed.) | Following road route | route 827 m left, lane err +0.0 m
+240.5  -177.7   118.0   19.7  yes           2.0        817           0  LLM plan: Follow 22 km/h (Road is clear ahead, resuming cruise speed.) | Following road route | route 817 m left, lane err +0.0 m
+242.5  -189.1   118.0   21.0  yes           2.0        807           0  LLM plan: Follow 22 km/h (Road is clear ahead, resuming cruise speed.) | Following road route | route 807 m left, lane err +0.0 m
+244.5  -200.7   118.0   21.0  yes           2.0        795           0  LLM plan: Follow 22 km/h (Road is clear ahead, resuming cruise speed.) | Approaching uncontrolled junction | route 795 m left, lane err +0.0 m
+  -- traffic moving 35
+246.5  -211.2   118.0    9.4  yes           2.0        785           0  LLM plan: Follow 10 km/h (Approaching junction, slowing down to autopilot safe speed.) | Approaching uncontrolled junction | route 785 m left, lane err +0.0 m
+248.5  -216.6   118.0    9.8  yes           2.0        779           0  LLM plan: Follow 10 km/h (Approaching junction, slowing down to autopilot safe speed.) | Approaching uncontrolled junction | route 779 m left, lane err +0.0 m
+250.5  -222.1   118.0    9.8  yes           2.0        773           0  LLM plan: Follow 10 km/h (Approaching junction, slowing down to autopilot safe speed.) | Approaching uncontrolled junction | route 773 m left, lane err +0.0 m
+252.5  -227.5   118.0    9.8  yes           2.0        767           0  LLM plan: Follow 10 km/h (Approaching junction, slowing down to autopilot safe speed.) | Approaching uncontrolled junction | route 767 m left, lane err +0.0 m
+254.5  -232.9   117.8    9.7  yes           2.1        763           0  LLM plan: Follow 10 km/h (Approaching junction, slowing down to autopilot safe speed.) | Residential: 20 km/h | route 763 m left, lane err -0.2 m
+256.5  -237.0   114.9    9.6  yes           3.7        756           0  LLM plan: Follow 10 km/h (Approaching junction, slowing down to autopilot safe speed.) | Residential: 20 km/h | route 756 m left, lane err -1.0 m
+258.5  -238.7   109.3   13.6  yes           1.3        750           0  LLM plan: Follow 22 km/h (Clear road ahead, accelerating to cruise speed.) | Residential: 20 km/h | route 750 m left, lane err +0.7 m
+260.5  -238.8   101.0   16.5  yes           1.2        742           0  LLM plan: Follow 22 km/h (Clear road ahead, accelerating to cruise speed.) | Residential: 20 km/h | route 742 m left, lane err +0.8 m
+262.5  -238.3    91.2   17.8  yes           1.7        732           0  LLM plan: Follow 22 km/h (Clear road ahead, accelerating to cruise speed.) | Residential: 20 km/h | route 732 m left, lane err +0.3 m
+264.5  -238.1    81.5   17.1  yes           1.9        722           0  LLM plan: Follow 22 km/h (Clear road ahead, accelerating to cruise speed.) | Following Car at 21.0 m [Parked car] | route 722 m left, lane err +0.0 m
+266.5  -238.1    73.3   12.3  yes           1.9        714           0  LLM plan: Overtake 15 km/h (Leader stationary, pass option available to the right.) | Following Car at 12.7 m [Parked car] | route 714 m left, lane err +0.1 m | offset +0.6 m (passing) | pass +1.8 via oncoming round Parked car
+268.5  -239.1    66.3   13.9  yes           0.9        708           0  LLM plan: Overtake 15 km/h (Leader stationary, pass option available to the right.) | Residential: 20 km/h | route 708 m left, lane err +1.1 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+270.5  -239.8    58.7   13.6  yes           0.2        700           0  LLM plan: Overtake 15 km/h (Leader stationary, pass option available to the right.) | Following Car at 20.8 m [Parked car] | route 700 m left, lane err +1.7 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+272.5  -239.9    51.7    9.2  yes           0.1        694           0  LLM plan: Overtake 15 km/h (Leader stationary, pass option available to the right.) | Following Animal at 23.1 m [Stray dog] | route 694 m left, lane err +1.9 m | offset +1.8 m | pass +1.8 via oncoming round Parked car
+274.5  -239.6    47.3    7.8  yes           0.4        688           0  LLM plan: Follow 10 km/h (Pass finished, following animal at residential speed.) | Speed breaker in -1 m | route 688 m left, lane err +1.6 m
+  -- traffic moving 41
+276.5  -238.9    42.3    9.7  yes           1.1        684           0  LLM plan: Follow 10 km/h (Pass finished, following animal at residential speed.) | Residential: 20 km/h | route 684 m left, lane err +0.9 m
+278.5  -238.4    37.0    9.5  yes           1.6        678           0  LLM plan: Follow 10 km/h (Pass finished, following animal at residential speed.) | Following Car at 23.0 m [Parked car] | route 678 m left, lane err +0.3 m
+280.5  -238.2    33.0    4.1  yes           1.8        674           0  LLM plan: Follow 10 km/h (Pass finished, following animal at residential speed.) | Following Animal at 4.5 m [Stray dog] | route 674 m left, lane err +0.1 m
+282.5  -238.0    31.6    2.2  yes           2.0        672           0  LLM plan: Overtake 12 km/h (Leader stationary, overtaking on the right.) | Following Car at 17.5 m [Parked car] | route 672 m left, lane err +0.0 m | offset -0.7 m (passing) | pass -0.7 round Stray dog
+284.5  -237.9    27.8    9.1  yes           2.1        670           0  LLM plan: Overtake 10 km/h (Completing pass maneuver around stationary leader.) | Following Car at 13.9 m [Parked car] | route 670 m left, lane err -0.1 m | pass +1.8 via oncoming round Parked car
+286.5  -238.7    22.7    9.7  yes           1.4        664           0  LLM plan: Overtake 10 km/h (Completing pass maneuver around stationary leader.) | Residential: 20 km/h | route 664 m left, lane err +0.6 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+288.5  -239.4    17.4    9.6  yes           0.6        658           0  LLM plan: Overtake 10 km/h (Completing pass maneuver around stationary leader.) | Residential: 20 km/h | route 658 m left, lane err +1.4 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+290.5  -239.7    12.3    8.6  yes           0.3        654           0  LLM plan: Overtake 10 km/h (Completing pass maneuver around stationary leader.) | Following Car at 21.8 m [Parked car] | route 654 m left, lane err +1.7 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+292.5  -239.8     7.1    9.7  yes           0.2        648           0  LLM plan: Overtake 10 km/h (Completing pass maneuver around stationary leader.) | Residential: 20 km/h | route 648 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+294.5  -239.5     1.7   10.7  yes           0.5        644           0  LLM plan: Follow 22 km/h (Pass finished successfully, road is clear ahead.) | Residential: 20 km/h | route 644 m left, lane err +1.5 m
+296.5  -238.6    -6.3   16.5  yes           1.3        636           0  LLM plan: Follow 22 km/h (Pass finished successfully, road is clear ahead.) | Following Car at 22.1 m [Parked car] | route 636 m left, lane err +0.6 m
+298.5  -238.1   -15.2   14.7  yes           1.9        626           0  LLM plan: Follow 22 km/h (Pass finished successfully, road is clear ahead.) | Following Car at 13.2 m [Parked car] | route 626 m left, lane err +0.1 m
+300.5  -238.5   -20.4   10.1  yes           1.5        620           0  LLM plan: Overtake 15 km/h (Stationary vehicle ahead with pass option available) | Residential: 20 km/h | route 620 m left, lane err +0.5 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+302.5  -239.5   -27.2   13.3  yes           0.5        614           0  LLM plan: Overtake 15 km/h (Stationary vehicle ahead with pass option available) | Following Car at 21.0 m [Parked car] | route 614 m left, lane err +1.5 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+304.5  -239.9   -34.5   13.2  yes           0.2        606           0  LLM plan: Overtake 15 km/h (Stationary vehicle ahead with pass option available) | Residential: 20 km/h | route 606 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+  -- traffic moving 43
+306.5  -239.8   -41.8   10.2  yes           0.2        600           0  LLM plan: Overtake 15 km/h (Stationary vehicle ahead with pass option available) | Following Car at 24.4 m [Parked car] | route 600 m left, lane err +1.7 m | offset +1.5 m (passing) | pass +1.8 via oncoming round Parked car
+308.5  -239.4   -46.2    7.6  yes           0.6        596           0  LLM plan: Follow 10 km/h (Overtake complete, following moving animal ahead.) | Following Car at 19.9 m [Parked car] | route 596 m left, lane err +1.4 m | pass +1.8 via oncoming round Parked car
+310.5  -238.8   -50.9    9.1  yes           1.2        590           0  LLM plan: Follow 10 km/h (Overtake complete, following moving animal ahead.) | Following Car at 15.1 m [Parked car] | route 590 m left, lane err +0.8 m | pass +1.8 via oncoming round Parked car
+312.5  -238.4   -55.6    7.1  yes           1.6        586           0  LLM plan: Overtake 15 km/h (Leader stationary, pass option available to the right.) | Following Car at 10.5 m [Parked car] | route 586 m left, lane err +0.4 m | offset +0.9 m (passing) | pass +1.8 via oncoming round Parked car
+314.5  -239.0   -58.7    4.3  yes           1.0        582           0  LLM plan: Overtake 15 km/h (Leader stationary, pass option available to the right.) | Following Animal at 4.7 m [Stray dog] | route 582 m left, lane err +1.0 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+316.5  -239.6   -63.0   11.5  yes           0.4        578           0  LLM plan: Overtake 15 km/h (Leader stationary, pass option available to the right.) | Following Car at 20.6 m [Parked car] | route 578 m left, lane err +1.6 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+318.5  -239.8   -70.0   13.7  yes           0.2        572           0  LLM plan: Overtake 15 km/h (Leader stationary, pass option available to the right.) | Residential: 20 km/h | route 572 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+320.5  -239.7   -77.9   14.5  yes           0.2        564           0  LLM plan: Overtake 15 km/h (Leader stationary, pass option available to the right.) | Residential: 20 km/h | route 564 m left, lane err +1.7 m | offset +0.6 m
+322.5  -239.0   -85.3    5.5  yes           0.9        556           0  LLM plan: Follow 6 km/h (Animal moving, follow at walking pace) | Residential: 20 km/h | route 556 m left, lane err +1.0 m
+324.5  -238.7   -88.5    5.9  yes           1.3        552           0  LLM plan: Follow 6 km/h (Animal moving, follow at walking pace) | Residential: 20 km/h | route 552 m left, lane err +0.7 m
+326.5  -238.4   -91.8    5.9  yes           1.6        550           0  LLM plan: Follow 6 km/h (Animal moving, follow at walking pace) | Residential: 20 km/h | route 550 m left, lane err +0.4 m
+328.5  -238.2   -95.1    5.9  yes           1.8        546           0  LLM plan: Follow 6 km/h (Animal moving, follow at walking pace) | Residential: 20 km/h | route 546 m left, lane err +0.2 m
+330.5  -238.1   -98.4    5.9  yes           1.9        544           0  LLM plan: Follow 6 km/h (Animal moving, follow at walking pace) | Residential: 20 km/h | route 544 m left, lane err +0.1 m
+332.5  -238.1  -101.6    5.9  yes           1.9        540           0  LLM plan: Follow 6 km/h (Animal moving, follow at walking pace) | Residential: 20 km/h | route 540 m left, lane err +0.0 m
+334.5  -238.0  -104.9    5.9  yes           2.0        536           0  LLM plan: Follow 6 km/h (Animal moving, follow at walking pace) | Residential: 20 km/h | route 536 m left, lane err +0.0 m
+  -- traffic moving 43
+336.5  -238.0  -108.2    5.9  yes           2.0        534           0  LLM plan: Follow 6 km/h (Animal moving, follow at walking pace) | Residential: 20 km/h | route 534 m left, lane err +0.0 m
+338.5  -238.0  -112.0    9.2  yes           2.0        530           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, no leader.) | Residential: 20 km/h | route 530 m left, lane err +0.0 m
+340.5  -235.7  -116.4    9.4  yes           4.7        522           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, no leader.) | Residential: 20 km/h | route 522 m left, lane err -1.5 m
+342.5  -230.8  -118.4    9.7  yes           1.6        518           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, no leader.) | Following road route | route 518 m left, lane err +0.4 m
+344.5  -225.5  -118.7    9.7  yes           1.3        512           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, no leader.) | Following road route | route 512 m left, lane err +0.7 m
+346.5  -220.1  -118.5    9.8  yes           1.5        506           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, no leader.) | Following road route | route 506 m left, lane err +0.4 m
+348.5  -214.7  -118.2    9.8  yes           1.8        502           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, no leader.) | Following road route | route 502 m left, lane err +0.2 m
+350.5  -206.7  -118.1   18.0  yes           1.9        494           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising safely.) | Following road route | route 494 m left, lane err +0.0 m
+352.5  -195.7  -118.0   20.5  yes           2.0        482           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising safely.) | Following road route | route 482 m left, lane err +0.0 m
+354.5  -184.3  -118.0   20.8  yes           2.0        470           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising safely.) | Following road route | route 470 m left, lane err +0.0 m
+356.5  -172.7  -118.0   20.7  yes           2.0        460           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising safely.) | Following road route | route 460 m left, lane err +0.0 m
+358.5  -161.2  -118.0   19.8  yes           2.0        448           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising safely.) | Approaching uncontrolled junction | route 448 m left, lane err +0.0 m
+360.5  -153.6  -118.0    9.6  yes           2.0        440           0  LLM plan: Follow 10 km/h (Approaching junction behind moving car) | Approaching uncontrolled junction | route 440 m left, lane err +0.0 m
+362.5  -148.3  -118.0    9.6  yes           2.0        434           0  LLM plan: Follow 10 km/h (Approaching junction behind moving car) | Approaching uncontrolled junction | route 434 m left, lane err +0.0 m
+364.5  -143.1  -118.0    8.4  yes           2.0        430           0  LLM plan: Follow 10 km/h (Approaching junction behind moving car) | Yielding at uncontrolled junction (14 m) | route 430 m left, lane err +0.0 m
+  -- traffic moving 36
+366.5  -139.1  -118.0    6.2  yes           2.0        426           0  LLM plan: Follow 10 km/h (Approaching junction behind moving car) | Yielding at uncontrolled junction (10 m) | route 426 m left, lane err +0.0 m
+368.5  -137.1  -118.0    3.4  yes           2.0        424           0  LLM plan: Follow 10 km/h (Approaching junction behind moving car) | Yielding at uncontrolled junction (8 m) | route 424 m left, lane err +0.0 m
+370.5  -136.6  -118.0    0.0  yes           2.0        422           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+372.5  -136.6  -118.0    0.0  yes           2.0        422           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+374.5  -136.6  -118.0    0.0  yes           2.0        422           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+376.5  -136.6  -118.0    0.0  yes           2.0        422           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+378.5  -136.6  -118.0    0.0  yes           2.0        422           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Yielding at uncontrolled junction (6 m) | route 422 m left, lane err +0.0 m
+380.5  -136.4  -118.0    2.7  yes           2.0        422           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Approaching uncontrolled junction | route 422 m left, lane err +0.0 m
+382.5  -132.4  -118.0    9.5  yes           2.0        418           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Approaching uncontrolled junction | route 418 m left, lane err +0.0 m
+384.5  -127.2  -117.1    9.7  yes           4.8        414           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Following road route | route 414 m left, lane err -0.8 m
+386.5  -123.3  -113.5    9.7  yes           6.0        408           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Following road route | route 408 m left, lane err -1.1 m
+388.5  -121.8  -108.5    9.7  yes           1.8        402           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Following road route | route 402 m left, lane err +0.2 m
+390.5  -121.5  -103.1    9.8  yes           1.5        396           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction, following safely.) | Following road route | route 396 m left, lane err +0.4 m
+392.5  -121.6   -98.7    7.9  yes           1.6        392           0  LLM plan: Follow 8 km/h (approaching junction, no leader, safe to follow) | Following road route | route 392 m left, lane err +0.3 m
+394.5  -121.8   -94.4    7.9  yes           1.8        388           0  LLM plan: Follow 8 km/h (approaching junction, no leader, safe to follow) | Following road route | route 388 m left, lane err +0.2 m
+  -- traffic moving 30
+396.5  -121.9   -90.0    7.9  yes           1.9        384           0  LLM plan: Follow 8 km/h (approaching junction, no leader, safe to follow) | Following road route | route 384 m left, lane err +0.1 m
+398.5  -121.9   -85.6    7.8  yes           1.9        378           0  LLM plan: Follow 8 km/h (approaching junction, no leader, safe to follow) | Following road route | route 378 m left, lane err +0.0 m
+400.5  -122.0   -81.3    7.9  yes           2.0        374           0  LLM plan: Follow 8 km/h (approaching junction, no leader, safe to follow) | Following road route | route 374 m left, lane err +0.0 m
+402.5  -122.0   -76.9    7.9  yes           2.0        370           0  LLM plan: Follow 8 km/h (approaching junction, no leader, safe to follow) | Following road route | route 370 m left, lane err +0.0 m
+404.5  -122.0   -72.0   12.3  yes           2.0        366           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit) | Following road route | route 366 m left, lane err +0.0 m
+406.5  -122.0   -63.2   18.0  yes           2.0        356           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit) | Following road route | route 356 m left, lane err +0.0 m
+408.5  -122.0   -53.0   18.0  yes           2.0        346           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit) | Following TwoWheeler at 22.4 m [TwoWheeler (South-west block #2)] | route 346 m left, lane err +0.0 m
+410.5  -122.0   -43.4   15.6  yes           2.0        336           0  LLM plan: Follow 22 km/h (Road is clear, cruising at speed limit) | Following TwoWheeler at 13.2 m [TwoWheeler (South-west block #2)] | route 336 m left, lane err +0.0 m
+412.5  -122.0   -36.8    8.5  yes           2.0        330           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction behind queuing vehicle.) | Following TwoWheeler at 9.7 m [TwoWheeler (South-west block #2)] | route 330 m left, lane err +0.0 m
+414.5  -122.0   -31.9    9.1  yes           2.0        324           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction behind queuing vehicle.) | Following TwoWheeler at 12.2 m [TwoWheeler (South-west block #2)] | route 324 m left, lane err +0.0 m
+416.5  -122.0   -26.7    9.5  yes           2.0        320           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction behind queuing vehicle.) | Following TwoWheeler at 17.3 m [TwoWheeler (South-west block #2)] | route 320 m left, lane err +0.0 m
+418.5  -122.0   -21.4    9.6  yes           2.0        314           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction behind queuing vehicle.) | Following TwoWheeler at 22.7 m [TwoWheeler (South-west block #2)] | route 314 m left, lane err +0.0 m
+420.5  -122.0   -16.1    9.6  yes           2.0        310           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction behind queuing vehicle.) | Approaching uncontrolled junction | route 310 m left, lane err +0.0 m
+422.5  -121.9   -10.8    9.6  yes           1.9        304           0  LLM plan: Follow 10 km/h (Approaching uncontrolled junction behind queuing vehicle.) | Following road route | route 304 m left, lane err +0.1 m
+424.5  -120.9    -5.6    9.6  yes           5.4        298           0  LLM plan: Follow 10 km/h (Approaching junction behind moving two-wheeler.) | Following road route | route 298 m left, lane err +0.6 m
+  -- traffic moving 42
+426.5  -118.0    -1.2    9.6  yes           9.2        292           0  LLM plan: Follow 10 km/h (Approaching junction behind moving two-wheeler.) | Following road route | route 292 m left, lane err +0.8 m
+428.5  -113.3     1.3    9.7  yes           4.8        286           0  LLM plan: Follow 10 km/h (Approaching junction behind moving two-wheeler.) | Following road route | route 286 m left, lane err +0.5 m
+430.5  -109.6     2.0    4.8  yes           2.1        284           0  LLM plan: Follow 10 km/h (Approaching junction behind moving two-wheeler.) | Following Car at 5.0 m [Car (Middle eastbound #2)] | route 284 m left, lane err +0.0 m
+432.5  -105.3     2.2    9.1  yes           2.2        278           0  LLM plan: Follow 10 km/h (Approaching junction behind moving two-wheeler.) | Following Car at 13.3 m [Car (Middle eastbound #4)] | route 278 m left, lane err -0.3 m
+434.5  -100.3     2.2    9.3  yes           2.2        274           0  LLM plan: Follow 10 km/h (Approaching junction behind moving two-wheeler.) | Following Car at 15.1 m [Car (Middle eastbound #4)] | route 274 m left, lane err -0.2 m
+436.5   -95.0     2.1   10.1  yes           2.1        268           0  LLM plan: Follow 12 km/h (Following moving car ahead safely.) | Following Car at 16.1 m [Car (Middle eastbound #4)] | route 268 m left, lane err -0.1 m
+438.5   -89.0     2.0   10.9  yes           2.0        262           0  LLM plan: Follow 12 km/h (Following moving car ahead safely.) | Following Car at 15.0 m [Car (Middle eastbound #4)] | route 262 m left, lane err +0.0 m
+440.5   -83.2     2.0    9.7  yes           2.0        256           0  LLM plan: Follow 12 km/h (Following moving car ahead safely.) | Following Car at 10.1 m [Car (Middle eastbound #4)] | route 256 m left, lane err +0.0 m
+442.5   -78.8     2.0    5.7  yes           2.0        252           0  LLM plan: Follow 10 km/h (Leader is briefly stopped in market traffic.) | Following Car at 5.6 m [Car (Middle eastbound #4)] | route 252 m left, lane err +0.0 m
+444.5   -76.7     2.0    2.2  yes           2.0        250           0  LLM plan: Follow 10 km/h (Leader is briefly stopped in market traffic.) | Following Car at 3.5 m [Car (Middle eastbound #4)] | route 250 m left, lane err +0.0 m
+446.5   -76.0     2.0    0.0  yes           2.0        250           0  LLM plan: Overtake 10 km/h (Leader stationary in market, passing via left lane.) | Stopped behind Car at 2.8 m [Car (Middle eastbound #4)] | route 250 m left, lane err +0.0 m | no pass: -3.9 gap 1
+448.5   -75.8     2.0    0.1  yes           2.0        250           0  LLM plan: Overtake 10 km/h (Leader stationary in market, passing via left lane.) | Stopped behind Car at 2.6 m [Car (Middle eastbound #4)] | route 250 m left, lane err +0.0 m | no pass: -3.9 gap 0
+450.5   -75.8     2.0    0.1  yes           2.0        250           0  LLM plan: Overtake 10 km/h (Leader stationary in market, passing via left lane.) | Stopped behind Car at 2.6 m [Car (Middle eastbound #4)] | route 250 m left, lane err +0.0 m | no pass: -3.9 gap 0
+452.5   -75.7     2.0    0.1  yes           2.0        250           0  LLM plan: Overtake 10 km/h (Leader stationary in market, passing via left lane.) | Stopped behind Car at 2.5 m [Car (Middle eastbound #4)] | route 250 m left, lane err +0.0 m | no pass: -3.9 gap 0
+454.5   -75.7     2.0    0.0  yes           2.0        250           0  LLM plan: Overtake 10 km/h (Leader stationary in market, passing via left lane.) | Stopped behind Car at 2.5 m [Car (Middle eastbound #4)] | route 250 m left, lane err +0.0 m | no pass: -3.9 gap 0
+  -- traffic moving 44
+     stuck 22s AutoRickshaw (Residential #1): Normal v=0 lat=+0.0 leader=TwoWheeler (West half #7)(TwoWheeler) gap=25.9 junction-stop=1.8 at=(-136,122)
+     stuck 34s Car (Middle westbound #7): Normal v=0 lat=+0.0 leader=Table(Static) gap=45.5 junction-stop=1.7 at=(15,-6)
+     stuck 66s Bus (Middle eastbound #8): Normal v=0 lat=-0.3 leader=Table(Static) gap=1.8 at=(-63,6)
+456.5   -75.7     2.0    0.0  yes           2.0        250           0  LLM plan: Overtake 10 km/h (Leader stationary in market, passing via left lane.) | Stopped behind Car at 2.5 m [Car (Middle eastbound #4)] | route 250 m left, lane err +0.0 m | no pass: -3.9 gap 0
+458.5   -75.4     2.0    1.8  yes           2.0        248           0  LLM plan: Overtake 10 km/h (Leader stationary in market, passing via left lane.) | Following Car at 3.6 m [Car (Middle eastbound #4)] | route 248 m left, lane err +0.0 m | no pass: -3.9 gap 0
+460.5   -73.7     2.0    3.7  yes           2.0        248           0  LLM plan: Overtake 22 km/h (Waiting for left lane to become clear of animal.) | Following Car at 4.1 m [Car (Middle eastbound #4)] | route 248 m left, lane err +0.0 m | no pass: -3.9 gap 0
+462.5   -71.7     2.0    3.4  yes           2.0        246           0  LLM plan: Overtake 22 km/h (Waiting for left lane to become clear of animal.) | Following Car at 4.0 m [Car (Middle eastbound #4)] | route 246 m left, lane err +0.0 m | no pass: -3.9 gap 1
+464.5   -69.9     2.0    3.3  yes           2.0        244           0  LLM plan: Overtake 22 km/h (Waiting for left lane to become clear of animal.) | Following Car at 3.8 m [Car (Middle eastbound #4)] | route 244 m left, lane err +0.0 m | no pass: -3.9 gap 0
+466.5   -68.0     2.0    3.5  yes           2.0        242           0  LLM plan: Overtake 22 km/h (Waiting for left lane to become clear of animal.) | Following Car at 4.1 m [Car (Middle eastbound #4)] | route 242 m left, lane err +0.0 m
+468.5   -65.5     2.0    5.5  yes           2.0        238           0  LLM plan: Overtake 22 km/h (Waiting for left lane to become clear of animal.) | Following Car at 5.0 m [Car (Middle eastbound #4)] | route 238 m left, lane err +0.0 m
+470.5   -63.2     2.0    3.1  yes           2.0        236           0  LLM plan: Overtake 22 km/h (Waiting for left lane to become clear of animal.) | Following Car at 3.8 m [Car (Middle eastbound #4)] | route 236 m left, lane err +0.0 m
+472.5   -61.1     2.0    4.4  yes           2.0        234           0  LLM plan: Overtake 5 km/h (Maintaining overtake maneuver until autopilot finds clear gap.) | Following Car at 7.0 m [Car (Middle eastbound #4)] | route 234 m left, lane err +0.0 m
+474.5   -58.4     2.0    4.9  yes           2.0        232           0  LLM plan: Overtake 5 km/h (Maintaining overtake maneuver until autopilot finds clear gap.) | Market: 12 km/h | route 232 m left, lane err +0.0 m
+476.5   -55.7     2.0    5.0  yes           2.0        230           0  LLM plan: Overtake 5 km/h (Maintaining overtake maneuver until autopilot finds clear gap.) | Market: 12 km/h | route 230 m left, lane err +0.0 m
+478.5   -53.0     2.0    5.0  yes           2.0        226           0  LLM plan: Overtake 5 km/h (Maintaining overtake maneuver until autopilot finds clear gap.) | Market: 12 km/h | route 226 m left, lane err +0.0 m
+480.5   -50.2     2.0    4.9  yes           2.0        224           0  LLM plan: Overtake 5 km/h (Maintaining overtake maneuver until autopilot finds clear gap.) | Waiting at green light (40 m) | route 224 m left, lane err +0.0 m
+482.5   -47.5     2.0    4.9  yes           2.0        222           0  LLM plan: Overtake 5 km/h (Maintaining overtake maneuver until autopilot finds clear gap.) | Waiting at green light (38 m) | route 222 m left, lane err +0.0 m
+484.5   -43.9     2.0    9.0  yes           2.0        218           0  LLM plan: Overtake 10 km/h (Continue overtake maneuver waiting for left lane to clear.) | Waiting at green light (34 m) | route 218 m left, lane err +0.0 m
+  -- traffic moving 43
+486.5   -38.7     2.0    9.6  yes           2.0        212           0  LLM plan: Follow 10 km/h (Approaching junction safely.) | Market: 12 km/h | route 212 m left, lane err +0.0 m
+488.5   -33.2     2.0    9.8  yes           2.0        206           0  LLM plan: Follow 10 km/h (Approaching junction safely.) | Market: 12 km/h | route 206 m left, lane err +0.0 m
+490.5   -27.8     2.0    9.8  yes           2.0        202           0  LLM plan: Follow 10 km/h (Approaching junction safely.) | Market: 12 km/h | route 202 m left, lane err +0.0 m
+492.5   -22.4     2.0    9.8  yes           2.0        196           0  LLM plan: Follow 10 km/h (Approaching junction safely.) | Market: 12 km/h | route 196 m left, lane err +0.0 m
+494.5   -17.0     2.0    9.8  yes           2.0        190           0  LLM plan: Follow 10 km/h (Approaching junction safely.) | Following road route | route 190 m left, lane err +0.0 m
+496.5   -13.8     2.0    0.0  yes           2.0        188           0  LLM plan: Follow 10 km/h (Approaching junction safely.) | Waiting at red light (4 m) | route 188 m left, lane err +0.0 m
+498.5   -13.8     2.0    0.0  yes           2.0        188           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Waiting at red light (4 m) | route 188 m left, lane err +0.0 m
+500.5   -13.8     2.0    0.0  yes           2.0        188           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Waiting at red light (4 m) | route 188 m left, lane err +0.0 m
+502.5   -13.8     2.0    0.0  yes           2.0        188           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Waiting at red light (4 m) | route 188 m left, lane err +0.0 m
+504.5   -13.8     2.0    0.0  yes           2.0        188           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Waiting at red light (4 m) | route 188 m left, lane err +0.0 m
+506.5   -13.8     2.0    0.0  yes           2.0        188           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Waiting at red light (4 m) | route 188 m left, lane err +0.0 m
+508.5   -13.8     2.0    0.0  yes           2.0        188           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Waiting at red light (4 m) | route 188 m left, lane err +0.0 m
+510.5   -13.8     2.0    0.0  yes           2.0        188           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Waiting at red light (4 m) | route 188 m left, lane err +0.0 m
+512.5   -13.8     2.0    0.0  yes           2.0        188           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Waiting at red light (4 m) | route 188 m left, lane err +0.0 m
+514.5   -11.9     2.0    8.9  yes           2.0        186           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Following road route | route 186 m left, lane err +0.0 m
+  -- traffic moving 40
+516.5    -4.3     2.0   17.6  yes           6.9        178           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Following road route | route 178 m left, lane err +0.0 m
+518.5     6.5     2.0   20.8  yes           5.5        168           0  LLM plan: Follow 22 km/h (Waiting at red traffic light.) | Following road route | route 168 m left, lane err +0.0 m
+520.5    18.0     2.0   20.6  yes           2.0        156           0  LLM plan: Follow 22 km/h (Clear road ahead, cruising at target speed.) | Following road route | route 156 m left, lane err +0.0 m
+522.5    27.7     2.0   17.3  yes           2.0        146           0  LLM plan: Follow 22 km/h (Clear road ahead, cruising at target speed.) | Road works: 18 km/h | route 146 m left, lane err +0.0 m
+524.5    37.3     2.0   17.3  yes           2.0        136           0  LLM plan: Follow 22 km/h (Clear road ahead, cruising at target speed.) | Road works: 18 km/h | route 136 m left, lane err +0.0 m
+526.5    46.9     2.0   17.3  yes           2.0        126           0  LLM plan: Follow 22 km/h (Clear road ahead, cruising at target speed.) | Road works: 18 km/h | route 126 m left, lane err +0.0 m
+528.5    56.5     2.0   17.3  yes           2.0        118           0  LLM plan: Follow 22 km/h (Clear road ahead, cruising at target speed.) | Road works: 18 km/h | route 118 m left, lane err +0.0 m
+530.5    66.1     2.0   17.3  yes           2.0        108           0  LLM plan: Follow 22 km/h (Clear road ahead, cruising at target speed.) | Road works: 18 km/h | route 108 m left, lane err +0.0 m
+532.5    74.2     2.0   11.5  yes           2.0        100           0  LLM plan: Follow 12 km/h (Navigating road works zone at cautious speed) | Road works: 18 km/h | route 100 m left, lane err +0.0 m
+534.5    80.6     2.0   10.2  yes           2.0         92           0  LLM plan: Follow 10 km/h (Approaching broken signal in road works zone.) | Road works: 18 km/h | route 92 m left, lane err +0.0 m
+536.5    86.0     2.0    9.7  yes           2.0         88           0  LLM plan: Follow 10 km/h (Approaching broken signal in road works zone.) | Road works: 18 km/h | route 88 m left, lane err +0.0 m
+538.5    91.4     2.0    9.8  yes           2.0         82           0  LLM plan: Follow 10 km/h (Approaching broken signal in road works zone.) | Road works: 18 km/h | route 82 m left, lane err +0.0 m
+540.5    96.9     2.0    9.8  yes           2.0         76           0  LLM plan: Follow 10 km/h (Approaching broken signal in road works zone.) | Approaching broken signal | route 76 m left, lane err +0.0 m
+542.5   102.3     2.0    9.8  yes           2.0         72           0  LLM plan: Follow 10 km/h (Approaching broken signal in road works zone.) | Approaching broken signal | route 72 m left, lane err +0.0 m
+544.5   107.7     2.0    9.8  yes           2.0         66           0  LLM plan: Follow 10 km/h (Approaching broken signal in road works zone.) | Approaching broken signal | route 66 m left, lane err +0.0 m
+  -- traffic moving 33
+546.5   113.0     2.9    9.7  yes           4.9         60           0  LLM plan: Follow 10 km/h (approaching broken signal junction) | Following road route | route 60 m left, lane err -0.8 m
+548.5   116.8     6.6    9.7  yes           5.5         54           0  LLM plan: Follow 10 km/h (approaching broken signal junction) | Following road route | route 54 m left, lane err -1.0 m
+550.5   118.2    11.8    9.7  yes           1.8         48           0  LLM plan: Follow 10 km/h (approaching broken signal junction) | Following road route | route 48 m left, lane err +0.2 m
+552.5   118.5    17.2    9.8  yes           1.5         44           0  LLM plan: Follow 10 km/h (approaching broken signal junction) | Following road route | route 44 m left, lane err +0.4 m
+554.5   118.3    22.6    9.8  yes           1.7         38           0  LLM plan: Follow 10 km/h (approaching broken signal junction) | Following road route | route 38 m left, lane err +0.3 m
+556.5   118.2    28.0    9.8  yes           1.8         32           0  LLM plan: Follow 10 km/h (approaching broken signal junction) | Following road route | route 32 m left, lane err +0.1 m
+558.5   118.1    33.7   12.7  yes           1.9         26           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at limit.) | Following road route | route 26 m left, lane err +0.0 m
+560.5   118.0    42.8   19.5  yes           2.0         18           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at limit.) | Following road route | route 18 m left, lane err +0.0 m
+562.5   118.0    53.4   15.2  yes           2.0          6           0  LLM plan: Follow 22 km/h (Road is clear ahead, cruising at limit.) | Following road route | route 6 m left, lane err +0.0 m
+RESULT: reached B in 564 s with 0 collision(s).
+Scenario director staged 14 event(s):
+  17s Bike overtaking from the left: TwoWheeler (West half #5)
+  60s Bike overtaking from the left: TwoWheeler (West half #7)
+  119s Bike overtaking from the left: TwoWheeler (West half #5)
+  130s Bike overtaking from the left: TwoWheeler (South-west block #2)
+  147s Emergency vehicle approaching: Ambulance (East half #1)
+  177s Emergency vehicle approaching: Ambulance (East half #1)
+  193s Bike overtaking from the left: TwoWheeler (Wrong-way scooter #1)
+  203s Bike overtaking from the left: TwoWheeler (Wrong-way scooter #1)
+  308s Bike overtaking from the left: TwoWheeler (West half #7)
+  403s Bike overtaking from the left: TwoWheeler (South-west block #3)
+  436s Bus stopping anywhere: Bus (Middle eastbound #8)
+  487s Emergency vehicle approaching: Ambulance (Middle eastbound #1)
+  517s Emergency vehicle approaching: Ambulance (Middle eastbound #1)
+  534s Emergency vehicle approaching: Ambulance (East half #1)
+Traffic agents: 56; stopped > 60 s: 7 TwoWheeler (Wrong-way scooter #1), Car (Middle eastbound #7), Car (North-east block #2), TwoWheeler (North-east block #1), Bus (Middle eastbound #8), Car (Middle eastbound #4), Car (North-east block #4)
+Agent overlap samples: 0 (0 pairs) 
+Planner: 60 decision(s), 0 failed request(s), 0 deadlock-guard override(s); last: Follow 22 km/h (1709 ms, gemini-3.5-flash-lite) [heartbeat]: Road is clear ahead, cruising at limit.

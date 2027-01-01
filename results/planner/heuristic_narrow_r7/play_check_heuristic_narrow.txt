@@ -1,0 +1,38 @@
+Heuristic, narrow street drive check in Assets/Scenes/TestTown.unity; route: Road route 204 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5  -238.0   104.0    0.0  yes           2.0        204           0  Manual controls
+  2.5  -238.0   100.8   11.2  yes           2.0        200           0  Residential: 20 km/h | route 200 m left, lane err +0.0 m
+  4.5  -238.0    92.7   16.8  yes           2.0        192           0  Residential: 20 km/h | route 192 m left, lane err +0.0 m
+  -- traffic moving 47
+  6.5  -238.0    83.1   17.0  yes           2.0        184           0  Following Car at 22.6 m [Parked car] | route 184 m left, lane err +0.0 m | no pass: +1.8 gap 7
+  8.5  -238.0    74.2   14.1  yes           2.0        174           0  Following Car at 13.7 m [Parked car] | route 174 m left, lane err +0.0 m | no pass: +1.8 gap 0
+ 10.5  -238.0    68.1    7.5  yes           2.0        168           0  Following Car at 7.6 m [Parked car] | route 168 m left, lane err +0.0 m | no pass: +1.8 oncoming
+ 12.5  -238.7    64.4    9.8  yes           1.3        164           0  Following Pedestrian at 17.4 m [Resident] | route 164 m left, lane err +0.6 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 14.5  -239.7    57.2   15.3  yes           0.4        158           0  Following Car at 19.4 m [Parked car] | route 158 m left, lane err +1.6 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 16.5  -239.9    50.7    8.0  yes           0.1        150           0  Speed breaker in 3 m | route 150 m left, lane err +1.9 m | offset +1.4 m
+ 18.5  -239.5    46.3    9.0  yes           0.5        146           0  Following Animal at 17.9 m [Stray dog] | route 146 m left, lane err +1.5 m
+ 20.5  -238.6    39.2   15.9  yes           1.3        140           0  Residential: 20 km/h | route 140 m left, lane err +0.6 m
+ 22.5  -238.2    30.2   15.6  yes           1.8        130           0  Following Car at 16.3 m [Parked car] | route 130 m left, lane err +0.1 m | pass +1.8 via oncoming round Parked car
+ 24.5  -238.4    23.5   10.2  yes           1.6        124           0  Residential: 20 km/h | route 124 m left, lane err +0.4 m | offset +1.7 m (passing) | pass +1.8 via oncoming round Parked car
+ 26.5  -239.5    15.9   14.8  yes           0.5        116           0  Residential: 20 km/h | route 116 m left, lane err +1.5 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 28.5  -239.8     9.5    7.2  yes           0.2        110           0  Following Car at 5.9 m [Car reversing out of driveway] | route 110 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 30.5  -239.8     7.1    2.4  yes           0.2        108           0  Following Car at 3.6 m [Car reversing out of driveway] | route 108 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 32.5  -239.8     4.5    9.6  yes           0.2        104           0  Following AutoRickshaw at 20.3 m [AutoRickshaw (Residential #1)] | route 104 m left, lane err +1.8 m | offset +1.8 m | pass +1.8 via oncoming round Parked car
+ 34.5  -239.4    -3.0   16.0  yes           0.6         98           0  Residential: 20 km/h | route 98 m left, lane err +1.4 m | offset +0.6 m | pass +1.8 via oncoming round Parked car
+  -- traffic moving 42
+ 36.5  -238.9   -12.0   15.7  yes           1.1         88           0  Following Car at 16.4 m [Parked car] | route 88 m left, lane err +0.9 m | offset +0.7 m | pass +1.8 via oncoming round Parked car
+ 38.5  -238.9   -18.6    8.1  yes           1.1         82           0  Residential: 20 km/h | route 82 m left, lane err +0.9 m | offset +1.3 m
+ 40.5  -239.3   -23.4   11.9  yes           0.7         76           0  Following Car at 24.8 m [Parked car] | route 76 m left, lane err +1.2 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 42.5  -239.8   -31.4   15.5  yes           0.2         68           0  Following Car at 16.7 m [Parked car] | route 68 m left, lane err +1.8 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 44.5  -239.9   -40.1   13.1  yes           0.1         60           0  Speed breaker in 6 m | route 60 m left, lane err +1.9 m | offset +1.3 m (passing) | pass +1.8 via oncoming round Parked car
+ 46.5  -239.7   -45.1    7.7  yes           0.3         54           0  Following Car at 21.0 m [Parked car] | route 54 m left, lane err +1.6 m | offset +1.2 m | pass +1.8 via oncoming round Parked car
+ 48.5  -239.5   -50.1   11.9  yes           0.5         50           0  Following Car at 16.0 m [Parked car] | route 50 m left, lane err +1.4 m | offset +1.3 m | pass +1.8 via oncoming round Parked car
+ 50.5  -239.5   -57.4   11.0  yes           0.5         42           0  Following Car at 8.7 m [Parked car] | route 42 m left, lane err +1.5 m | offset +1.2 m (passing) | pass +1.8 via oncoming round Parked car
+ 52.5  -239.7   -64.7   15.4  yes           0.3         36           0  Following Car at 18.8 m [Parked car] | route 36 m left, lane err +1.6 m | offset +1.8 m (passing) | pass +1.8 via oncoming round Parked car
+ 54.5  -239.8   -74.2   18.6  yes           0.2         26           0  Residential: 20 km/h | route 26 m left, lane err +1.8 m | offset +1.6 m | pass +1.8 via oncoming round Parked car
+ 56.5  -239.2   -84.6   19.0  yes           0.8         16           0  Residential: 20 km/h | route 16 m left, lane err +1.1 m
+ 58.5  -238.3   -94.4   13.4  yes           1.7          6           0  Residential: 20 km/h | route 6 m left, lane err +0.3 m
+RESULT: reached B in 59 s with 0 collision(s).
+Scenario director staged 0 event(s):
+Traffic agents: 56; stopped > 60 s: 0 
+Agent overlap samples: 0 (0 pairs) 

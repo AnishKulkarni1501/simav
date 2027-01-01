@@ -1,0 +1,10 @@
+0,7200000,seen,llm,random,315,0,122,82,reached_B,129.0,5,0,0,,0,,0,0,0,0
+1,7200001,seen,llm,random,208,1,88,-2,timeout,109.3,76,0,0,,5,,0,0,0,0
+2,7200002,seen,llm,random,311,0,-2,42,timeout,143.8,145,0,0,,45,Stray cow,0,0,0,0
+3,7200003,seen,llm,atob,450,0,-238,91,timeout,190.0,450,0,0,,168,,0,0,0,0
+4,7200004,seen,llm,random,273,2,-118,40,timeout,130.9,133,0,0,,16,,2,0,0,0
+5,7200005,seen,llm,atob,201,1,-2,98,reached_B,80.4,3,0,0,,0,,0,0,0,0
+6,7200006,seen,llm,atob,361,2,-75,-118,timeout,160.3,329,1,0,hit_vehicle_other@53,0,TwoWheeler (Wrong-way scooter #1),0,0,0,0
+7,7200007,seen,llm,random,189,2,118,44,timeout,103.1,111,0,0,,1,TwoWheeler (North-east block #3),0,0,0,0
+8,7200008,seen,llm,random,90,0,2,90,reached_B,33.3,4,0,0,,0,,0,0,0,0
+9,7200009,seen,llm,random,311,2,-198,-118,timeout,143.6,41,0,0,,2,,1,0,0,0

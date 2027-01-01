@@ -1,0 +1,48 @@
+Heuristic, single road drive check in Assets/Scenes/TestTown.unity; route: Road route 166 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0        166           0  Manual controls
+  2.5   -91.7  -118.0   11.6  yes           2.0        162           0  Following road route | route 162 m left, lane err +0.0 m
+  4.5   -83.2  -118.1   13.4  yes           1.9        154           0  Pothole in lane in 13 m | route 154 m left, lane err +0.1 m | offset +0.8 m
+  -- traffic moving 44
+  6.5   -76.8  -118.5   11.7  yes           1.5        148           0  Pothole in lane in 7 m | route 148 m left, lane err +0.5 m | offset +0.8 m
+  8.5   -70.4  -118.6   11.3  yes           1.4        142           0  Pothole in lane in 0 m | route 142 m left, lane err +0.5 m | pass -3.9 round Broken-down car (blocking lane)
+ 10.5   -64.2  -118.1   11.1  yes           1.8        136           0  Following Car at 19.5 m [Broken-down car (blocking lane)] | route 136 m left, lane err +0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 12.5   -58.1  -117.9   10.6  yes           2.1        130           0  Following Car at 13.6 m [Broken-down car (blocking lane)] | route 130 m left, lane err -0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 14.5   -53.0  -117.2   12.2  yes           2.7        124           0  Following road route | route 124 m left, lane err -0.8 m | offset -2.4 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 16.5   -44.2  -115.3   18.4  yes           4.7        116           0  Approaching uncontrolled junction | route 116 m left, lane err -2.7 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 18.5   -34.3  -114.2   16.4  yes           5.8        106           0  Following Car at 14.4 m [Car (Middle westbound #4)] | route 106 m left, lane err -3.8 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 20.5   -25.5  -114.3   15.9  yes           5.8         96           0  Following Car at 12.2 m [Car (Middle westbound #4)] | route 96 m left, lane err -3.8 m | offset -2.1 m
+ 22.5   -17.2  -115.5   10.1  yes           4.5         88           0  Approaching uncontrolled junction | route 88 m left, lane err -2.4 m
+ 24.5   -11.8  -116.5    9.7  yes           3.5         83           0  Approaching uncontrolled junction | route 83 m left, lane err -1.0 m
+ 26.5    -6.6  -115.3    9.8  yes           6.1         77           0  Following road route | route 77 m left, lane err -0.7 m
+ 28.5    -2.8  -109.8   12.1  yes           3.0         70           0  Following Car at 2.2 m [Car (West half #1)] | route 70 m left, lane err -0.1 m
+ 30.5    -2.5  -109.0    0.0  yes           2.5         68           0  Stopped behind Car at 1.3 m [Car (West half #1)] | route 68 m left, lane err +0.0 m
+ 32.5    -3.4  -111.6    6.2  yes           4.2         68           0  Backing up to get round an obstacle
+ 34.5    -4.9  -114.6    6.1  yes           7.4         68           0  Following Pedestrian at 10.6 m [Jaywalker] | route 68 m left, lane err -1.6 m
+  -- traffic moving 41
+ 36.5    -5.1  -115.0    4.6  yes           7.8         68           0  Following Pedestrian at 10.6 m [Jaywalker] | route 68 m left, lane err -1.8 m
+ 38.5    -2.6  -110.2   14.5  yes           3.2         68           0  Following road route | route 68 m left, lane err +0.1 m
+ 40.5    -2.1  -108.8    0.0  yes           2.1         68           0  Stopped behind Car at 0.8 m [Car (West half #1)] | route 68 m left, lane err +0.3 m
+ 42.5    -2.9  -111.0    6.1  yes           3.5         68           0  Backing up to get round an obstacle
+ 44.5    -3.8  -114.3    6.2  yes           6.4         68           0  Backing up to get round an obstacle
+ 46.5    -4.0  -114.7    5.2  yes           7.1         68           0  Following road route | route 68 m left, lane err -0.7 m
+ 48.5    -2.9  -111.6    2.7  yes           3.9         68           0  Following Car at 3.8 m [Car (West half #1)] | route 68 m left, lane err +0.0 m
+ 50.5    -2.7  -110.8    0.8  yes           3.3         68           0  Stopped behind Car at 2.9 m [Car (West half #1)] | route 68 m left, lane err +0.1 m
+ 52.5    -2.8  -111.3    6.0  yes           3.5         68           0  Backing up to get round an obstacle
+ 54.5    -3.7  -114.5    6.1  yes           6.6         68           0  Backing up to get round an obstacle
+ 56.5    -4.7  -117.2    1.4  yes           7.0         68           0  Following Pedestrian at 10.6 m [Jaywalker] | route 68 m left, lane err -1.1 m
+ 58.5    -3.8  -115.2    8.5  yes           7.5         68           0  Following road route | route 68 m left, lane err -0.4 m
+ 60.5    -2.6  -111.8    3.0  yes           3.9         68           0  Following Car at 3.9 m [Car (West half #1)] | route 68 m left, lane err +0.3 m
+ 62.5    -2.4  -111.0    0.9  yes           3.2         68           0  Stopped behind Car at 2.9 m [Car (West half #1)] | route 68 m left, lane err +0.3 m
+ 64.5    -2.3  -110.1    5.1  yes           2.6         68           0  Following TwoWheeler at 10.3 m [TwoWheeler (South-west block #2)] | route 68 m left, lane err +0.4 m
+  -- traffic moving 25
+ 66.5    -1.8  -105.1   13.0  yes           1.8         65           0  Following road route | route 65 m left, lane err +0.3 m
+ 68.5    -1.7   -95.9   18.7  yes           1.7         55           0  Following road route | route 55 m left, lane err +0.2 m
+ 70.5    -1.9   -84.8   20.8  yes           1.9         45           0  Following road route | route 45 m left, lane err +0.1 m
+ 72.5    -2.0   -73.3   21.0  yes           2.0         33           0  Following road route | route 33 m left, lane err +0.0 m
+ 74.5    -2.0   -61.7   20.7  yes           2.0         21           0  Following road route | route 21 m left, lane err +0.0 m
+ 76.5    -2.0   -50.1   20.3  yes           2.0         11           0  Following road route | route 11 m left, lane err +0.0 m
+RESULT: reached B in 78 s with 0 collision(s).
+Scenario director staged 0 event(s):
+Traffic agents: 56; stopped > 60 s: 1 TwoWheeler (Wrong-way scooter #1)
+Agent overlap samples: 0 (0 pairs) 

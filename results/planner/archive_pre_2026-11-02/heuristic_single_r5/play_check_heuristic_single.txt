@@ -1,0 +1,29 @@
+Heuristic, single road drive check in Assets/Scenes/TestTown.unity; route: Road route 166 m via 1 goal(s), left lane
+t(s)  x       z       speed  onRoad  centre(m)  routeLeft  collisions  status
+  0.5   -95.0  -118.0    0.0  yes           2.0        166           0  Manual controls
+  2.5   -91.7  -118.0   11.7  yes           2.0        162           0  Following road route | route 162 m left, lane err +0.0 m
+  4.5   -83.2  -118.1   12.9  yes           1.9        154           0  Pothole in lane in 13 m | route 154 m left, lane err +0.1 m | offset +0.8 m
+  -- traffic moving 44
+  6.5   -76.8  -118.5   11.7  yes           1.5        148           0  Pothole in lane in 7 m | route 148 m left, lane err +0.5 m | offset +0.8 m
+  8.5   -70.4  -118.6   11.3  yes           1.4        142           0  Pothole in lane in 0 m | route 142 m left, lane err +0.5 m | pass -3.9 round Broken-down car (blocking lane)
+ 10.5   -64.1  -118.1   11.1  yes           1.8        136           0  Following Car at 19.5 m [Broken-down car (blocking lane)] | route 136 m left, lane err +0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 12.5   -58.1  -117.9   10.6  yes           2.1        130           0  Following Car at 13.6 m [Broken-down car (blocking lane)] | route 130 m left, lane err -0.1 m | pass -3.9 round Broken-down car (blocking lane)
+ 14.5   -52.9  -117.2   12.3  yes           2.8        124           0  Following road route | route 124 m left, lane err -0.8 m | offset -2.5 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 16.5   -44.2  -115.3   18.8  yes           4.7        116           0  Approaching uncontrolled junction | route 116 m left, lane err -2.8 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 18.5   -34.2  -114.2   16.1  yes           5.8        106           0  Following Car at 14.3 m [Car (Middle westbound #4)] | route 106 m left, lane err -3.8 m | offset -3.9 m (passing) | pass -3.9 round Broken-down car (blocking lane)
+ 20.5   -25.6  -114.3   15.5  yes           5.8         96           0  Following Car at 11.3 m [Car (Middle westbound #4)] | route 96 m left, lane err -3.8 m | offset -2.1 m
+ 22.5   -17.4  -115.5   10.3  yes           4.5         88           0  Approaching uncontrolled junction | route 88 m left, lane err -2.5 m
+ 24.5   -11.9  -116.6    9.7  yes           3.5         83           0  Approaching uncontrolled junction | route 83 m left, lane err -1.1 m
+ 26.5    -6.8  -115.4    9.8  yes           6.2         77           0  Following road route | route 77 m left, lane err -0.7 m
+ 28.5    -2.8  -110.0   13.8  yes           3.2         70           0  Following road route | route 70 m left, lane err -0.1 m
+ 30.5    -1.4  -100.7   18.7  yes           1.4         61           0  Following road route | route 61 m left, lane err +0.6 m
+ 32.5    -1.6   -89.6   20.6  yes           1.6         49           0  Following road route | route 49 m left, lane err +0.3 m
+ 34.5    -1.9   -78.5   18.0  yes           1.9         39           0  Following Pedestrian at 20.9 m [Jaywalker] | route 39 m left, lane err +0.1 m
+  -- traffic moving 39
+ 36.5    -2.0   -69.2   14.2  yes           2.0         29           0  Following Pedestrian at 11.6 m [Jaywalker] | route 29 m left, lane err +0.0 m
+ 38.5    -2.0   -61.8   16.3  yes           2.0         21           0  Following road route | route 21 m left, lane err +0.0 m
+ 40.5    -2.0   -51.4   20.1  yes           2.0         11           0  Following road route | route 11 m left, lane err +0.0 m
+RESULT: reached B in 43 s with 0 collision(s).
+Scenario director staged 0 event(s):
+Traffic agents: 56; stopped > 60 s: 0 
+Agent overlap samples: 0 (0 pairs) 
